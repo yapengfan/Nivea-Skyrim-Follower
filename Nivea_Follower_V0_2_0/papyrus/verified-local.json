@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "name": "Niv02_GREETING_001",
+      "bytes": 844,
+      "instructions": 24,
+      "pex_sha256": "338d78780290e58fa8ee7424c9cad02a85842c3e2e94202a45c2cd3c00155d63",
+      "psc_sha256": "1310ea8c7379502846c8107a5f4ffa7538439ce9ac940cd754611fcbc58465fb"
+    },
+    {
+      "name": "Niv02_GREETING_003",
+      "bytes": 1058,
+      "instructions": 36,
+      "pex_sha256": "5365c057596d21d309d300667491faaa62847230f66c8ef684af63573d828f2b",
+      "psc_sha256": "d7097b00ba1eb12424243d3e9f01123191ca18adfe1400ab9bf4467c96eca85c"
+    },
+    {
+      "name": "Niv02_RECRUIT_001",
+      "bytes": 1860,
+      "instructions": 88,
+      "pex_sha256": "c231361d0aab69f01aa609e9606f179d03bb1e18b2822fee859bd8efa4e017e3",
+      "psc_sha256": "1ce1e746976c96de827f6fb32662491c8a3d51fcdfa8d5ceae1f1661d6976857"
+    },
+    {
+      "name": "Niv02_FOLLOW_002",
+      "bytes": 1671,
+      "instructions": 73,
+      "pex_sha256": "e1b3d27eac520969c4bce98582bf8e56b99b1b911a877b5c509b825db4d0ae2d",
+      "psc_sha256": "02c798406733aa995285b15ac2b5560d425b1948404726d4c873f010b152b567"
+    },
+    {
+      "name": "Niv02_FOLLOW_003",
+      "bytes": 1673,
+      "instructions": 73,
+      "pex_sha256": "85d47f7e852337ea54ab2b17c105ef139dc9d8371fbf2bea4dd6e40d68753703",
+      "psc_sha256": "5aaea41444b6519d0a876ad741f4c5529e115ce972688b80b88341351f3d4417"
+    },
+    {
+      "name": "Niv02_FOLLOW_004",
+      "bytes": 1020,
+      "instructions": 33,
+      "pex_sha256": "6be6afe91daa8bf4d7e3b8588beef24e3d01df60a3449fe03e0b5802daddab56",
+      "psc_sha256": "8e7941c4a2c15fb86a2b7aedcdbe683ec2655e6c8008ad43ac9ae28416541e44"
+    },
+    {
+      "name": "Niv02_FOLLOW_005",
+      "bytes": 1590,
+      "instructions": 69,
+      "pex_sha256": "bb9fd5f65e9a4992c0cb24a680a162cd03790babb429c1b0f3787e9df59b6a95",
+      "psc_sha256": "fe6d96d9d9ce8d2f87c131aabf9ea5acd6f0d82c461ff556e61d319c297207f0"
+    },
+    {
+      "name": "Niv02_FOLLOW_006",
+      "bytes": 1858,
+      "instructions": 88,
+      "pex_sha256": "2fa93e3692cd0908b121fd9a91a1a1a0437e4353e90af3c1a1e9f55736b7c535",
+      "psc_sha256": "472e9d34047d0dede8173b2778cafc0fc58bc48d7ae85f500f107c768cfb304b"
+    }
+  ],
+  "methods": [
+    "Actor.GetActorValue",
+    "Actor.GetFactionRank",
+    "Actor.IsDead",
+    "Actor.IsInCombat",
+    "Actor.IsPlayerTeammate",
+    "Actor.OpenInventory",
+    "DialogueFollowerScript.DismissFollower",
+    "DialogueFollowerScript.FollowerFollow",
+    "DialogueFollowerScript.FollowerWait",
+    "DialogueFollowerScript.SetFollower",
+    "Game.GetForm",
+    "Game.GetFormFromFile",
+    "GlobalVariable.GetValue",
+    "Quest.GetAlias",
+    "Quest.GetStage",
+    "Quest.IsRunning",
+    "Quest.SetStage",
+    "ReferenceAlias.GetReference",
+    "TopicInfo.GetOwningQuest",
+    "Utility.WaitMenuMode"
+  ],
+  "mock_scenarios_passed": 91,
+  "local_game_and_nff_signatures_checked": true,
+  "in_game_tested": false
+}

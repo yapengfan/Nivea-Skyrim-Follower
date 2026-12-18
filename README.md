@@ -40,3 +40,21 @@ player.moveto xx000805
 单独安装补丁时，停用补丁即可退回上一版。如果直接覆盖了 0.1.6，将 `Rollback_0.1.6` 内的 `meshes` 与 `textures` 按原目录结构复制回妮薇娅的模组目录。回退目录只含被替换的文件。
 
 各版本的 `scripts` 记录模型转换、贴图制作和校验过程。重新制作需要上游美术工程、本地中间数据、Blender、PyNifly 和 DirectXTex。玩家直接使用发行包即可。
+
+## 0.2.0 开发快照
+
+本阶段以 0.1.7 为美术基线，开发妮薇娅的问候、招募、跟随指令和个人对话。两组中文语音样本用于试听。开发中的测试插件尚不能作为完整随从发行包使用。
+
+- [设计与开发交接书](Nivea_Follower_V0_2_0_Design/NIVEA_V0.2.0_设计与开发交接书.md) 和 [37 条台词](Nivea_Follower_V0_2_0_Design/NIVEA_V0.2.0_台词库.tsv)
+- [对话与插件生成代码](Nivea_Follower_V0_2_0/src/) 和 [记录校验工具](Nivea_Follower_V0_2_0/check/)
+- [配音样本与检查记录](Nivea_Follower_V0_2_0/voice/)
+
+开发脚本会核对设计交接包和 0.1.7 完整包的 SHA-256。基线检查还会读取 0.1.6 完整包及 0.1.7 补丁。克隆主分支后，用有仓库访问权限的 GitHub CLI 账号在项目根目录执行以下命令，即可补齐两个版本的安装包。
+
+```powershell
+gh release download v0.1.6 --repo yapengfan/Nivea-Skyrim-Follower --pattern "*.zip" --dir Nivea_Follower_V0_1_6 --skip-existing
+gh release download v0.1.7 --repo yapengfan/Nivea-Skyrim-Follower --pattern "*.zip" --dir Nivea_Follower_V0_1_7 --skip-existing
+Get-FileHash Nivea_Follower_V0_1_7/NiveaFollower_SE_0.1.7_Full.zip -Algorithm SHA256
+```
+
+将输出与 [SHA256SUMS.txt](Nivea_Follower_V0_1_7/SHA256SUMS.txt) 对照。部分工具依赖本机安装的 Skyrim、.NET、语音引擎和制作工具，请在运行前检查本地路径。

@@ -1,0 +1,168 @@
+{
+  "full": {
+    "name": "NiveaFollower_SE_0.1.7_Full.zip",
+    "sha256": "732cb3676671732176c16347fd17519b6865db1ae472841b7918a40f9dd057f4",
+    "members": {
+      "NiveaFollower.esp": {
+        "bytes": 7922,
+        "crc32": "4a718de4",
+        "sha256": "0ad0380f261af5a497fac6754029697c37956530a357d16313a95027d60c12f0"
+      },
+      "meshes/Nivea01/Nivea.nif": {
+        "bytes": 15187079,
+        "crc32": "d0c60813",
+        "sha256": "9179077e1ffb668d7de598b2e45b210483b58ef4e8f483986c2d61593a67b57d"
+      },
+      "textures/Nivea01/braid.dds": {
+        "bytes": 5592580,
+        "crc32": "7b37523b",
+        "sha256": "e1bf379b923fe0244ebfdce0119ece5dd5ad898ac04c73d9a1c911f6fe22dd43",
+        "width": 2048,
+        "height": 2048,
+        "mips": 12,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/face.dds": {
+        "bytes": 22369796,
+        "crc32": "ad7c11d6",
+        "sha256": "1f3fc147b8583e8456e90eca5972fdaf4115afc5119b43bf1607b635a5178639",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/finery.dds": {
+        "bytes": 5592580,
+        "crc32": "f156f46d",
+        "sha256": "3a55ff46fdb3a82841317d34bb3ea7f67488868fd4eceb091d056c7620c7d5da",
+        "width": 2048,
+        "height": 2048,
+        "mips": 12,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/finery_n.dds": {
+        "bytes": 5592580,
+        "crc32": "ea838cdc",
+        "sha256": "4a9c35777f0ce8185cb91e4c2ab3973cbfc49907bec80c71debcab649639cf8e",
+        "width": 2048,
+        "height": 2048,
+        "mips": 12,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/jewel.dds": {
+        "bytes": 5592580,
+        "crc32": "ac2376b1",
+        "sha256": "28e8f74ef07a5954564f5e4a27653d1cc1dfeca5be9f72de54bcbcd969046e7f",
+        "width": 2048,
+        "height": 2048,
+        "mips": 12,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/locks.dds": {
+        "bytes": 5592580,
+        "crc32": "ebc12614",
+        "sha256": "e7e54b34f991613e26e08675ca1ea0d660be16b8614f3f70d00ab6576bc36254",
+        "width": 2048,
+        "height": 2048,
+        "mips": 12,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/pumps.dds": {
+        "bytes": 22369796,
+        "crc32": "38c4635e",
+        "sha256": "dc2eb5760ac4e009bf67638d21f9f2104ec5bf3293183e56625f2c2f8cc3d70b",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/satin.dds": {
+        "bytes": 349700,
+        "crc32": "7d1fc5db",
+        "sha256": "0cf9f12ad82bc40ac019d051193200f6cde972bfbe0a2f46494a632808b8d19b",
+        "width": 512,
+        "height": 512,
+        "mips": 10,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/satin_n.dds": {
+        "bytes": 349700,
+        "crc32": "2aebc44a",
+        "sha256": "6a4beb7f9584d73310dda672b1c43e215b4585dd2dbc5ffd283387fc97bea987",
+        "width": 512,
+        "height": 512,
+        "mips": 10,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/silk.dds": {
+        "bytes": 22369796,
+        "crc32": "edf8bc24",
+        "sha256": "4c623c5679029b9312bdb7ab927be4a73cb8c6a578cb3a4f96285c525c08e5f4",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/silk_n.dds": {
+        "bytes": 22369796,
+        "crc32": "2cb23a12",
+        "sha256": "2649a620a1ed4776892db7aea926d17748776faa89f4f984c45d834c3f38a014",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      }
+    }
+  },
+  "patch": {
+    "name": "NiveaFollower_SE_0.1.7_Patch.zip",
+    "sha256": "06f4ee33b1d26925458d837350ad651ab06d6b817e79b27efaf63d0d85811872",
+    "members": {
+      "meshes/Nivea01/Nivea.nif": {
+        "bytes": 15187079,
+        "crc32": "d0c60813",
+        "sha256": "9179077e1ffb668d7de598b2e45b210483b58ef4e8f483986c2d61593a67b57d"
+      },
+      "textures/Nivea01/silk.dds": {
+        "bytes": 22369796,
+        "crc32": "edf8bc24",
+        "sha256": "4c623c5679029b9312bdb7ab927be4a73cb8c6a578cb3a4f96285c525c08e5f4",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      },
+      "textures/Nivea01/silk_n.dds": {
+        "bytes": 22369796,
+        "crc32": "2cb23a12",
+        "sha256": "2649a620a1ed4776892db7aea926d17748776faa89f4f984c45d834c3f38a014",
+        "width": 4096,
+        "height": 4096,
+        "mips": 13,
+        "format": "BC7_UNORM"
+      }
+    }
+  },
+  "priorFullSha256": "6e1bdb7393d8cb1c9a67abae96ec38fbf89855e69631ffe0081593617ab575d3",
+  "rollback": {
+    "meshes/Nivea01/Nivea.nif": "7331607f6dfbd8d876ba1943e7795c5c7bd2e220da220d483262c31f61659e13",
+    "textures/Nivea01/silk.dds": "994b9cc6526e384707f77950dd984cccde8d127247fc275932ea08f6238bbc83",
+    "textures/Nivea01/silk_n.dds": "d2098802767d821630f7701460ade119c3aed2febb20a7dcf46c6cb9c82bf7f6"
+  },
+  "installedRoot": "D:\\V6.1\\iniRePather-Skyrim\\mods\\NiveaFollower_SE_0.1_TEST",
+  "installed": {
+    "meshes/Nivea01/Nivea.nif": "9179077e1ffb668d7de598b2e45b210483b58ef4e8f483986c2d61593a67b57d",
+    "NiveaFollower.esp": "0ad0380f261af5a497fac6754029697c37956530a357d16313a95027d60c12f0",
+    "textures/Nivea01/braid.dds": "e1bf379b923fe0244ebfdce0119ece5dd5ad898ac04c73d9a1c911f6fe22dd43",
+    "textures/Nivea01/face.dds": "1f3fc147b8583e8456e90eca5972fdaf4115afc5119b43bf1607b635a5178639",
+    "textures/Nivea01/finery.dds": "3a55ff46fdb3a82841317d34bb3ea7f67488868fd4eceb091d056c7620c7d5da",
+    "textures/Nivea01/finery_n.dds": "4a9c35777f0ce8185cb91e4c2ab3973cbfc49907bec80c71debcab649639cf8e",
+    "textures/Nivea01/jewel.dds": "28e8f74ef07a5954564f5e4a27653d1cc1dfeca5be9f72de54bcbcd969046e7f",
+    "textures/Nivea01/locks.dds": "e7e54b34f991613e26e08675ca1ea0d660be16b8614f3f70d00ab6576bc36254",
+    "textures/Nivea01/pumps.dds": "dc2eb5760ac4e009bf67638d21f9f2104ec5bf3293183e56625f2c2f8cc3d70b",
+    "textures/Nivea01/satin.dds": "0cf9f12ad82bc40ac019d051193200f6cde972bfbe0a2f46494a632808b8d19b",
+    "textures/Nivea01/satin_n.dds": "6a4beb7f9584d73310dda672b1c43e215b4585dd2dbc5ffd283387fc97bea987",
+    "textures/Nivea01/silk.dds": "4c623c5679029b9312bdb7ab927be4a73cb8c6a578cb3a4f96285c525c08e5f4",
+    "textures/Nivea01/silk_n.dds": "2649a620a1ed4776892db7aea926d17748776faa89f4f984c45d834c3f38a014"
+  }
+}

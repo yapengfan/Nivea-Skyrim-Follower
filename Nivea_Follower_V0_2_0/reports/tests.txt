@@ -1,0 +1,8 @@
+PASS  Header, SEQ, master, 7 inherited records. NPC changed only VTCK. 1 NIF + 11 DDS byte-identical.
+PASS  26/37 source lines verbatim. 5 silent commands. 31 unique PCM files. All 26 DIAL reachable. No duplicate ID or dangling link.
+PASS  Unmet / known / following / waiting / dismissed menus and active greetings. No passive hello.
+PASS  Plans, invitation, decline, full-slot denial, repeat invitation, chat submenu and weather fallback.
+PASS  6 command transitions. Failed/no-change outcomes cannot select success replies in the condition model.
+PASS  2232 negative identity tests (different base, reference or voice).
+PASS  One-shot detection/ambient pilot. Snow, late clear sky, stealth, scene, dialogue, combat and interior suppression.
+Scope: byte readback + offline predicate fixtures. No live script execution, AI, sound, face or save validation.

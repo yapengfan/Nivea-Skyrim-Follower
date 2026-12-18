@@ -8,3 +8,13 @@
 *.npz binary
 *.png binary
 *.zip binary
+*.wav binary
+*.lip binary
+*.pex binary
+*.seq binary
+*.tsv -text
+Nivea_Follower_V0_2_0_Design/*.md -text
+# The local baseline manifest checks the original bytes, including mixed line endings.
+Nivea_Follower_V0_1_6/** -text
+Nivea_Follower_V0_1_7/** -text
+Rollback_*/** -text

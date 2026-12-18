@@ -1,0 +1,93 @@
+Mutagen.Bethesda.Skyrim 0.49.0 / SkyrimSE / strict UTF-8
+ESP SHA256 0CA033386404339F71D55D0F354408DB4AADEB184E44BBBAB734745F303879CC
+76 records, 541 non-null links, Niv02Dlg stages 0/10/20, Niv02Voice Female
+NPC 000803:NiveaFollower.esp race 000800:NiveaFollower.esp voice 000806:NiveaFollower.esp
+000901:NiveaFollower.esp Niv02Hello Misc/Hello  (4)
+  000A01:NiveaFollower.esp 0 Begin Niv02_GREETING_001.Fragment_0 你好，旅人。愿你今日过得安好。有什么事吗？ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank IsInDialogueWithPlayer GetStage
+  000A02:NiveaFollower.esp 0  又见面了。今天有什么新的见闻吗？ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank IsInDialogueWithPlayer GetStage
+  000A03:NiveaFollower.esp 0 Begin Niv02_GREETING_003.Fragment_0 怎么了？有什么需要我帮忙的吗？ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank IsInDialogueWithPlayer
+  000A04:NiveaFollower.esp 0  又见到你了。近来还好吗？ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage IsInDialogueWithPlayer
+00090B:NiveaFollower.esp Niv02Who Topic/Custom 你是谁？ (1)
+  000A0B:NiveaFollower.esp 0  我叫妮薇娅，是一名游历法师。我来自遥远的北方，最近才抵达白漫城。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+00090C:NiveaFollower.esp Niv02Why Topic/Custom 你在龙临堡做什么？ (1)
+  000A0C:NiveaFollower.esp 0  我听说巨龙重新出现在了天际。这里收藏着不少古老的文献，或许能帮助我了解究竟发生了什么。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+00090D:NiveaFollower.esp Niv02Origin Topic/Custom 你的外貌似乎不同于天际的其他种族。 (1)
+  000A0D:NiveaFollower.esp 0  你观察得很仔细。我的族人世代居住在北方的群山之中，很少与外界往来。说起来，我也已经很久没有回家了。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+00090E:NiveaFollower.esp Niv02Plans Topic/Custom 你接下来有什么打算？ (1)
+  000A0E:NiveaFollower.esp 0  我想继续游历天际。书籍能教给我的终究有限，有些事还是要亲自去看看才好。 -> 000915:NiveaFollower.esp 000916:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+000915:NiveaFollower.esp Niv02InviteCmd Topic/Custom 我正在四处旅行。或许我们可以结伴同行。 (1)
+  000A95:NiveaFollower.esp InvisibleContinue Begin Niv02_RECRUIT_001.Fragment_0  -> 000965:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage GetInFaction GetGlobalValue IsInCombat IsInCombat IsInScene GetStage
+000965:NiveaFollower.esp Niv02InviteOK Topic/Custom  (1)
+  000A15:NiveaFollower.esp Goodbye  结伴同行吗？听起来不错。我擅长寒霜与恢复魔法，应该能在旅途中帮上你的忙。那么，请多关照了。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetStage
+000916:NiveaFollower.esp Niv02Farewell Topic/Custom 祝你旅途顺利。 (1)
+  000A16:NiveaFollower.esp Goodbye  谢谢你。也愿你的道路平安，旅人。或许我们还会再见。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+000920:NiveaFollower.esp Niv02WaitCmd Topic/Custom 在这里等我。 (1)
+  000AA0:NiveaFollower.esp InvisibleContinue Begin Niv02_FOLLOW_002.Fragment_0  -> 000970:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue
+000970:NiveaFollower.esp Niv02WaitOK Topic/Custom  (1)
+  000A20:NiveaFollower.esp Goodbye  好，我会在这里等你。路上小心。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue
+000921:NiveaFollower.esp Niv02ResumeCmd Topic/Custom 我们继续走吧。 (1)
+  000AA1:NiveaFollower.esp InvisibleContinue Begin Niv02_FOLLOW_003.Fragment_0  -> 000971:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue
+000971:NiveaFollower.esp Niv02ResumeOK Topic/Custom  (1)
+  000A21:NiveaFollower.esp Goodbye  你回来了。走吧。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue
+000922:NiveaFollower.esp Niv02Trade Topic/Custom 我想和你交换物品。 (1)
+  000A22:NiveaFollower.esp 0 End Niv02_FOLLOW_004.Fragment_0 当然，让我看看你想带上些什么。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+000923:NiveaFollower.esp Niv02DismissCmd Topic/Custom 我们暂时分开吧。 (1)
+  000AA3:NiveaFollower.esp InvisibleContinue Begin Niv02_FOLLOW_005.Fragment_0  -> 000973:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+000973:NiveaFollower.esp Niv02DismissOK Topic/Custom  (1)
+  000A23:NiveaFollower.esp Goodbye  好，那就先到这里吧。愿你接下来的旅途平安。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage
+000924:NiveaFollower.esp Niv02RejoinCmd Topic/Custom 愿意再次同行吗？ (1)
+  000AA4:NiveaFollower.esp InvisibleContinue Begin Niv02_FOLLOW_006.Fragment_0  -> 000974:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetFactionRank GetStage GetInFaction GetGlobalValue IsInCombat IsInCombat IsInScene
+000974:NiveaFollower.esp Niv02RejoinOK Topic/Custom  (1)
+  000A24:NiveaFollower.esp Goodbye  好啊。看来我们又有一段路要走了。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+00092F:NiveaFollower.esp Niv02Chat Topic/Custom 我们聊点别的吧。 (1)
+  000A2F:NiveaFollower.esp 0  好啊。你想聊些什么？ -> 000929:NiveaFollower.esp 00092A:NiveaFollower.esp 00092B:NiveaFollower.esp 00092D:NiveaFollower.esp 00092E:NiveaFollower.esp
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+000929:NiveaFollower.esp Niv02Likes Topic/Custom 你喜欢什么？ (1)
+  000A29:NiveaFollower.esp 0  我喜欢读书，也喜欢雪后的晴夜。那时候群山很安静，连风声都听得格外分明。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+00092A:NiveaFollower.esp Niv02Magic Topic/Custom 你为什么学习魔法？ (1)
+  000A2A:NiveaFollower.esp 0  最初是因为好奇。后来我发现，有些知识不仅能帮我们理解世界，还能让我们保护身边的人。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+00092B:NiveaFollower.esp Niv02Road Topic/Custom 你觉得一路上怎么样？ (1)
+  000A2B:NiveaFollower.esp 0  比书里描述的有趣得多。不过书里可没有说，这里的山路会这么难走。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+00092E:NiveaFollower.esp Niv02Books Topic/Custom 你怎么看书本和旅行？ (1)
+  000A2E:NiveaFollower.esp 0  书能让我们认识许多从未见过的人。不过真正与一个人相处时，你会发现，纸上写下的那些故事还远远不够。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+00092D:NiveaFollower.esp Niv02How Topic/Custom 你还好吗？ (2)
+  000A2C:NiveaFollower.esp 0  我很好，谢谢你问起。今天的风有些大，别忘了照顾好自己。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank IsInInterior GetWindSpeed
+  000A2D:NiveaFollower.esp 0  我很好，谢谢你问起。走累了的话，我们可以找个地方歇歇。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank
+000933:NiveaFollower.esp Niv02Threat Detection/NormalToCombat  (1)
+  000A33:NiveaFollower.esp SayOnce, ForceSubtitle  当心，站稳阵脚！ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue IsInDialogueWithPlayer IsInScene IsInScene GetDistance GetDead IsInCombat GetCombatState
+000937:NiveaFollower.esp Niv02Safe Detection/CombatToNormal  (1)
+  000A37:NiveaFollower.esp SayOnce, ForceSubtitle  结束了。你有没有受伤？ -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue IsInDialogueWithPlayer IsInScene IsInScene GetDistance GetDead IsInCombat IsInCombat GetCombatState GetCombatState GetIsAlerted IsSneaking
+00093D:NiveaFollower.esp Niv02Wild Misc/Idle  (2)
+  000A3D:NiveaFollower.esp SayOnce, ForceSubtitle  看到雪的时候，我总会想起故乡。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue IsInDialogueWithPlayer IsInScene IsInScene GetDistance GetDead IsInCombat IsInCombat GetCombatState GetCombatState GetIsAlerted IsSneaking IsInInterior IsInInterior IsSnowing
+  000A3E:NiveaFollower.esp SayOnce, ForceSubtitle  看，今晚的星星很亮。 -> 
+    GetIsID GetIsReference GetIsVoiceType GetPlayerTeammate GetInFaction GetFactionRank GetActorValue IsInDialogueWithPlayer IsInScene IsInScene GetDistance GetDead IsInCombat IsInCombat GetCombatState GetCombatState GetIsAlerted IsSneaking IsInInterior IsInInterior IsPleasant IsSnowing IsRaining GetCurrentTime
+PASS 10 top levels, 26 topics, 31 INFO, 8 VMAD

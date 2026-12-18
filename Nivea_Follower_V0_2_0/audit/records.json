@@ -1,0 +1,207 @@
+{
+  "masterSha256": "d6d2c3b1c86c5762f0f10f7a9274d3100f681cbdcc1cdc37acb4846b2ba1d8b8",
+  "plugin": {
+    "00000000": {
+      "type": "TES4",
+      "editor": ""
+    },
+    "01000800": {
+      "type": "RACE",
+      "editor": "Niv01Race",
+      "phwt": 43
+    },
+    "01000801": {
+      "type": "ARMO",
+      "editor": "Niv01Skin"
+    },
+    "01000803": {
+      "type": "NPC_",
+      "editor": "Niv01Nivea"
+    },
+    "000165A3": {
+      "type": "CELL",
+      "editor": "WhiterunDragonsreach",
+      "nameUTF8": "龙霄宫"
+    },
+    "01000805": {
+      "type": "ACHR",
+      "editor": "Niv01NiveaRef"
+    },
+    "01000802": {
+      "type": "ARMA",
+      "editor": "Niv01Appearance"
+    },
+    "01000804": {
+      "type": "RELA",
+      "editor": "Niv01Ally"
+    }
+  },
+  "master": {
+    "00000F54": {
+      "type": "KYWD",
+      "editor": "PowerAttackBash"
+    },
+    "000914E8": {
+      "type": "KYWD",
+      "editor": "PowerAttackTypeBack"
+    },
+    "000914E7": {
+      "type": "KYWD",
+      "editor": "PowerAttackTypeSide"
+    },
+    "000914E6": {
+      "type": "KYWD",
+      "editor": "PowerAttackTypeForward"
+    },
+    "000914E5": {
+      "type": "KYWD",
+      "editor": "PowerAttackTypeStanding"
+    },
+    "00013794": {
+      "type": "KYWD",
+      "editor": "ActorTypeNPC"
+    },
+    "0001E7D0": {
+      "type": "CLAS",
+      "editor": "CombatMageDestruction"
+    },
+    "00065794": {
+      "type": "FACT",
+      "editor": "DragonsreachOccupants"
+    },
+    "0005C84E": {
+      "type": "FACT",
+      "editor": "CurrentFollowerFaction"
+    },
+    "0005C84D": {
+      "type": "FACT",
+      "editor": "PotentialFollowerFaction"
+    },
+    "000C5D0A": {
+      "type": "ASPC",
+      "editor": "IntRoomWoodLargeAcousticSpace"
+    },
+    "000E40C3": {
+      "type": "SPEL",
+      "editor": "PowerNordBattleCry"
+    },
+    "000AA020": {
+      "type": "SPEL",
+      "editor": "RaceNord"
+    },
+    "0004D3F2": {
+      "type": "SPEL",
+      "editor": "HealingHands"
+    },
+    "0002F3B8": {
+      "type": "SPEL",
+      "editor": "FastHealing"
+    },
+    "0002B96C": {
+      "type": "SPEL",
+      "editor": "IceSpike"
+    },
+    "0002B96B": {
+      "type": "SPEL",
+      "editor": "Frostbite"
+    },
+    "000DB5D0": {
+      "type": "ARMO",
+      "editor": "DecapitatedHead"
+    },
+    "00000007": {
+      "type": "NPC_",
+      "editor": "Player"
+    },
+    "00070408": {
+      "type": "REGN",
+      "editor": "WeatherWhiterun"
+    },
+    "000165A3": {
+      "type": "CELL",
+      "editor": "WhiterunDragonsreach"
+    },
+    "0001B217": {
+      "type": "PACK",
+      "editor": "DefaultSandboxEditorLocation512"
+    },
+    "0003BE1C": {
+      "type": "CSTY",
+      "editor": "csHumanMagic"
+    },
+    "00036ED2": {
+      "type": "IMGS",
+      "editor": "WhiteRunIntIS"
+    },
+    "0000001D": {
+      "type": "BPTD",
+      "editor": "DefaultBodyPartData"
+    },
+    "00013ADD": {
+      "type": "VTYP",
+      "editor": "FemaleEvenToned"
+    },
+    "00013AD2": {
+      "type": "VTYP",
+      "editor": "MaleEvenToned"
+    },
+    "00012F3F": {
+      "type": "MATT",
+      "editor": "MaterialSkin"
+    },
+    "000C190F": {
+      "type": "IPDS",
+      "editor": "WPNzUnarmedImpactSet"
+    },
+    "0001F871": {
+      "type": "LCTN",
+      "editor": "WhiterunDragonsreachLocation"
+    },
+    "0006175D": {
+      "type": "LGTM",
+      "editor": "WhiteRunIntLightingTemplate"
+    },
+    "0006D542": {
+      "type": "MUSC",
+      "editor": "MUSCastle"
+    },
+    "00035698": {
+      "type": "EQUP",
+      "editor": "Potion"
+    },
+    "00025BEE": {
+      "type": "EQUP",
+      "editor": "Voice"
+    },
+    "00013F45": {
+      "type": "EQUP",
+      "editor": "BothHands"
+    },
+    "00013F43": {
+      "type": "EQUP",
+      "editor": "LeftHand"
+    },
+    "00013F42": {
+      "type": "EQUP",
+      "editor": "RightHand"
+    },
+    "000A6EF5": {
+      "type": "ARTO",
+      "editor": "BloodSprayDecap01"
+    },
+    "0003DE39": {
+      "type": "SNDR",
+      "editor": "DRScBodyNPCCloseSD"
+    },
+    "0003DE35": {
+      "type": "SNDR",
+      "editor": "DRScBodyNPCOpenSD"
+    },
+    "000A042E": {
+      "type": "CLFM",
+      "editor": "HairColor04HoneyBlond"
+    }
+  },
+  "linkedLocal": 4,
+  "linkedMaster": 40
+}

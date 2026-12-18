@@ -1,0 +1,6 @@
+SSEEdit Export dialogues.pas SHA256 8cc1595d8183f82fa33e242d236c7b0d700de839a0600382f2b3f7435bb51d9e
+FDE Jordis.esp | 191 matched unique stems / 191 installed | 191 local candidates
+FDE Brelyna.esp | 326 matched unique stems / 326 installed | 326 local candidates
+FDE Illia.esp | 918 matched unique stems / 919 installed | 919 local candidates
+FDE Aranea.esp | 344 matched unique stems / 495 installed | 345 local candidates
+NiveaFollower.esp | 31 ESP response names agree with WAV names. File name check only. Not CK export or playback.
