@@ -34,7 +34,7 @@
 本机未找到可用的 Creation Kit、PapyrusCompiler、Caprica 或 PapyrusAssembler。本次以 Python 3.12 标准库构建。以下命令在此目录执行，无需安装模块。
 
 ```powershell
-$python = "C:\Users\menji\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
+$python = "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
 & $python -B build.py
 & $python -B verify.py
 & $python -B verify.py --local "D:\V6.1\iniRePather-Skyrim"

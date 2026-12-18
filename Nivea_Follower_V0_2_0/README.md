@@ -1,6 +1,6 @@
 # 妮薇娅随从 · V0.2.0 测试版
 
-**建议先听 [英语试音](voice_en/index.html)，再用 [英文试音与中文界面完整包](dist/NiveaFollower_SE_0.2.0_TEST_EN_ZH_Full.zip) 测试。** 此包供本机开发验证，尚未完成游戏验收。无需在 V0.1.7 上覆盖安装。
+**建议先听 [英语试音说明](voice_en/README.md)，再用 `TEST_EN_ZH_Full` 英语试音与中文界面完整包 测试。** 此包供本机开发验证，尚未完成游戏验收。无需在 V0.1.7 上覆盖安装。
 
 [双语台词本](localization/README.md)　·　[可编辑 TSV](localization/Nivea_0.2.0_zh-CN_en-US.tsv)　·　[实机检查单](reports/acceptance.md)　·　[开发与复核](reports/engineering.md)
 
@@ -14,24 +14,26 @@
 
 ## 选择安装包
 
+0.2.0 安装包仍在 GitHub 的未发布草稿中，只有具备相应权限的维护者可访问。公开发行版见 [Releases](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases)。下载附件时按下表区分文件名。克隆工程后可在浏览器中打开本地 `voice_en/index.html` 试听。
+
 | 文件 | 用法 |
 | --- | --- |
-| [TEST_EN_ZH_Full](dist/NiveaFollower_SE_0.2.0_TEST_EN_ZH_Full.zip) | 推荐。完整模型、贴图、插件、脚本、SEQ、英语自然档和实验口型。只装这一个就能开始测。 |
-| [LOCAL_Reserved_TEST](dist/NiveaFollower_SE_0.2.0_LOCAL_Reserved_TEST.zip) | 可选。优先级高于英文完整包，只覆盖 3 份 WAV 和配套 LIP。关闭后恢复自然档。 |
-| [TEST_Full](dist/NiveaFollower_SE_0.2.0_TEST_Full.zip) | 静音对照完整包，用于排查字幕和命令。与英文完整包二选一，不带试音或口型。 |
+| `NiveaFollower_SE_0.2.0_TEST_EN_ZH_Full.zip` | 推荐。完整模型、贴图、插件、脚本、SEQ、英语自然档和实验口型。只装这一个就能开始测。 |
+| `NiveaFollower_SE_0.2.0_LOCAL_Reserved_TEST.zip` | 可选。优先级高于英文完整包，只覆盖 3 份 WAV 和配套 LIP。关闭后恢复自然档。 |
+| `NiveaFollower_SE_0.2.0_TEST_Full.zip` | 静音对照完整包，用于排查字幕和命令。与英文完整包二选一，不带试音或口型。 |
 
 试音使用 Windows 的 Microsoft Zira Desktop。两档来自同一个声线，主要区别为语速。正式声线未定，对外分发许可未核实，含试音的文件仅用于本机测试。早期普通话样本保留在 [普通话对照目录](voice/README.md)，未放入以上三个包。
 
 ## 安装与第一次测试
 
 1. 关闭游戏。使用 MO2 复制测试配置并隔离存档，保留原配置与测试前的存档。当前已安装的旧模组叫 `NiveaFollower_SE_0.1_TEST`。在新测试配置中取消勾选该旧模组，保留它的文件。
-2. 从本地压缩包安装英文完整包，给模组独立名称，例如 `NiveaFollower_020_EN_TEST`。不合并旧目录。确认右侧只有一个 `NiveaFollower.esp` 生效，插件名和 FormID 保持原样。如需慢速对照，另装 Reserved 并让它在文件冲突中胜出。
+2. 从本地压缩包安装英文完整包，给模组独立名称，例如 `NiveaFollower_SE_0.2.0_EN_ZH_TEST`。不合并旧目录。确认右侧只有一个 `NiveaFollower.esp` 生效，插件名和 FormID 保持原样。如需慢速对照，另装 Reserved 并让它在文件冲突中胜出。
 3. 目标环境为本机 Skyrim SE 1.5.97。插件唯一主文件是 `Skyrim.esm`。无需额外安装语音、脚本或随从框架。新测试档开启对话字幕与普通字幕，先让普通随从位保持空闲。当前整合包启用了 NFF，第一次测试请勿强制导入妮薇娅或用框架命令改派系。
 4. 从 MO2 启动测试配置。首轮用新档或从未加载过妮薇娅的测试档。进入龙临堡，先存独立测试档。按 [检查单](reports/acceptance.md) 测试。未通过的指令不要反复点击，记下台词、状态与是否启用 NFF。
 
 ## 卸载与回滚
 
-退出游戏，在测试配置中停用可选试音包及 V0.2.0 完整包。切回原配置或重新启用原有 `NiveaFollower_SE_0.1_TEST`，确认唯一生效的同名插件来自 V0.1.7，然后加载测试前的存档。旧模组如需重新安装，使用 [V0.1.7 原完整包](../Nivea_Follower_V0_1_7/NiveaFollower_SE_0.1.7_Full.zip)。
+退出游戏，在测试配置中停用可选试音包及 V0.2.0 完整包。切回原配置或重新启用原有 `NiveaFollower_SE_0.1_TEST`，确认唯一生效的同名插件来自 V0.1.7，然后加载测试前的存档。旧模组如需重新安装，使用 [V0.1.7 原完整包](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/download/v0.1.7/NiveaFollower_SE_0.1.7_Full.zip)。
 
 切换模组文件无法撤销已写入存档的任务、脚本和随从状态。不要用 V0.2.0 的测试存档继续旧版本流程。未验证旧档升级及降级兼容性。
 

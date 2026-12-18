@@ -29,3 +29,6 @@ Desktop.ini
 /Nivea_Follower_V0_2_0/voice_en/probe/
 /Nivea_Follower_V0_2_0/audit/mutagen.json
 /Nivea_Follower_V0_2_0/audit/shapes.json
+
+# Local MO2 snapshots, installation receipts and profile-specific restore scripts.
+/Nivea_Follower_V0_2_0/deployment/

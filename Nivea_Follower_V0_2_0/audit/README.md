@@ -60,7 +60,7 @@ MO2 读取自 `%LOCALAPPDATA%\ModOrganizer\Skyrim Special Edition\ModOrganizer.i
 
 **兼容性风险**　当前配置同时启用了 NiveaFollower.esp 和 nwsFollowerFramework.esp。Nether’s Follower Framework 模组目录里有独立的 Scripts/DialogueFollowerScript.pex。不能直接把原版脚本行为当作此配置的实测结果。建议使用隔离测试配置和新档，分别检查仅原版依赖、再加入 NFF 时的招募名额、重复指令、等待、解散与再招募。不要在进行中的存档卸载框架作对照。
 
-旧工具目录位于 `C:\Users\menji\Documents\Codex\2026-11-21\ca\work\follower01`。复核使用 `Validate\bin\Debug\net8.0\Mutagen.Bethesda.Skyrim.dll` 和 `lib\io_scene_nifly\NiflyDLL.dll`。本机 Windows 中文语音位于 `C:\Windows\Speech_OneCore\Engines\TTS\zh-CN`。归档检查使用 Python 3.12 的 zipfile，另有 `C:\Program Files\7-Zip\7z.exe`。
+旧工具目录位于 `%USERPROFILE%\Documents\Codex\2026-11-21\ca\work\follower01`。复核使用 `Validate\bin\Debug\net8.0\Mutagen.Bethesda.Skyrim.dll` 和 `lib\io_scene_nifly\NiflyDLL.dll`。本机 Windows 中文语音位于 `C:\Windows\Speech_OneCore\Engines\TTS\zh-CN`。归档检查使用 Python 3.12 的 zipfile，另有 `C:\Program Files\7-Zip\7z.exe`。
 
 在 C、D 盘可访问文件名中未定位 CreationKit.exe、PapyrusCompiler.exe、Caprica.exe、独立 LipGenerator、xWMAEncode 或专用 FUZ 打包器。此结果不覆盖访问受限目录和未解压的工具。未安装依赖，未写入真实 Data、MO2 配置或存档。
 
