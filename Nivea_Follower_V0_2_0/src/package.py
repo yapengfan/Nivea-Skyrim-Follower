@@ -1,5 +1,6 @@
 """Build only in this project. No game writes. MO2 archives are allow-listed."""
 from validate import *
+from localize import bilingual
 from names import verify as check_names
 import json
 DIST=ROOT/'dist'
@@ -39,7 +40,8 @@ def show_conditions(ff):
         code.append(left+['==','!=','>','>=','<','<='][op>>5]+f'{x:g}')
     return ' AND '.join(code)
 def trace(mapping,db):
-    source=list(csv.DictReader((ROOT/'voice/sources.tsv').read_text(encoding='utf-8-sig').splitlines(),delimiter='\t'))
+    corpus=bilingual()
+    source=list(csv.DictReader((ROOT/'voice_en/sources.tsv').read_text(encoding='utf-8-sig').splitlines(),delimiter='\t'))
     entries=[];helpers=[]
     for i,(k,ff,g) in db.items():
         if k!='INFO':continue
@@ -55,8 +57,13 @@ def trace(mapping,db):
     tsv(REPORTS/'commands.tsv',helpers)
     for key,line in lines.items():
         src=[r for r in source if r['LineID']==line['LineID']]
-        for v in src:assert v['Text']==line['妮薇娅台词']
+        en=corpus[line['LineID']]
+        for v in src:
+            assert v['Text']==en['Nivea_EN'] and v['Subtitle_ZH']==line['妮薇娅台词']
+            assert sha((ROOT/'voice_en'/v['Candidate']/(v['LineID']+'.wav')).read_bytes())==v['SHA256'].lower()
         rec=dict(line)
+        rec.update({'Player_or_cue_EN':en['Player_or_cue_EN'],'Nivea_EN':en['Nivea_EN'],
+          '英语试音':' / '.join(v['Name']+' '+v['Candidate'] for v in src)})
         rec.update({'接入状态':'','Quest':'','QuestID':'','Topic':'','TopicID':'','INFO':'','Response':'',
          'VoiceType':'','测试WAV':'','正式文件名':'','音源':'','口型':'','测试状态':'','命令入口INFO':'','回复条件':''})
         if key in mapping:
@@ -66,8 +73,8 @@ def trace(mapping,db):
             rec.update({'接入状态':'测试记录','Quest':unpack(dict(db[quest][1])['EDID']),'QuestID':f'{quest:08X}',
             'Topic':tag,'TopicID':f'{t:08X}','INFO':f'{i:08X}','Response':dict(ff)['TRDT'][12],
             'VoiceType':unpack(dict(db[vt][1])['EDID']),'测试WAV':path,
-            '音源':'主包静音'+(' / 临时 '+', '.join(v['Name'] for v in src) if src else ''),
-            '口型':'Huihui 英文引擎拼音探针，未实测' if key=='GREETING_001' else '未制作',
+            '音源':'Microsoft Zira Desktop 英语临时音' if key in SAMPLES else '静音占位',
+            '口型':'真实英语文本，实验 LIP，运动未验' if key in SAMPLES else '未制作',
             '测试状态':'ESP 及 WAV 回读通过，CK 导出、游戏触发与播放未验',
             '命令入口INFO':next((r['静音INFO'] for r in helpers if r['LineID']==line['LineID']),''),
             '回复条件':show_conditions(ff)})
@@ -101,18 +108,23 @@ def main():
     assert len(files)==53
     trace(mapping,db)
     packages=[archive('TEST_Full',files)]
-    for candidate in ['Huihui','Yaoyao']:
-        sounds={mapping[k][3]:(ROOT/'voice/ck44100'/candidate/('NV_'+k+'.wav')).read_bytes() for k in SAMPLES}
-        for path,buf in sounds.items():
-            assert path in files and buf!=files[path]
+    for candidate in ['Natural','Reserved']:
+        sounds={}
+        for k in SAMPLES:
+            folder=ROOT/'voice_en/ck44100'/candidate
+            path=mapping[k][3]
+            buf=(folder/('NV_'+k+'.wav')).read_bytes()
+            lip=(folder/('NV_'+k+'.lip')).read_bytes()
+            assert path in files and buf!=files[path] and len(lip)>128
             with wave.open(io.BytesIO(buf)) as w:
                 assert w.getsampwidth()==2 and w.getframerate()==44100 and w.getnchannels()==1
                 assert any(w.readframes(w.getnframes()))
-        if candidate=='Huihui':
-            probe=ROOT/'voice/probe/1'
-            assert json.loads((probe/'result.json').read_text(encoding='utf-8-sig'))['wav_sha256']==sha(sounds[mapping['GREETING_001'][3]])
-            sounds[mapping['GREETING_001'][3][:-4]+'.lip']=(probe/'NV_GREETING_001.lip').read_bytes()
-        packages.append(archive('LOCAL_'+candidate+'_TEST',sounds))
+            sounds[path]=buf
+            sounds[path[:-4]+'.lip']=lip
+        if candidate=='Natural':
+            packages.append(archive('TEST_EN_ZH_Full', files | sounds))
+        else:
+            packages.append(archive('LOCAL_Reserved_TEST',sounds))
     manifest=[]
     for package in packages:
         with zipfile.ZipFile(package) as z:

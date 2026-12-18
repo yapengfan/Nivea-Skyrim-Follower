@@ -26,5 +26,6 @@ Desktop.ini
 /Nivea_Follower_V0_2_0/build/*.txt
 **/build/Data/
 /Nivea_Follower_V0_2_0/voice/probe/
+/Nivea_Follower_V0_2_0/voice_en/probe/
 /Nivea_Follower_V0_2_0/audit/mutagen.json
 /Nivea_Follower_V0_2_0/audit/shapes.json

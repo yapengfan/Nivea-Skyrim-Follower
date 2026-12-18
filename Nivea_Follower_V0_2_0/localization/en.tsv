@@ -1,0 +1,38 @@
+LineID	Player_or_cue_EN	Nivea_EN
+NV_GREETING_001	First conversation	Hello, traveler. I hope the day's been kind to you. Is there something you need?
+NV_INTRO_001	Who are you?	I'm Nivea, a wandering mage. I come from the far north. I've only just arrived in Whiterun.
+NV_INTRO_002	What brings you to Dragonsreach?	I heard dragons had returned to Skyrim. There are some very old texts here. I thought they might shed a little light on what's happened.
+NV_INTRO_003	You look different from anyone I've seen in Skyrim.	You have a keen eye. My people have lived in the northern mountains for generations. We rarely have much contact with the outside world. Come to think of it, it's been a long time since I was home.
+NV_INTRO_004	Where will you go next?	I'd like to see more of Skyrim. Books can only teach me so much. Some things I'd rather see for myself.
+NV_RECRUIT_001	I'm traveling through Skyrim myself. We could go together.	Travel together? I'd like that. I'm quite good with frost spells and healing. I daresay that'll come in handy on the road. Well then, let's look after one another.
+NV_RECRUIT_002	Safe travels.	Thank you. Safe travels to you as well. Perhaps our paths will cross again.
+NV_GREETING_002	Speaking again before recruitment	There you are again. Seen anything interesting today?
+NV_GREETING_003	Speaking while recruited	What is it? Can I help you with something?
+NV_GREETING_004	Speaking after parting ways	It's good to see you again. How have you been?
+NV_FOLLOW_001	Follow me.	All right. Let's be off.
+NV_FOLLOW_002	Wait here.	All right. I'll wait here. Take care out there.
+NV_FOLLOW_003	Let's keep moving.	You're back. Shall we go?
+NV_FOLLOW_004	I'd like to trade a few things with you.	Of course. Let's see what you'd like to take along.
+NV_FOLLOW_005	We should part ways for now.	All right. This is where we part, then. May the road ahead be kind to you.
+NV_FOLLOW_006	Care to travel together again?	I'd like that. It seems we've a few more miles to walk together.
+NV_TALK_001	What do you like?	Old books, for one. And clear nights after a snowfall. The mountains are so quiet then, you can hear every little breath of wind.
+NV_TALK_002	Why did you study magic?	Curiosity, at first. Then I found that some of the things I learned could do more than help me understand the world. They could help me keep people safe.
+NV_TALK_003	How are you finding the journey?	Much more interesting than the books made it sound. Mind you, they left out the part about climbing these mountains.
+NV_TALK_004	Are you all right?	I'm fine, thank you. The wind's picked up today. Do take care of yourself.
+NV_TALK_005	Are you all right?	I'm fine, thank you. If your feet are getting tired, we could find somewhere to rest.
+NV_TALK_006	What do you think of books and travel?	Books can introduce us to people we'll never meet. But spend a little time with someone, and you soon realize how much of their story never makes it onto the page.
+NV_TALK_007	Let's talk about something else.	Of course. What's on your mind?
+NV_COMBAT_001	Entering combat	Watch out! Hold your ground!
+NV_COMBAT_002	Immediate threat	I'll keep it busy! Watch your flank!
+NV_COMBAT_003	Player wounded	You're hurt! Be careful!
+NV_COMBAT_004	Nivea under pressure	Wait... I need to catch my breath.
+NV_COMBAT_005	Combat ends	It's over. Are you hurt?
+NV_COMBAT_006	Combat ends	Whew. I can breathe again. Let's rest a moment.
+NV_ENV_001	Snow outdoors	Snow always makes me think of home.
+NV_ENV_002	Clear night outdoors	Look how bright the stars are tonight.
+NV_ENV_003	Entering a suitable ruin	Look at those marks on the stone. They must be ancient. I'd love to take a closer look.
+NV_ENV_004	Entering a suitable inn	Ah, it's much warmer in here. Shall we find a seat?
+NV_TALK_008	Why do you care what happens to strangers?	Everyone we meet has a whole life of their own. What seems like a small thing to us on the road might be a day they'll remember for the rest of their lives.
+NV_TALK_009	Are you afraid of death?	Sometimes. That's why I treasure the days we still have together.
+NV_FUTURE_001	A conversation between close friends after a long journey	At first, I just wanted to see the world. Somewhere along the way, I found I liked seeing it with you.
+NV_FUTURE_002	A conversation among the ruins of war	When someone loses their family, sometimes hatred is all they have left. Before we ask them to forgive, perhaps we should ask what we can do for them.

@@ -43,17 +43,20 @@ player.moveto xx000805
 
 ## 0.2.0 开发快照
 
-本阶段以 0.1.7 为美术基线，开发妮薇娅的问候、招募、跟随指令和个人对话。两组中文语音样本用于试听。开发中的测试插件尚不能作为完整随从发行包使用。
+本阶段沿用 0.1.7 的模型与贴图，加入问候、招募、跟随指令和个人对话。[0.2.0 对话测试版](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/tag/v0.2.0-test) 仅供内部测试，仍需在游戏中验证。日常安装请使用 0.1.7。
+
+两个测试整包只选一个。`TEST_Full` 使用静音占位，`TEST_EN_ZH_Full` 保留中文字幕，另有三句英语试音及口型。校验表中的 `LOCAL_Reserved_TEST` 是私有工程内的慢速试听覆盖包，仅供与英语版对照。语音样本只用于个人开发试听。
 
 - [设计与开发交接书](Nivea_Follower_V0_2_0_Design/NIVEA_V0.2.0_设计与开发交接书.md) 和 [37 条台词](Nivea_Follower_V0_2_0_Design/NIVEA_V0.2.0_台词库.tsv)
 - [对话与插件生成代码](Nivea_Follower_V0_2_0/src/) 和 [记录校验工具](Nivea_Follower_V0_2_0/check/)
-- [配音样本与检查记录](Nivea_Follower_V0_2_0/voice/)
+- [中英台词对照](Nivea_Follower_V0_2_0/localization/) · [英语试听](Nivea_Follower_V0_2_0/voice_en/) · [早期普通话试听](Nivea_Follower_V0_2_0/voice/) · [离线校验结果](Nivea_Follower_V0_2_0/reports/sealed.txt)
 
-开发脚本会核对设计交接包和 0.1.7 完整包的 SHA-256。基线检查还会读取 0.1.6 完整包及 0.1.7 补丁。克隆主分支后，用有仓库访问权限的 GitHub CLI 账号在项目根目录执行以下命令，即可补齐两个版本的安装包。
+开发脚本会核对设计交接包和 0.1.7 完整包的 SHA-256。基线检查还会读取 0.1.6 完整包及 0.1.7 补丁。克隆主分支后，用有仓库访问权限的 GitHub CLI 账号在项目根目录执行以下命令，即可补齐各版本的安装包。
 
 ```powershell
 gh release download v0.1.6 --repo yapengfan/Nivea-Skyrim-Follower --pattern "*.zip" --dir Nivea_Follower_V0_1_6 --skip-existing
 gh release download v0.1.7 --repo yapengfan/Nivea-Skyrim-Follower --pattern "*.zip" --dir Nivea_Follower_V0_1_7 --skip-existing
+gh release download v0.2.0-test --repo yapengfan/Nivea-Skyrim-Follower --pattern "*_Full.zip" --dir Nivea_Follower_V0_2_0/dist --skip-existing
 Get-FileHash Nivea_Follower_V0_1_7/NiveaFollower_SE_0.1.7_Full.zip -Algorithm SHA256
 ```
 

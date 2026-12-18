@@ -1,0 +1,5 @@
+PASS  3 zip SHA256 + CRC. 56/53/6 unique paths; slow-voice layer restricted to 3 WAV + 3 LIP.
+PASS  12 unchanged graphics assets. Exact Mutagen-checked ESP and 8 signature-checked PEX hashes.
+PASS  37 bilingual rows. 26 Chinese INFO responses. 18 Chinese player-prompt references checked. 6 en-US WAV/LIP pairings match sources.
+PASS  Independent directory model: B off returns to English A, both test layers off and baseline on returns to the 13 original files.
+Not a live MO2 installation or rollback. No game, animation, NPC package AI or save compatibility result.

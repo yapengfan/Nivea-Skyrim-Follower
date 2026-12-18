@@ -1,0 +1,38 @@
+﻿LineID	类别	中文选项或触发	Player_or_cue_EN	中文字幕	Nivea_EN	情绪	前置条件	试听	ESP状态
+NV_GREETING_001	问候	初次主动交谈	First conversation	你好，旅人。愿你今日过得安好。有什么事吗？	Hello, traveler. I hope the day's been kind to you. Is there something you need?	友善平和	未见过	是	已接入
+NV_INTRO_001	相识	你是谁？	Who are you?	我叫妮薇娅，是一名游历法师。我来自遥远的北方，最近才抵达白漫城。	I'm Nivea, a wandering mage. I come from the far north. I've only just arrived in Whiterun.	平静	已相识未招募	否	已接入
+NV_INTRO_002	相识	你在龙临堡做什么？	What brings you to Dragonsreach?	我听说巨龙重新出现在了天际。这里收藏着不少古老的文献，或许能帮助我了解究竟发生了什么。	I heard dragons had returned to Skyrim. There are some very old texts here. I thought they might shed a little light on what's happened.	认真求知	已相识未招募	否	已接入
+NV_INTRO_003	相识	你的外貌似乎不同于天际的其他种族。	You look different from anyone I've seen in Skyrim.	你观察得很仔细。我的族人世代居住在北方的群山之中，很少与外界往来。说起来，我也已经很久没有回家了。	You have a keen eye. My people have lived in the northern mountains for generations. We rarely have much contact with the outside world. Come to think of it, it's been a long time since I was home.	坦然略怀念	已相识未招募	是	已接入
+NV_INTRO_004	相识	你接下来有什么打算？	Where will you go next?	我想继续游历天际。书籍能教给我的终究有限，有些事还是要亲自去看看才好。	I'd like to see more of Skyrim. Books can only teach me so much. Some things I'd rather see for myself.	温和好奇	已相识未招募	否	已接入
+NV_RECRUIT_001	招募	我正在四处旅行。或许我们可以结伴同行。	I'm traveling through Skyrim myself. We could go together.	结伴同行吗？听起来不错。我擅长寒霜与恢复魔法，应该能在旅途中帮上你的忙。那么，请多关照了。	Travel together? I'd like that. I'm quite good with frost spells and healing. I daresay that'll come in handy on the road. Well then, let's look after one another.	欣然	可招募	是	已接入
+NV_RECRUIT_002	招募	祝你旅途顺利。	Safe travels.	谢谢你。也愿你的道路平安，旅人。或许我们还会再见。	Thank you. Safe travels to you as well. Perhaps our paths will cross again.	温和道别	可招募	否	已接入
+NV_GREETING_002	问候	认识后再次交谈	Speaking again before recruitment	又见面了。今天有什么新的见闻吗？	There you are again. Seen anything interesting today?	亲切	认识未招募	否	已接入
+NV_GREETING_003	问候	随从状态主动交谈	Speaking while recruited	怎么了？有什么需要我帮忙的吗？	What is it? Can I help you with something?	自然	已招募	否	已接入
+NV_GREETING_004	问候	解散后再次交谈	Speaking after parting ways	又见到你了。近来还好吗？	It's good to see you again. How have you been?	亲切	已解散	否	已接入
+NV_FOLLOW_001	随从	跟我来。	Follow me.	好，我们出发吧。	All right. Let's be off.	平静	可跟随	否	储备
+NV_FOLLOW_002	随从	在这里等我。	Wait here.	好，我会在这里等你。路上小心。	All right. I'll wait here. Take care out there.	关切	跟随中且等待操作成功	是	已接入
+NV_FOLLOW_003	随从	我们继续走吧。	Let's keep moving.	你回来了。走吧。	You're back. Shall we go?	轻快	等待中且恢复跟随成功	否	已接入
+NV_FOLLOW_004	随从	我想和你交换物品。	I'd like to trade a few things with you.	当然，让我看看你想带上些什么。	Of course. Let's see what you'd like to take along.	平静	已招募	否	已接入
+NV_FOLLOW_005	随从	我们暂时分开吧。	We should part ways for now.	好，那就先到这里吧。愿你接下来的旅途平安。	All right. This is where we part, then. May the road ahead be kind to you.	克制道别	可解散且操作成功	否	已接入
+NV_FOLLOW_006	随从	愿意再次同行吗？	Care to travel together again?	好啊。看来我们又有一段路要走了。	I'd like that. It seems we've a few more miles to walk together.	轻松喜悦	已解散且再招募成功	否	已接入
+NV_TALK_001	闲谈	你喜欢什么？	What do you like?	我喜欢读书，也喜欢雪后的晴夜。那时候群山很安静，连风声都听得格外分明。	Old books, for one. And clear nights after a snowfall. The mountains are so quiet then, you can hear every little breath of wind.	轻柔	已招募	否	已接入
+NV_TALK_002	闲谈	你为什么学习魔法？	Why did you study magic?	最初是因为好奇。后来我发现，有些知识不仅能帮我们理解世界，还能让我们保护身边的人。	Curiosity, at first. Then I found that some of the things I learned could do more than help me understand the world. They could help me keep people safe.	沉静	已招募	是	已接入
+NV_TALK_003	闲谈	你觉得一路上怎么样？	How are you finding the journey?	比书里描述的有趣得多。不过书里可没有说，这里的山路会这么难走。	Much more interesting than the books made it sound. Mind you, they left out the part about climbing these mountains.	克制幽默	已招募	是	已接入
+NV_TALK_004	闲谈	你还好吗？	Are you all right?	我很好，谢谢你问起。今天的风有些大，别忘了照顾好自己。	I'm fine, thank you. The wind's picked up today. Do take care of yourself.	平静关切	已招募且适用天气；不符时改用无天气备选	否	已接入
+NV_TALK_005	闲谈	你还好吗？	Are you all right?	我很好，谢谢你问起。走累了的话，我们可以找个地方歇歇。	I'm fine, thank you. If your feet are getting tired, we could find somewhere to rest.	自然温和	已招募	否	已接入
+NV_TALK_006	闲谈	你怎么看书本和旅行？	What do you think of books and travel?	书能让我们认识许多从未见过的人。不过真正与一个人相处时，你会发现，纸上写下的那些故事还远远不够。	Books can introduce us to people we'll never meet. But spend a little time with someone, and you soon realize how much of their story never makes it onto the page.	若有所思	已招募	否	已接入
+NV_TALK_007	闲谈	我们聊点别的吧。	Let's talk about something else.	好啊。你想聊些什么？	Of course. What's on your mind?	轻快	已招募	否	已接入
+NV_COMBAT_001	战斗	进入战斗	Entering combat	当心，站稳阵脚！	Watch out! Hold your ground!	果断短促	实际进入战斗	是	已接入
+NV_COMBAT_002	战斗	遭遇危险	Immediate threat	让我来牵制它，你注意身侧！	I'll keep it busy! Watch your flank!	急促专注	战斗中且附近存在敌对威胁	否	储备
+NV_COMBAT_003	战斗	玩家受伤	Player wounded	你受伤了！小心些！	You're hurt! Be careful!	关切急促	战斗中且玩家生命值低于设定阈值	是	储备
+NV_COMBAT_004	战斗	自身受压	Nivea under pressure	等等，我需要缓一口气。	Wait... I need to catch my breath.	喘息克制	战斗中且自身生命值低于设定阈值	否	储备
+NV_COMBAT_005	战斗	战斗结束	Combat ends	结束了。你有没有受伤？	It's over. Are you hurt?	舒缓关切	脱离战斗且不再有附近威胁	否	已接入
+NV_COMBAT_006	战斗	战斗结束	Combat ends	呼……总算能喘口气了。我们休息一下吧。	Whew. I can breathe again. Let's rest a moment.	松弛	脱离战斗且不再有附近威胁	否	储备
+NV_ENV_001	环境	雪天户外闲谈	Snow outdoors	看到雪的时候，我总会想起故乡。	Snow always makes me think of home.	平静怀念	跟随中、户外、天气确为雪	是	已接入
+NV_ENV_002	环境	夜间晴朗户外闲谈	Clear night outdoors	看，今晚的星星很亮。	Look how bright the stars are tonight.	轻柔	跟随中、户外、夜间且晴朗	否	已接入
+NV_ENV_003	环境	进入适配遗迹后评论	Entering a suitable ruin	这些石壁上似乎还有很久以前留下的痕迹。真想仔细研究一下。	Look at those marks on the stone. They must be ancient. I'd love to take a closer look.	好奇	跟随中且明确匹配适合的遗迹	否	储备
+NV_ENV_004	环境	进入适配旅店后评论	Entering a suitable inn	这里暖和多了。找个位子坐坐吧。	Ah, it's much warmer in here. Shall we find a seat?	轻松	跟随中且明确匹配旅店室内	否	储备
+NV_TALK_008	深度闲谈	你为什么在意陌生人的遭遇？	Why do you care what happens to strangers?	因为每个人的故事，对他们而言都是真实而完整的。对我们来说，也许只是路上的一桩小事，对他们却可能是一生里很重要的一天。	Everyone we meet has a whole life of their own. What seems like a small thing to us on the road might be a day they'll remember for the rest of their lives.	认真温柔	已招募且开放深度闲谈；禁止随机频繁重复	是	储备
+NV_TALK_009	深度闲谈	你害怕死亡吗？	Are you afraid of death?	有时也会。正因如此，我更愿意珍惜那些还来得及一起度过的日子。	Sometimes. That's why I treasure the days we still have together.	真诚克制	已招募且开放深度闲谈；禁止随机频繁重复	否	储备
+NV_FUTURE_001	未来关系	长期同行后的关键谈话	A conversation between close friends after a long journey	最初我只是想看看这个世界。现在看来，我也很喜欢与你结伴远行。	At first, I just wanted to see the world. Somewhere along the way, I found I liked seeing it with you.	温柔坚定	未来关系阶段达到挚友；本轮不实现	否	后续版本
+NV_FUTURE_002	未来剧情	战争废墟的关键情境	A conversation among the ruins of war	对于失去家人的人而言，仇恨有时已经是他们所剩下的一切。比起要求他们宽恕，我们或许应该先想想能为他们做些什么。	When someone loses their family, sometimes hatred is all they have left. Before we ask them to forgive, perhaps we should ask what we can do for them.	沉痛悲悯	未来救助或内战相关剧情；本轮不实现	否	后续版本
