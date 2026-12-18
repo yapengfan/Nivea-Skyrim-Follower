@@ -1,0 +1,26 @@
+SSE 0.1.7 - exported mesh validation
+OK 0 GPT_Body_Hair_Costume 11208
+OK 2 Sleeve | upper flounce.R 521
+OK 3 Dress | side cascade.L 1373
+OK 4 Sleeve | upper flounce.L 521
+OK 8 Dress | lower hem motifs.R 91
+OK 14 Hand.R 15752
+OK 15 Hand.L 13888
+OK 17 Hand | rose nails.L 1550
+OK 18 Hand | rose nails.R 1550
+OK 22 Wrist | cuff and tassel.R 439
+OK 25 Armlet | knot.R 34
+OK 29 Wrist | cuff and tassel.L 194
+OK 30 Armlet | knot.L 34
+OK 35 Couture | rolled sleeve hem.L 3616
+OK 36 Couture | rolled sleeve hem.R 3664
+OK 44 Blossom | Armlet.L 5748
+OK 45 Blossom | Armlet.R 5748
+OK 51 Blossom | Side hem.R 5748
+Unchanged meshes: 60
+Total shapes, vertices, triangles: 78 168699 245040
+silk 4096x4096 BC7 13 mips
+silk_n 4096x4096 BC7 13 mips
+Unchanged diffuse blocks outside patch: 706768
+UV face offsets: 895
+All NIF texture references verified. No gameplay test.

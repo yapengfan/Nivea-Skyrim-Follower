@@ -24,4 +24,4 @@ Desktop.ini
 *.ess
 *.skse
 /Nivea_Follower_V0_2_0/build/*.txt
-/Nivea_Follower_V0_2_0/handoff/Nivea_Follower_V0.2.0_Design_Handoff.zip
+**/build/Data/
