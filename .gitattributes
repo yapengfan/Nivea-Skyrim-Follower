@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.blend binary
+*.dds binary
+*.esp binary
+*.nif binary
+*.npy binary
+*.npz binary
+*.png binary
+*.zip binary

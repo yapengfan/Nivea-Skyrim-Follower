@@ -1,0 +1,27 @@
+# Install packages go to the corresponding GitHub Release.
+NiveaFollower_SE_*_Full.zip
+NiveaFollower_SE_*_Patch.zip
+
+# Local tool output and analysis generated from the game masters.
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.tmp
+*.bak
+*.pdb
+**/bin/
+**/obj/
+.vs/
+.venv/
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+*.pem
+*.key
+*.esm
+*.bsa
+*.ess
+*.skse
+/Nivea_Follower_V0_2_0/build/*.txt
+/Nivea_Follower_V0_2_0/handoff/Nivea_Follower_V0.2.0_Design_Handoff.zip

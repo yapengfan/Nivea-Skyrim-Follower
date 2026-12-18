@@ -1,0 +1,548 @@
+[
+ [
+  "Niv00_silk",
+  "GPT_Body_Hair_Costume",
+  10619,
+  11208,
+  16
+ ],
+ [
+  "Niv00_pumps",
+  "Shoe | pumps and calves",
+  1086,
+  1316,
+  6
+ ],
+ [
+  "Niv01_silk",
+  "Sleeve | upper flounce.R",
+  468,
+  521,
+  1
+ ],
+ [
+  "Niv02_silk",
+  "Dress | side cascade.L",
+  1167,
+  1373,
+  6
+ ],
+ [
+  "Niv03_silk",
+  "Sleeve | upper flounce.L",
+  465,
+  521,
+  1
+ ],
+ [
+  "Niv04_silk",
+  "Horn.L",
+  507,
+  506,
+  1
+ ],
+ [
+  "Niv05_silk",
+  "Tail | scales",
+  2518,
+  2978,
+  1
+ ],
+ [
+  "Niv06_silk",
+  "Horn.R",
+  514,
+  508,
+  1
+ ],
+ [
+  "Niv07_silk",
+  "Dress | lower hem motifs.R",
+  78,
+  91,
+  4
+ ],
+ [
+  "Niv08_silk",
+  "Dress | diagonal hem motifs.L",
+  91,
+  82,
+  4
+ ],
+ [
+  "Niv09_silk",
+  "Wing_R",
+  1043,
+  1176,
+  1
+ ],
+ [
+  "Niv10_silk",
+  "Wing_R_Root",
+  168,
+  212,
+  1
+ ],
+ [
+  "Niv11_silk",
+  "Wing_L",
+  1031,
+  1176,
+  1
+ ],
+ [
+  "Niv12_silk",
+  "Wing_L_Root",
+  162,
+  212,
+  1
+ ],
+ [
+  "Niv13_jewel",
+  "Hand.R",
+  9402,
+  15752,
+  16
+ ],
+ [
+  "Niv14_jewel",
+  "Hand.L",
+  8382,
+  13888,
+  16
+ ],
+ [
+  "Niv15_jewel",
+  "Bodice | silver crossed lacing",
+  2885,
+  5184,
+  3
+ ],
+ [
+  "Niv16_jewel",
+  "Hand | rose nails.L",
+  1250,
+  1550,
+  11
+ ],
+ [
+  "Niv17_jewel",
+  "Hand | rose nails.R",
+  1251,
+  1550,
+  13
+ ],
+ [
+  "Niv18_jewel",
+  "Garter | fitted clasps.R",
+  2880,
+  4764,
+  1
+ ],
+ [
+  "Niv19_jewel",
+  "Shoe | toe knot.R",
+  27,
+  36,
+  1
+ ],
+ [
+  "Niv20_jewel",
+  "Shoe | ankle jewelry.R",
+  541,
+  751,
+  2
+ ],
+ [
+  "Niv21_jewel",
+  "Wrist | cuff and tassel.R",
+  287,
+  439,
+  2
+ ],
+ [
+  "Niv22_jewel",
+  "Waist | right knot and drops",
+  295,
+  432,
+  2
+ ],
+ [
+  "Niv23_jewel",
+  "Waist | draped chain",
+  137,
+  252,
+  2
+ ],
+ [
+  "Niv24_jewel",
+  "Armlet | knot.R",
+  24,
+  34,
+  1
+ ],
+ [
+  "Niv25_jewel",
+  "Shoe | toe knot.L",
+  27,
+  36,
+  1
+ ],
+ [
+  "Niv26_jewel",
+  "Shoe | ankle jewelry.L",
+  177,
+  234,
+  2
+ ],
+ [
+  "Niv27_jewel",
+  "Waist | left knot and lariat",
+  978,
+  1577,
+  2
+ ],
+ [
+  "Niv28_jewel",
+  "Wrist | cuff and tassel.L",
+  140,
+  194,
+  2
+ ],
+ [
+  "Niv29_jewel",
+  "Armlet | knot.L",
+  24,
+  34,
+  1
+ ],
+ [
+  "Niv30_jewel",
+  "Temple | knot and pendant.L",
+  266,
+  430,
+  1
+ ],
+ [
+  "Niv31_jewel",
+  "Belt | Refit diamond 01",
+  160,
+  120,
+  2
+ ],
+ [
+  "Niv32_jewel",
+  "Belt | Refit diamond 03",
+  159,
+  120,
+  2
+ ],
+ [
+  "Niv33_jewel",
+  "Belt | Refit diamond 02",
+  158,
+  120,
+  2
+ ],
+ [
+  "Niv34_jewel",
+  "Couture | rolled sleeve hem.L",
+  2043,
+  3616,
+  1
+ ],
+ [
+  "Niv35_jewel",
+  "Couture | rolled sleeve hem.R",
+  2070,
+  3664,
+  1
+ ],
+ [
+  "Niv36_jewel",
+  "Clasp | Silk foundation",
+  1036,
+  1724,
+  2
+ ],
+ [
+  "Niv37_face",
+  "Head and hair | connected shell",
+  16526,
+  16797,
+  3
+ ],
+ [
+  "Niv38_face",
+  "Mouth | recess, tooth arc and tongue",
+  921,
+  1272,
+  1
+ ],
+ [
+  "Niv39_face",
+  "Mouth | vermilion border",
+  560,
+  720,
+  1
+ ],
+ [
+  "Niv40_braid",
+  "Blossom | Temple.L",
+  3227,
+  5748,
+  1
+ ],
+ [
+  "Niv41_braid",
+  "Blossom | Waist.L",
+  3230,
+  5748,
+  1
+ ],
+ [
+  "Niv42_braid",
+  "Blossom | Waist.R",
+  3230,
+  5748,
+  1
+ ],
+ [
+  "Niv43_braid",
+  "Blossom | Armlet.L",
+  3229,
+  5748,
+  1
+ ],
+ [
+  "Niv44_braid",
+  "Blossom | Armlet.R",
+  3230,
+  5748,
+  1
+ ],
+ [
+  "Niv45_braid",
+  "Blossom | Pump.L",
+  3230,
+  5748,
+  1
+ ],
+ [
+  "Niv46_braid",
+  "Blossom | Pump.R",
+  3228,
+  5748,
+  1
+ ],
+ [
+  "Niv47_braid",
+  "Blossom | Hem.L",
+  3231,
+  5748,
+  3
+ ],
+ [
+  "Niv48_braid",
+  "Blossom | Hem.R",
+  3230,
+  5748,
+  3
+ ],
+ [
+  "Niv49_braid",
+  "Blossom | Apron",
+  3228,
+  5748,
+  3
+ ],
+ [
+  "Niv50_braid",
+  "Blossom | Side hem.R",
+  3230,
+  5748,
+  4
+ ],
+ [
+  "Niv51_braid",
+  "Blossom | Side hem.L",
+  3227,
+  5748,
+  3
+ ],
+ [
+  "Niv52_braid",
+  "Blossom | Occipital",
+  3237,
+  5748,
+  2
+ ],
+ [
+  "Niv53_locks",
+  "Silver filaments | Fringe",
+  1523,
+  1680,
+  1
+ ],
+ [
+  "Niv54_locks",
+  "Silver filaments | Temple",
+  2197,
+  2856,
+  2
+ ],
+ [
+  "Niv55_locks",
+  "Silver filaments | Back",
+  6322,
+  6384,
+  2
+ ],
+ [
+  "Niv56_locks",
+  "V48 | Crown fringe",
+  6575,
+  7680,
+  1
+ ],
+ [
+  "Niv57_locks",
+  "V48 | Right framing locks",
+  4380,
+  5184,
+  1
+ ],
+ [
+  "Niv58_locks",
+  "V48 | Left framing locks",
+  2450,
+  3840,
+  1
+ ],
+ [
+  "Niv59_locks",
+  "V410 | Wind tip.R",
+  265,
+  303,
+  2
+ ],
+ [
+  "Niv60_locks",
+  "V410 | Turned tip.R",
+  250,
+  242,
+  2
+ ],
+ [
+  "Niv61_locks",
+  "V410 | Turned tip.L",
+  252,
+  242,
+  2
+ ],
+ [
+  "Niv62_locks",
+  "V410 | Wind tip.L",
+  263,
+  303,
+  2
+ ],
+ [
+  "Niv63_locks",
+  "V410 | Crown.L",
+  1319,
+  1940,
+  1
+ ],
+ [
+  "Niv64_locks",
+  "V410 | Crown.R",
+  1258,
+  1868,
+  1
+ ],
+ [
+  "Niv65_locks",
+  "V410 | Fall.L",
+  2143,
+  3164,
+  2
+ ],
+ [
+  "Niv66_locks",
+  "V410 | Fall.R",
+  1770,
+  2624,
+  2
+ ],
+ [
+  "Niv67_locks",
+  "V410 | Mantle.L",
+  2137,
+  3236,
+  2
+ ],
+ [
+  "Niv68_locks",
+  "V410 | Mantle.R",
+  2236,
+  3272,
+  2
+ ],
+ [
+  "Niv69_locks",
+  "V410 | Turn.L",
+  1558,
+  2264,
+  2
+ ],
+ [
+  "Niv70_locks",
+  "V410 | Turn.R",
+  1456,
+  2264,
+  2
+ ],
+ [
+  "Niv71_locks",
+  "V410 | Part.R",
+  904,
+  1292,
+  1
+ ],
+ [
+  "Niv72_locks",
+  "V410 | Part.L",
+  787,
+  1148,
+  1
+ ],
+ [
+  "Niv73_locks",
+  "V410 | Temple.R",
+  905,
+  1292,
+  1
+ ],
+ [
+  "Niv74_locks",
+  "V410 | Temple.L",
+  884,
+  1220,
+  1
+ ],
+ [
+  "Niv77_Satin_R",
+  "Shoe | Pearl satin.R",
+  5059,
+  9424,
+  1
+ ],
+ [
+  "Niv77_Satin_L",
+  "Shoe | Pearl satin.L",
+  5059,
+  9424,
+  1
+ ]
+]
