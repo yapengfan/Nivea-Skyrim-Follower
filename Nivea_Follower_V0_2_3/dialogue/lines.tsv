@@ -1,0 +1,38 @@
+﻿LineID	玩家选项或触发	妮薇娅台词	Nivea_EN
+NV_GREETING_001	初次主动交谈	你好，旅人。愿你今日过得安好。有什么事吗？	Hello, traveler. I hope the day's been kind to you. Is there something you need?
+NV_INTRO_001	你是谁？	我叫妮薇娅，是一名游历法师。我来自遥远的北方，最近才抵达白漫城。	I'm Nivea, a wandering mage. I come from the far north. I've only just arrived in Whiterun.
+NV_INTRO_002	你在龙临堡做什么？	我听说巨龙重新出现在了天际。这里收藏着不少古老的文献，或许能帮助我了解究竟发生了什么。	I heard dragons had returned to Skyrim. There are some very old texts here. I thought they might shed a little light on what's happened.
+NV_INTRO_003	你的外貌似乎不同于天际的其他种族。	你观察得很仔细。我的族人世代居住在北方的群山之中，很少与外界往来。说起来，我也已经很久没有回家了。	You have a keen eye. My people have lived in the northern mountains for generations. We rarely have much contact with the outside world. Come to think of it, it's been a long time since I was home.
+NV_INTRO_004	你接下来有什么打算？	我想继续游历天际。书籍能教给我的终究有限，有些事还是要亲自去看看才好。	I'd like to see more of Skyrim. Books can only teach me so much. Some things I'd rather see for myself.
+NV_RECRUIT_001	我正在四处旅行。或许我们可以结伴同行。	结伴同行吗？听起来不错。我擅长寒霜与恢复魔法，应该能在旅途中帮上你的忙。那么，请多关照了。	Travel together? I'd like that. I'm quite good with frost spells and healing. I daresay that'll come in handy on the road. Well then, let's look after one another.
+NV_RECRUIT_002	祝你旅途顺利。	谢谢你。也愿你的道路平安，旅人。或许我们还会再见。	Thank you. Safe travels to you as well. Perhaps our paths will cross again.
+NV_GREETING_002	认识后再次交谈	又见面了。今天有什么新的见闻吗？	There you are again. Seen anything interesting today?
+NV_GREETING_003	随从状态主动交谈	怎么了？有什么需要我帮忙的吗？	What is it? Can I help you with something?
+NV_GREETING_004	解散后再次交谈	又见到你了。近来还好吗？	It's good to see you again. How have you been?
+NV_FOLLOW_001	跟我来。	好，我们出发吧。	All right. Let's be off.
+NV_FOLLOW_002	在这里等我。	好，我会在这里等你。路上小心。	All right. I'll wait here. Take care out there.
+NV_FOLLOW_003	我们继续走吧。	你回来了。走吧。	You're back. Shall we go?
+NV_FOLLOW_004	我想和你交换物品。	当然，让我看看你想带上些什么。	Of course. Let's see what you'd like to take along.
+NV_FOLLOW_005	我们暂时分开吧。	好，那就先到这里吧。愿你接下来的旅途平安。	All right. This is where we part, then. May the road ahead be kind to you.
+NV_FOLLOW_006	愿意再次同行吗？	好啊。看来我们又有一段路要走了。	I'd like that. It seems we've a few more miles to walk together.
+NV_TALK_001	你喜欢什么？	我喜欢读书，也喜欢雪后的晴夜。那时候群山很安静，连风声都听得格外分明。	Old books, for one. And clear nights after a snowfall. The mountains are so quiet then, you can hear every little breath of wind.
+NV_TALK_002	你为什么学习魔法？	最初是因为好奇。后来我发现，有些知识不仅能帮我们理解世界，还能让我们保护身边的人。	Curiosity, at first. Then I found that some of the things I learned could do more than help me understand the world. They could help me keep people safe.
+NV_TALK_003	你觉得一路上怎么样？	比书里描述的有趣得多。不过书里可没有说，这里的山路会这么难走。	Much more interesting than the books made it sound. Mind you, they left out the part about climbing these mountains.
+NV_TALK_004	你还好吗？	我很好，谢谢你问起。今天的风有些大，别忘了照顾好自己。	I'm fine, thank you. The wind's picked up today. Do take care of yourself.
+NV_TALK_005	你还好吗？	我很好，谢谢你问起。走累了的话，我们可以找个地方歇歇。	I'm fine, thank you. If your feet are getting tired, we could find somewhere to rest.
+NV_TALK_006	你怎么看书本和旅行？	书能让我们认识许多从未见过的人。不过真正与一个人相处时，你会发现，纸上写下的那些故事还远远不够。	Books can introduce us to people we'll never meet. But spend a little time with someone, and you soon realize how much of their story never makes it onto the page.
+NV_TALK_007	我们聊点别的吧。	好啊。你想聊些什么？	Of course. What's on your mind?
+NV_COMBAT_001	进入战斗	当心，站稳阵脚！	Watch out! Hold your ground!
+NV_COMBAT_002	遭遇危险	让我来牵制它，你注意身侧！	I'll keep it busy! Watch your flank!
+NV_COMBAT_003	玩家受伤	你受伤了！小心些！	You're hurt! Be careful!
+NV_COMBAT_004	自身受压	等等，我需要缓一口气。	Wait... I need to catch my breath.
+NV_COMBAT_005	战斗结束	结束了。你有没有受伤？	It's over. Are you hurt?
+NV_COMBAT_006	战斗结束	呼……总算能喘口气了。我们休息一下吧。	Whew. I can breathe again. Let's rest a moment.
+NV_ENV_001	雪天户外闲谈	看到雪的时候，我总会想起故乡。	Snow always makes me think of home.
+NV_ENV_002	夜间晴朗户外闲谈	看，今晚的星星很亮。	Look how bright the stars are tonight.
+NV_ENV_003	进入适配遗迹后评论	这些石壁上似乎还有很久以前留下的痕迹。真想仔细研究一下。	Look at those marks on the stone. They must be ancient. I'd love to take a closer look.
+NV_ENV_004	进入适配旅店后评论	这里暖和多了。找个位子坐坐吧。	Ah, it's much warmer in here. Shall we find a seat?
+NV_TALK_008	你为什么在意陌生人的遭遇？	因为每个人的故事，对他们而言都是真实而完整的。对我们来说，也许只是路上的一桩小事，对他们却可能是一生里很重要的一天。	Everyone we meet has a whole life of their own. What seems like a small thing to us on the road might be a day they'll remember for the rest of their lives.
+NV_TALK_009	你害怕死亡吗？	有时也会。正因如此，我更愿意珍惜那些还来得及一起度过的日子。	Sometimes. That's why I treasure the days we still have together.
+NV_FUTURE_001	长期同行后的关键谈话	最初我只是想看看这个世界。现在看来，我也很喜欢与你结伴远行。	At first, I just wanted to see the world. Somewhere along the way, I found I liked seeing it with you.
+NV_FUTURE_002	战争废墟的关键情境	对于失去家人的人而言，仇恨有时已经是他们所剩下的一切。比起要求他们宽恕，我们或许应该先想想能为他们做些什么。	When someone loses their family, sometimes hatred is all they have left. Before we ask them to forgive, perhaps we should ask what we can do for them.

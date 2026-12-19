@@ -1,0 +1,151 @@
+{
+  "v0.2.1": {
+    "before": {
+      "shapes": 78,
+      "vertices": 168699,
+      "triangles": 245040,
+      "bones": 47,
+      "max_influences": 4,
+      "max_weight_error": 0.0003662109375,
+      "max_bind_error": 3.7749721855107055e-05,
+      "degenerate_faces": 1,
+      "collapsed_uv_faces": 15981
+    },
+    "after": {
+      "shapes": 94,
+      "vertices": 235853,
+      "triangles": 344265,
+      "bones": 47,
+      "max_influences": 4,
+      "max_weight_error": 0.0003662109375,
+      "max_bind_error": 3.7749721855107055e-05,
+      "degenerate_faces": 1,
+      "collapsed_uv_faces": 15920
+    },
+    "sha256": "FC4773A3D9C4A1AE3CB36CA163F80C1FEDD189AFF77B1DCF633B4B44824D4C16",
+    "added": [
+      "Niv78_bridal",
+      "Niv79_bridal",
+      "Niv80_bridal",
+      "Niv81_bridal",
+      "Niv82_bridal",
+      "Niv83_bridal",
+      "Niv84_bridal",
+      "Niv85_bridal",
+      "Niv86_bridal",
+      "Niv87_bridal",
+      "Niv88_bridal",
+      "Niv89_bridal",
+      "Niv90_bridal",
+      "Niv91_bridal",
+      "Niv92_lid",
+      "Niv93_lid",
+      "Niv94_lid",
+      "Niv95_lid",
+      "Niv96_iris",
+      "Niv97_iris",
+      "Niv98_lash",
+      "Niv99_lash"
+    ],
+    "removed": [
+      "Niv15_jewel",
+      "Niv24_jewel",
+      "Niv29_jewel",
+      "Niv31_jewel",
+      "Niv32_jewel",
+      "Niv33_jewel"
+    ],
+    "unchanged_shapes": 67,
+    "adjustments": {
+      "chest_changed": 1192,
+      "chest_anchors_removed": 538,
+      "Waist | draped chain removed": 64,
+      "Waist | left knot and lariat removed": 343,
+      "camellia_shading_vertices": 903
+    }
+  },
+  "v0.2.1a": {
+    "sha256": "D467C5F763D6D182515EF5E4C26FDFD2DAC266AB9A01114E0E29F816FF44F0A4",
+    "audit": {
+      "ok": true,
+      "shapes": 94,
+      "triangles": 344265,
+      "moved_count_and_max": {
+        "Niv37_face": [
+          639,
+          0.51
+        ],
+        "Niv53_locks": [
+          949,
+          0.507301
+        ],
+        "Niv54_locks": [
+          115,
+          0.069286
+        ],
+        "Niv56_locks": [
+          6467,
+          0.51
+        ],
+        "Niv57_locks": [
+          2147,
+          0.509798
+        ],
+        "Niv58_locks": [
+          490,
+          0.385849
+        ],
+        "Niv63_locks": [
+          479,
+          0.220003
+        ],
+        "Niv64_locks": [
+          444,
+          0.205003
+        ],
+        "Niv71_locks": [
+          904,
+          0.51
+        ],
+        "Niv72_locks": [
+          787,
+          0.51
+        ],
+        "Niv73_locks": [
+          514,
+          0.422444
+        ],
+        "Niv74_locks": [
+          487,
+          0.451476
+        ]
+      },
+      "new_flips": 0,
+      "new_collapses": 0,
+      "section_before_after": [
+        {
+          "surfaces_y": [
+            6.928859,
+            6.574209,
+            5.134278
+          ],
+          "clearance": 1.439931
+        },
+        {
+          "surfaces_y": [
+            6.418859,
+            6.110185,
+            5.134278
+          ],
+          "clearance": 0.975907
+        }
+      ],
+      "errors": []
+    },
+    "static_eye_check": {
+      "triangles": 18189,
+      "eye_shapes": 8,
+      "overlaps": []
+    }
+  }
+}

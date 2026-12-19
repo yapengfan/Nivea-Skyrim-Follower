@@ -2,11 +2,13 @@
 
 《上古卷轴 V：天际 特别版》独立随从 MOD。妮薇娅是一名擅长寒霜与恢复魔法的龙人法师。角色沿用银白色长发、弯角、膜翼、鳞尾与白紫长裙，使用独立的模型与贴图路径。
 
-**默认发行版为 [0.1.7](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/tag/v0.1.7)**，本版校正了手臂和手腕的蒙皮，沿开衩、荷叶袖和裙摆加入了花叶刺绣与缎面暗纹。
+**[V0.2.3 整合测试版](Nivea_Follower_V0_2_3/README.md)** 将 V5.4 模型、HairFit 刘海、NFF 招募、中文选项和字幕、英语测试配音合为一个 MO2 模组。使用 NFF 2.8.6.0b。已核对 66 个文件和 39 条回应，游戏内表现待实测。带临时合成语音的完整包与三层回滚包保存在维护者的 GitHub 草稿中。
 
-**[0.2.0 对话测试版](Nivea_Follower_V0_2_0/README.md)** 已加入初遇、招募、随从指令与环境回应。游戏内保留中文选项和字幕。37 条双语台词中，26 条已接入插件，初见、等待和进入战斗三句带临时英语配音与实验口型。游戏内表现待验证。
+[安装与回滚](Nivea_Follower_V0_2_3/README.md#安装与回滚) · [双语对话和 NFF 脚本](Nivea_Follower_V0_2_3/dialogue/) · [模型与发型](Nivea_Follower_V0_2_3/art/) · [安装核验](Nivea_Follower_V0_2_3/qa/after.json)
 
-0.2.0 安装包仍为维护者测试草稿，尚未公开发行。已取得测试包时，请独立安装并保留 0.1.7 的目录和测试前存档，两个版本只启用一个。[双语台词本](Nivea_Follower_V0_2_0/localization/README.md) · [安装与回滚](Nivea_Follower_V0_2_0/README.md) · [验收清单](Nivea_Follower_V0_2_0/reports/acceptance.md)
+**默认公开发行版为 [0.1.7](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/tag/v0.1.7)**，本版校正了手臂和手腕的蒙皮，沿开衩、荷叶袖和裙摆加入了花叶刺绣与缎面暗纹。
+
+历史测试版 [0.2.0](Nivea_Follower_V0_2_0/README.md) 及 [37 条双语台词本](Nivea_Follower_V0_2_0/localization/README.md) 保留供回查。测试 0.2.3 时请停用早期版本。
 
 | 正面 | 背面 | 屈肘测试 |
 | :---: | :---: | :---: |

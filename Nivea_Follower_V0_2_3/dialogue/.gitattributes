@@ -1,0 +1,2 @@
+papyrus/Source/*.psc text eol=crlf
+*.tsv -text

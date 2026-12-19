@@ -1,0 +1,17 @@
+/build/
+/dist/
+/deployment/
+*.zip
+*.tmp
+*.log
+*.fuz
+*.wav
+*.lip
+*.xwm
+*.exe
+*.obj
+*.dll
+*.blend
+*.ini
+*.ess
+*.skse

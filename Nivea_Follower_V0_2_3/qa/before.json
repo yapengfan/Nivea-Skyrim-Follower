@@ -1,0 +1,375 @@
+{
+  "dialogue": {
+    "info": 39,
+    "scripts": 8,
+    "top_level_join": true,
+    "top_level_rejoin": true,
+    "topics": 28,
+    "unique_fuz": 33
+  },
+  "extensions": {
+    ".dds": 16,
+    ".esp": 1,
+    ".fuz": 39,
+    ".nif": 1,
+    ".pex": 8,
+    ".seq": 1
+  },
+  "file_count": 66,
+  "manifest": {
+    "NiveaFollower.esp": {
+      "active": "0.2.2",
+      "sha256": "cfd0403a3b2053c67a9e9b207d14cca0c01fc6e5c796b779159b1180fd110112",
+      "source": "0.2.2"
+    },
+    "SEQ/NiveaFollower.seq": {
+      "active": "0.2.2",
+      "sha256": "ce17776f195ed766e5129bb0a43d981fc135649e0b8f778fb357bbc5984d8b20",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_FOLLOW_002.pex": {
+      "active": "0.2.2",
+      "sha256": "10d381c2ee83d0654fdb3b162a1fbf690897c3a02d6000a82136007f4785041c",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_FOLLOW_003.pex": {
+      "active": "0.2.2",
+      "sha256": "64bf152c95c0f1bda57e67b8d6ea6aedb3825cec03eadd495ca63215eca75f9b",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_FOLLOW_004.pex": {
+      "active": "0.2.2",
+      "sha256": "6da4a0b51170bc304e44fffb66045753f69fd3d02eb4d87c4bb2ca1267453697",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_FOLLOW_005.pex": {
+      "active": "0.2.2",
+      "sha256": "d8fdad9282ae6e64169c90871b06ad5b4881195e5eb3f5059c92fa0ebaaaae91",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_FOLLOW_006.pex": {
+      "active": "0.2.2",
+      "sha256": "9b01cf8fbd39a701bdd7be95d40e64f26808c11c1dc2cd7b3e73e820fb0b00d7",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_GREETING_001.pex": {
+      "active": "0.2.2",
+      "sha256": "c449b3912a6c2485c359124059b5c4e07cc09ee5b45d79d17f886740a8f892de",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_GREETING_003.pex": {
+      "active": "0.2.2",
+      "sha256": "2bb0038b181f7851e0c4a68bdcb9764bdd03a1822571fe159533184c6edc484e",
+      "source": "0.2.2"
+    },
+    "Scripts/Niv02_RECRUIT_001.pex": {
+      "active": "0.2.2",
+      "sha256": "41575588ecf106f759fde51b1162255454f135835a9fbb328de53db405242b56",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Books_00000A2E_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "e63dc0e913393ed8ff0fa67c61e1423e41b8bbf121f4d345da88c98ac731b125",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Chat_00000A2F_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "6c52f08ab4377d30a52589cbbd3e2e1d8c09a7dc6a31f01dba9956917fce0259",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02DismissCmd_00000AA3_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "8305e291f4a587681f5a5ece95da81565fda530d30fce610d876b9f42a387d99",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02DismissOK_00000A23_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "59e1f7feb91e873c42f3355832da4aaa0c703e9e47b331986947dca5fa700307",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02DismissOK_00000B23_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Farewell_00000A16_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "76ae8e4388552b7e4b9ec5309a7cb62dd753aaf1d1bf83e20ae31fe6e20c011d",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Hello_00000A01_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "7907af49fd1614242358760cd124187f918bc5aa4b6bc53e0425388abce0cb8d",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Hello_00000A02_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "92adf5bc89ea50e500296dc200c7687a9c6e8eca028889206cc55e97dacd2936",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Hello_00000A03_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "7ffa305a51b5921307a6b06c29f21094e8b4567ac527db87e07dbaf7737f7b87",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Hello_00000A04_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "16d8eff263d11561c91e47c694f2a158ad6d2b04d37d7eb5760e5455a7e528e5",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02How_00000A2C_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "115cfc9318917fd29ae8adf761effcf40ec624f1e4c89478c992c9e7139fa19f",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02How_00000A2D_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "ed0edd730464b427797959bda0b2050bdef4bf4c438316d85f7cd59bbc364e89",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02InviteCmd_00000A95_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "c79d65351aafa6d0d0e7fa464fd266b8ea3f5de06058e09328cbae8593392ff3",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02InviteOK_00000A15_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "7a10762404b98b7ec1c1c56337c6c5776b3e1603c735542ba56cb30ffabdad80",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02InviteOK_00000B15_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02JoinCmd_00000A9F_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "c79d65351aafa6d0d0e7fa464fd266b8ea3f5de06058e09328cbae8593392ff3",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02JoinOK_00000A1F_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "9a96384249133ba2a7e6e0bc5ea0558ba9e82358abed65c5b1c6cb2a1c9716dc",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02JoinOK_00000B1F_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Likes_00000A29_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "6089ef2729a208a6842d159ae2d4bdb8c6a16791c6ed6d58101ecc4762d3f9dc",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Magic_00000A2A_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "c6bb9833ebe28619ee1d8df545c413930061fd942fa1289bf9afd6b73b70459d",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Origin_00000A0D_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "139ecbffada96f9b0df6cf062a8d70bd8d2d180074a86307e8398aa791f7e98b",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Plans_00000A0E_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "47616e994b4d8af616f15dd3a10adf886a3e7282889a2a7fd1f7a21b70d3b6fb",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02RejoinCmd_00000AA4_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "47c4c7bfc05899731e07d1ac729331f02ce60203a9977ffdace8a5d38dca2c63",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02RejoinOK_00000A24_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "82ea5f42d40162cd45d415847305bc7c2f1e35619dc16389a26119fb86830faa",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02RejoinOK_00000B24_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02ResumeCmd_00000AA1_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "5b73d18638a60e1d01b6283efadc3b90a4a3969872773e60312401dd41eb1c6b",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02ResumeOK_00000A21_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "64bffa4e10e092ee72585c47e26b8680b807d9722b229a4eb6f1336cb900817f",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02ResumeOK_00000B21_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Road_00000A2B_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "790f6589057b5e4c12c77f2355f81d00807f2aef9404d480797807abb464c5a6",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Safe_00000A37_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "57e37f20487a6337f7fd5887a55dfdcb4500878ead5944e8b0c8905cb98fcc9c",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Threat_00000A33_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "5360bf5885e802580f69ce10b486db788a36516fce05415698a9e064032237be",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Trade_00000A22_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "0c126511eaaf69f26fcb67690a1290e3017476328844bec813681672d456f4fe",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02WaitCmd_00000AA0_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "e16c863f13516794525f27ab95417e929cbcb293715be7bcf4069a82c9a0dc28",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02WaitOK_00000A20_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "953089d0b7a0007f9559f4949692600fedddf03e9c75813247957215af72d081",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02WaitOK_00000B20_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "29128ea0fb95cef53bae5190c0945a2fbabebf5999e60a64b2c22c3656e275f1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Who_00000A0B_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "5ae1f475dad0f001d7f6effd6b3c3135855177f98fefae11ce30c9bff3fa10eb",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Why_00000A0C_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "f6dad15ba4e26d34b5af961a079c7c442dc2f6e9a0a277a450df786ac7fbc9a1",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Wild_00000A3D_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "c69755f03c44820e353726eb8d3dc5624bc4389f02c84f7eec45520fb3e02f4b",
+      "source": "0.2.2"
+    },
+    "Sound/Voice/NiveaFollower.esp/Niv02Voice/Niv02Dlg_Niv02Wild_00000A3E_1.fuz": {
+      "active": "0.2.2",
+      "sha256": "3610330abd5392303b55ca48fa523d1308da6f0f7c0a3c9029e9c2ba446292ac",
+      "source": "0.2.2"
+    },
+    "meshes/Nivea01/Nivea.nif": {
+      "active": "HairFit",
+      "sha256": "d467c5f763d6d182515ef5e4c26fdfd2dac266ab9a01114e0e29f816ff44f0a4",
+      "source": "HairFit"
+    },
+    "textures/Nivea01/braid.dds": {
+      "active": "0.2.2",
+      "sha256": "e1bf379b923fe0244ebfdce0119ece5dd5ad898ac04c73d9a1c911f6fe22dd43",
+      "source": "0.2.2"
+    },
+    "textures/Nivea01/bridal54.dds": {
+      "active": "V54_Model",
+      "sha256": "0708e70552de979118e101630adedd38ec2e4313bac2d59852302d486856ab5d",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/bridal54_n.dds": {
+      "active": "V54_Model",
+      "sha256": "8e111403827b34bb95bc50ccf372e9c4f24593853da8001e8dc342965ffcd95f",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/face.dds": {
+      "active": "V54_Model",
+      "sha256": "aea1313efb44a24183793cba7dc31e590a17dd2b7ed7f8daefc179e2a88ba92f",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/finery.dds": {
+      "active": "V54_Model",
+      "sha256": "a6aec2f8534ae8572526339508ca2f9ea577f43b7b1867c01768feb49bceded6",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/finery_n.dds": {
+      "active": "V54_Model",
+      "sha256": "43620922d507fc69992984bde7c9d32f832710360f9f6da87ff481a174b10e0a",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/iris54.dds": {
+      "active": "V54_Model",
+      "sha256": "332bfa8ce069ffcdee6c33c843ee070f80b97fc3d51ce86154aff81a16a87674",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/jewel.dds": {
+      "active": "0.2.2",
+      "sha256": "28e8f74ef07a5954564f5e4a27653d1cc1dfeca5be9f72de54bcbcd969046e7f",
+      "source": "0.2.2"
+    },
+    "textures/Nivea01/lash54.dds": {
+      "active": "V54_Model",
+      "sha256": "4eea04c1248992b666379d1eb89b86ed752b9634b494f532db763d077d6655d3",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/locks.dds": {
+      "active": "V54_Model",
+      "sha256": "de518fb5e39cc179711fcc198ea91b1d31ec0bd5a02c9a306bfbddfa7e8c906d",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/pearl54_n.dds": {
+      "active": "V54_Model",
+      "sha256": "0730d84e3f1e51141f9481130300daddc558b25fed0d279b5cb1cadaad2a649e",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/pumps.dds": {
+      "active": "0.2.2",
+      "sha256": "dc2eb5760ac4e009bf67638d21f9f2104ec5bf3293183e56625f2c2f8cc3d70b",
+      "source": "0.2.2"
+    },
+    "textures/Nivea01/satin.dds": {
+      "active": "0.2.2",
+      "sha256": "0cf9f12ad82bc40ac019d051193200f6cde972bfbe0a2f46494a632808b8d19b",
+      "source": "0.2.2"
+    },
+    "textures/Nivea01/satin_n.dds": {
+      "active": "0.2.2",
+      "sha256": "6a4beb7f9584d73310dda672b1c43e215b4585dd2dbc5ffd283387fc97bea987",
+      "source": "0.2.2"
+    },
+    "textures/Nivea01/silk.dds": {
+      "active": "V54_Model",
+      "sha256": "02b19a79153430abc11e434465ee066b35deaa0adfc6b0a37a7f15dd55881a5f",
+      "source": "V54_Model"
+    },
+    "textures/Nivea01/silk_n.dds": {
+      "active": "V54_Model",
+      "sha256": "f74d51f8fb2f3512703a0e28ae7ce46c1ddb0037313a6cf9311fc9032549ab61",
+      "source": "V54_Model"
+    }
+  },
+  "merged_sha256": "f95901058aa58ffcccec4eeb3ae559e1569293d03ecc18475222693f69c08958",
+  "mesh": {
+    "directly_referenced_dds": 15,
+    "forehead_sample_gap": 0.975907,
+    "shapes": 94,
+    "triangles": 344265,
+    "vertices": 235853
+  },
+  "nff_hashes": {
+    "Scripts/DialogueFollowerScript.pex": "9ddbc43b888b0751e0fc218b059a938adaf8a36abeba8e4b64e9ca58e69dfca2",
+    "Scripts/FollowerAliasScript.pex": "c8350fc9b5dc0102cec8889e1e2b53a045239a47178aa74fb828f92ed9a5e692",
+    "Scripts/nwsFollowerControllerScript.pex": "56978adf0975177773ea1ce8e212d774bc3df154b8ffe970e2eac0bedd3011c5",
+    "nwsFollowerFramework.esp": "ce41d1cf8e8deeaf9584c6533a4522b3e860b299c97161c023f1951b007bb5a5"
+  },
+  "no_stale_voice_paths": true,
+  "phase": "before",
+  "scope": "Static loose files, profile order and binary headers only. No game or live USVFS.",
+  "source_layers_sha256": {
+    "0.2.2": "13a27d2a265721f00f1e909f0efc2e19e81a55e832d29ac153b0fda87e5a9b95",
+    "HairFit": "106435cb26d9bad35580e6924529bd3f8b66da4e4e66fbe5b23caea4f0dc9be9",
+    "V54_Model": "76a21f46ca28919b48dae99e9e2e11dc8e8cf8afc4a58e4e9ce0817d8b98468a"
+  },
+  "status": "PASS",
+  "zip_sha256": "e4c909c391b10d1b3ce8ae4f6914f18d399bc36a41c2e642fc0c285923ea101e"
+}
