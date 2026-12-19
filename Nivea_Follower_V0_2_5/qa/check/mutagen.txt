@@ -1,0 +1,42 @@
+Mutagen.Bethesda.Skyrim 0.49.0 / SkyrimSE / strict UTF-8
+ESP SHA256 8BB84691FB1D540FF36351DC1647D31683ECD7F761C5D0757EE42A3DC90460FD
+144 records, 1753 non-null links
+NivD1 273 NivD1Controller alias=0/Reference/000014:Skyrim.esm VMAD=000C00:NiveaFollower.esp/0/NivD1Player
+PASS 87 legacy records against normalized 0.2.4 digest, 5 globals, SGE quest and Player alias
+001001 NV_D1_DAILY_HELLO_01 Niv02Hello NivD1I001 CTDA=25 GLOB=C01:1 早啊，睡得怎么样？
+001003 NV_D1_DAILY_HERE_01 Niv02Hello NivD1I003 CTDA=25 GLOB=C01:3 嗯，你说。我听着呢。
+001004 NV_D1_DAILY_BACK_01 Niv02Hello NivD1I004 CTDA=23 GLOB=C01:4 回来啦？我刚好歇够了。
+001002 NV_D1_DAILY_ASK_01 Niv02Chat NivD1I002 CTDA=21 GLOB=C02:2 嗯？想聊什么？
+001008 NV_D1_DAILY_DAY_01 Niv02Chat NivD1I008 CTDA=24 GLOB=C02:8 今天过得好快啊。你觉得呢？
+00100D NV_D1_CHAT_PAGE_O ND1Idle NivD1I013 CTDA=24 GLOB=C03:13 哎，等一下，翻回去。我还没看完呢。
+00100F NV_D1_CHAT_PAGE_A2 ND1Idle NivD1I015 CTDA=24 GLOB=C03:15 嘿嘿，这回我比你快。
+001011 NV_D1_CHAT_PAGE_B2 ND1Idle NivD1I017 CTDA=24 GLOB=C03:17 又吃苹果派啊？嗯，我就知道。
+001012 NV_D1_CHAT_RAIN_O ND1Idle NivD1I018 CTDA=24 GLOB=C03:18 你帮我看看，我这边头发是不是挂在角上了？
+001014 NV_D1_CHAT_RAIN_A2 ND1Idle NivD1I020 CTDA=24 GLOB=C03:20 又挂住了。你上回怎么弄开的来着？
+001016 NV_D1_CHAT_RAIN_B2 ND1Idle NivD1I022 CTDA=24 GLOB=C03:22 我想过了。两条辫子呢？……算了，你先别笑。
+001017 NV_D1_CHAT_BED_O ND1Idle NivD1I023 CTDA=24 GLOB=C03:23 你困不困？我有点困了，可我还不想睡。
+001019 NV_D1_CHAT_BED_A2 ND1Idle NivD1I025 CTDA=24 GLOB=C03:25 昨晚那个问题，我好像问完就睡着了。你答了吗？
+00101B NV_D1_CHAT_BED_B2 ND1Idle NivD1I027 CTDA=24 GLOB=C03:27 嗯，我醒了。眼睛得再睡一会儿。
+001034 NV_D1_WHO_FAR_O ND1Idle NivD1I052 CTDA=24 GLOB=C03:52 哎，刚才听法仁加说话，我突然有点担心。
+001082 NV_D1_ACTION_BOOK_01 ND1Idle NivD1I130 CTDA=24 GLOB=C03:130 你看完啦？我才看到一半。
+001084 NV_D1_ACTION_HERB_01 ND1Idle NivD1I132 CTDA=24 GLOB=C03:132 蓝山花单独包啊。我上次随手一夹，半本书都蓝了。
+001086 NV_D1_ACTION_SWIM_01 ND1Idle NivD1I134 CTDA=24 GLOB=C03:134 你往那边站一点。我要抖抖翅膀了。
+001089 NV_D1_ACTION_BREW_01 ND1Idle NivD1I137 CTDA=24 GLOB=C03:137 给我闻一下？嗯……你先把瓶塞塞回去吧。
+00108D NV_D1_ACTION_SNEAK_01 ND1Idle NivD1I141 CTDA=24 GLOB=C03:141 可以直起腰了吧？我的尾巴都快打结了。
+001091 NV_D1_SKY_RAIN_01 ND1Idle NivD1I145 CTDA=24 GLOB=C03:145 雨水沿着角往下淌，正好滴进领口。两边都是。
+001092 NV_D1_SKY_DRY_01 ND1Idle NivD1I146 CTDA=24 GLOB=C03:146 雨是停了。我翅膀还在下。
+00109F NV_D1_INN_PIE_01 ND1Idle NivD1I159 CTDA=24 GLOB=C03:159 等一下。你刚吃的……是最后一块吗？
+0010A0 NV_D1_INN_HOME_01 ND1Idle NivD1I160 CTDA=24 GLOB=C03:160 到家啦。……嗯，我喜欢这么说。
+0010A4 NV_D1_INN_WAKE_01 ND1Idle NivD1I164 CTDA=24 GLOB=C03:164 早。先别急着穿靴子，今天想去哪儿？
+0010A5 NV_D1_INN_LATE_01 ND1Idle NivD1I165 CTDA=24 GLOB=C03:165 你也跟自己说再看一页啊？
+00100E NV_D1_CHAT_PAGE_A ND1R014 NivD1I014 CTDA=22 GLOB=C04:13 你读到哪儿了？……哦，那你得等我看完这两页。
+001010 NV_D1_CHAT_PAGE_B ND1R016 NivD1I016 CTDA=22 GLOB=C04:13 读过啊。你吃过苹果派，以后就不吃了吗？
+001013 NV_D1_CHAT_RAIN_A ND1R019 NivD1I019 CTDA=22 GLOB=C04:18 轻点轻点……好了，谢谢。你手怎么比我还凉啊？
+001015 NV_D1_CHAT_RAIN_B ND1R021 NivD1I021 CTDA=22 GLOB=C04:18 扎过。两只角，一条辫子。你猜最后绕成什么样了？
+001018 NV_D1_CHAT_BED_A ND1R024 NivD1I024 CTDA=22 GLOB=C04:23 好啊。哎，你小时候睡不着，会不会把枕头翻过来，挑凉的那面睡？
+00101A NV_D1_CHAT_BED_B ND1R026 NivD1I026 CTDA=22 GLOB=C04:23 好吧……那明早你来叫我。我起床前说的话都不算数。
+001035 NV_D1_WHO_FAR_A ND1R053 NivD1I053 CTDA=22 GLOB=C04:52 没。我给你讲附魔的时候，是不是也这副表情啊？下次你拽我一下。
+001036 NV_D1_WHO_FAR_B ND1R054 NivD1I054 CTDA=22 GLOB=C04:52 你早就看出来啦？那怎么不早点打断我啊？
+D1 CTDA: GetActorValue=32, GetCombatState=68, GetCurrentTime=3, GetDead=68, GetDistance=34, GetFactionRank=34, GetGlobalValue=55, GetInFaction=34, GetIsAlerted=68, GetIsID=34, GetIsReference=34, GetIsVoiceType=34, GetPlayerTeammate=34, GetStage=34, IsInCombat=68, IsInDialogueWithPlayer=24, IsInInterior=4, IsInScene=68, IsSneaking=68
+PASS 19 top levels, 37 topics, 39 old + 34 D1 INFO, 798 D1 CTDA, 45 INFO VMAD; D1 begin/end=34/34; both recruitment routes and 2 cooldowns.
+Static plugin readback only. No game, scripts or audio were run.

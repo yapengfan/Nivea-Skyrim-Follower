@@ -1,0 +1,50 @@
+{
+  "simulation/test_daily.py": {
+    "passed": 19,
+    "tests": [
+      "test_all_57_singles_require_their_facts",
+      "test_all_nine_cities_and_four_heard_gates",
+      "test_all_six_callback_pairs_after_save_dismiss_and_rehire",
+      "test_blocks_and_fresh_proof",
+      "test_every_city_first_arrival_and_landmark",
+      "test_farengar_after_leaving_only_until_day_end",
+      "test_full_catalog_and_mutually_exclusive_26_pairs",
+      "test_interruption_is_not_a_completed_once",
+      "test_legacy_dedup_and_explicit_talk",
+      "test_missed_morning_and_expired_fork",
+      "test_no_completion_no_memory",
+      "test_page_and_pie_priority",
+      "test_player_conversations_time_out_or_end_when_leaving",
+      "test_priority_and_reject_unrelated_legacy_trigger",
+      "test_rare_three_days_and_no_consecutive_repeat",
+      "test_realtime_cooldown_recheck_and_stay",
+      "test_serana_meeko_lydia",
+      "test_unknown_facts_and_interrupted_saves",
+      "test_visit_alone_does_not_unlock_a_story"
+    ],
+    "runtime": "offline fixtures"
+  },
+  "qa/runtime.py": {
+    "passed": 17,
+    "tests": [
+      "test_blockers",
+      "test_cooldown_preserves_only_timely_lines",
+      "test_far_invalidated",
+      "test_farewell",
+      "test_heard_before_follow",
+      "test_location_cancels_unanswered",
+      "test_manual_topics",
+      "test_more_events",
+      "test_morning",
+      "test_night",
+      "test_no_false_completion",
+      "test_no_house_inn_confusion",
+      "test_old_cooldown",
+      "test_page_A_or_B",
+      "test_rain",
+      "test_rare_interval",
+      "test_refuse_invalid_book"
+    ],
+    "runtime": "offline fixtures"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "profile": "Nivea01Test",
+  "active": "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST",
+  "disabled_rollback": "NiveaFollower_SE_0.2.4_NFF_EN_ZH_TEST",
+  "old_files_verified": 277,
+  "previous_layers": {
+    "0.1_TEST": 13,
+    "0.2.0_EN_ZH_TEST": 56,
+    "0.2.1_V54_Model": 12,
+    "0.2.1a_HairFit": 1,
+    "0.2.2_NFF_EN_ZH_TEST": 61,
+    "0.2.3_NFF_EN_ZH_TEST": 66,
+    "0.2.3a_NeckFit": 1,
+    "0.2.3b_NeckSupport": 1,
+    "0.2.4_NFF_EN_ZH_TEST": 66
+  },
+  "installed_count": 137,
+  "installed_tree_sha256": "0f8589c81ee80d164b900ff9988825d1a010ff114775e0ffe6977fdae2a86d9b",
+  "types": {
+    ".esp": 1,
+    ".seq": 1,
+    ".dds": 16,
+    ".nif": 1,
+    ".fuz": 73,
+    ".pex": 45
+  },
+  "inherited_unchanged": 64,
+  "provider_matches": 137,
+  "esp_sha256": "8bb84691fb1d540ff36351dc1647d31683ecd7f761c5d0757ee42a3dc90460fd",
+  "mesh_sha256": "451040a7b204a7514fdbb8e40b31e925c68598496a663fb2e054da26e07e854d",
+  "stale_voice_files": 0,
+  "dependency_hashes_verified": 12,
+  "nff_before_nivea": true,
+  "nff": true,
+  "po3": true,
+  "skse": true,
+  "address_library": true,
+  "scope": "Profile, loose files and dependency hashes. No live USVFS, save or game checks."
+}
