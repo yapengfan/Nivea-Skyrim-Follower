@@ -1,0 +1,13 @@
+/build/
+/dist/
+/deployment/
+*.zip
+*.log
+*.fuz
+*.wav
+*.blend
+*.nif
+*.dll
+*.ini
+*.ess
+*.skse

@@ -1,0 +1,182 @@
+{
+  "magic": {
+    "neck_skin_p95": {
+      "frames": 200,
+      "before_peak": 0.65017,
+      "after_peak": 0.07049,
+      "before_mean": 0.56335,
+      "after_mean": 0.04108,
+      "improved": 200,
+      "worst_delta": -0.34573
+    },
+    "neck_collar_p95": {
+      "frames": 200,
+      "before_peak": 0.30515,
+      "after_peak": 0.20762,
+      "before_mean": 0.26652,
+      "after_mean": 0.14546,
+      "improved": 200,
+      "worst_delta": -0.05055
+    }
+  },
+  "unarmed": {
+    "neck_skin_p95": {
+      "frames": 240,
+      "before_peak": 0.48457,
+      "after_peak": 0.06696,
+      "before_mean": 0.33918,
+      "after_mean": 0.04233,
+      "improved": 240,
+      "worst_delta": -0.06821
+    },
+    "neck_collar_p95": {
+      "frames": 240,
+      "before_peak": 0.30637,
+      "after_peak": 0.22855,
+      "before_mean": 0.22515,
+      "after_mean": 0.14726,
+      "improved": 240,
+      "worst_delta": -0.03485
+    }
+  },
+  "wall": {
+    "neck_skin_p95": {
+      "frames": 900,
+      "before_peak": 0.35218,
+      "after_peak": 0.07384,
+      "before_mean": 0.19498,
+      "after_mean": 0.05957,
+      "improved": 900,
+      "worst_delta": -0.00921
+    },
+    "neck_collar_p95": {
+      "frames": 900,
+      "before_peak": 0.29974,
+      "after_peak": 0.16284,
+      "before_mean": 0.21224,
+      "after_mean": 0.1217,
+      "improved": 900,
+      "worst_delta": -0.03122
+    }
+  },
+  "walk": {
+    "neck_skin_p95": {
+      "frames": 35,
+      "before_peak": 0.06975,
+      "after_peak": 0.01505,
+      "before_mean": 0.06293,
+      "after_mean": 0.01284,
+      "improved": 35,
+      "worst_delta": -0.0445
+    },
+    "neck_collar_p95": {
+      "frames": 35,
+      "before_peak": 0.05065,
+      "after_peak": 0.01253,
+      "before_mean": 0.04179,
+      "after_mean": 0.0106,
+      "improved": 35,
+      "worst_delta": -0.0265
+    }
+  },
+  "run": {
+    "neck_skin_p95": {
+      "frames": 41,
+      "before_peak": 0.06203,
+      "after_peak": 0.04482,
+      "before_mean": 0.05165,
+      "after_mean": 0.03388,
+      "improved": 41,
+      "worst_delta": -0.00902
+    },
+    "neck_collar_p95": {
+      "frames": 41,
+      "before_peak": 0.0769,
+      "after_peak": 0.06551,
+      "before_mean": 0.06536,
+      "after_mean": 0.04987,
+      "improved": 41,
+      "worst_delta": -0.00789
+    }
+  },
+  "sword": {
+    "neck_skin_p95": {
+      "frames": 270,
+      "before_peak": 0.45679,
+      "after_peak": 0.06886,
+      "before_mean": 0.38107,
+      "after_mean": 0.04465,
+      "improved": 270,
+      "worst_delta": -0.20096
+    },
+    "neck_collar_p95": {
+      "frames": 270,
+      "before_peak": 0.26922,
+      "after_peak": 0.19065,
+      "before_mean": 0.22783,
+      "after_mean": 0.13462,
+      "improved": 270,
+      "worst_delta": -0.04403
+    }
+  },
+  "counter": {
+    "neck_skin_p95": {
+      "frames": 900,
+      "before_peak": 0.47784,
+      "after_peak": 0.06783,
+      "before_mean": 0.37855,
+      "after_mean": 0.0464,
+      "improved": 900,
+      "worst_delta": -0.2651
+    },
+    "neck_collar_p95": {
+      "frames": 900,
+      "before_peak": 0.29044,
+      "after_peak": 0.1762,
+      "before_mean": 0.24531,
+      "after_mean": 0.11621,
+      "improved": 900,
+      "worst_delta": -0.05476
+    }
+  },
+  "restwall": {
+    "neck_skin_p95": {
+      "frames": 1200,
+      "before_peak": 0.36744,
+      "after_peak": 0.0913,
+      "before_mean": 0.32948,
+      "after_mean": 0.0767,
+      "improved": 1200,
+      "worst_delta": -0.23749
+    },
+    "neck_collar_p95": {
+      "frames": 1200,
+      "before_peak": 0.28708,
+      "after_peak": 0.10542,
+      "before_mean": 0.24949,
+      "after_mean": 0.08418,
+      "improved": 1200,
+      "worst_delta": -0.15357
+    }
+  },
+  "all": {
+    "neck_skin_p95": {
+      "frames": 3786,
+      "before_peak": 0.65017,
+      "after_peak": 0.0913,
+      "before_mean": 0.32035,
+      "after_mean": 0.05802,
+      "improved": 3786,
+      "worst_delta": -0.00902
+    },
+    "neck_collar_p95": {
+      "frames": 3786,
+      "before_peak": 0.30637,
+      "after_peak": 0.22855,
+      "before_mean": 0.23354,
+      "after_mean": 0.11049,
+      "improved": 3786,
+      "worst_delta": -0.00789
+    }
+  }
+}

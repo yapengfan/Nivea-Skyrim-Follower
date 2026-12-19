@@ -1,0 +1,507 @@
+{
+  "ok": true,
+  "sha256": "451040a7b204a7514fdbb8e40b31e925c68598496a663fb2e054da26e07e854d",
+  "shapes": 94,
+  "vertices": 235853,
+  "triangles": 344265,
+  "bones": 47,
+  "influences_0_to_4": [
+    0,
+    58146,
+    122793,
+    46077,
+    8837
+  ],
+  "max_weight_error": 0.0003662109375,
+  "palettes_changed": [
+    "Niv04_silk",
+    "Niv06_silk",
+    "Niv30_jewel",
+    "Niv36_jewel",
+    "Niv38_face",
+    "Niv39_face",
+    "Niv40_braid",
+    "Niv52_braid",
+    "Niv53_locks",
+    "Niv54_locks",
+    "Niv55_locks",
+    "Niv56_locks",
+    "Niv57_locks",
+    "Niv58_locks",
+    "Niv63_locks",
+    "Niv64_locks",
+    "Niv65_locks",
+    "Niv66_locks",
+    "Niv67_locks",
+    "Niv68_locks",
+    "Niv69_locks",
+    "Niv70_locks",
+    "Niv71_locks",
+    "Niv72_locks",
+    "Niv73_locks",
+    "Niv74_locks",
+    "Niv85_bridal",
+    "Niv92_lid",
+    "Niv93_lid",
+    "Niv94_lid",
+    "Niv95_lid",
+    "Niv96_iris",
+    "Niv97_iris",
+    "Niv98_lash",
+    "Niv99_lash"
+  ],
+  "changed": {
+    "Niv00_silk": {
+      "count": 1457,
+      "z": [
+        100.9512,
+        109.104
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv04_silk": {
+      "count": 507,
+      "z": [
+        119.8345,
+        133.9673
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv06_silk": {
+      "count": 514,
+      "z": [
+        119.8345,
+        133.9673
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv30_jewel": {
+      "count": 266,
+      "z": [
+        108.7114,
+        117.021
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv36_jewel": {
+      "count": 1036,
+      "z": [
+        105.5453,
+        110.409
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv37_face": {
+      "count": 10501,
+      "z": [
+        90.1111,
+        132.5278
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv38_face": {
+      "count": 921,
+      "z": [
+        111.3921,
+        111.5542
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv39_face": {
+      "count": 560,
+      "z": [
+        111.2381,
+        111.5647
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv40_braid": {
+      "count": 3227,
+      "z": [
+        116.548,
+        121.9485
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv52_braid": {
+      "count": 3237,
+      "z": [
+        105.5098,
+        110.6405
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv53_locks": {
+      "count": 1523,
+      "z": [
+        117.3826,
+        127.4365
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv54_locks": {
+      "count": 2197,
+      "z": [
+        99.2933,
+        119.9945
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv55_locks": {
+      "count": 4435,
+      "z": [
+        90.0199,
+        127.1088
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv56_locks": {
+      "count": 6575,
+      "z": [
+        116.004,
+        125.5113
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv57_locks": {
+      "count": 4380,
+      "z": [
+        111.2039,
+        124.5068
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv58_locks": {
+      "count": 2450,
+      "z": [
+        111.7075,
+        123.9301
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv63_locks": {
+      "count": 1319,
+      "z": [
+        108.342,
+        127.9233
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv64_locks": {
+      "count": 1258,
+      "z": [
+        108.5113,
+        127.0941
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv65_locks": {
+      "count": 1025,
+      "z": [
+        90.0858,
+        105.1014
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv66_locks": {
+      "count": 1062,
+      "z": [
+        90.0177,
+        104.7599
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv67_locks": {
+      "count": 1553,
+      "z": [
+        90.1924,
+        114.4063
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv68_locks": {
+      "count": 1638,
+      "z": [
+        90.1368,
+        115.0503
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv69_locks": {
+      "count": 218,
+      "z": [
+        90.1492,
+        91.598
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv70_locks": {
+      "count": 251,
+      "z": [
+        90.0182,
+        92.8614
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv71_locks": {
+      "count": 904,
+      "z": [
+        116.4444,
+        126.7755
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv72_locks": {
+      "count": 787,
+      "z": [
+        117.3804,
+        127.6694
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv73_locks": {
+      "count": 905,
+      "z": [
+        112.1558,
+        125.4472
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv74_locks": {
+      "count": 884,
+      "z": [
+        112.34,
+        124.4889
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv78_bridal": {
+      "count": 696,
+      "z": [
+        100.446,
+        104.0698
+      ],
+      "bones": [
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv79_bridal": {
+      "count": 3555,
+      "z": [
+        100.5073,
+        106.9812
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv80_bridal": {
+      "count": 569,
+      "z": [
+        100.3122,
+        104.989
+      ],
+      "bones": [
+        "NPC Neck [Neck]",
+        "NPC Spine2 [Spn2]"
+      ]
+    },
+    "Niv85_bridal": {
+      "count": 2171,
+      "z": [
+        108.4257,
+        112.9104
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv92_lid": {
+      "count": 210,
+      "z": [
+        115.2309,
+        116.0629
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv93_lid": {
+      "count": 210,
+      "z": [
+        115.2309,
+        116.0628
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv94_lid": {
+      "count": 210,
+      "z": [
+        114.6529,
+        115.6593
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv95_lid": {
+      "count": 210,
+      "z": [
+        114.6529,
+        115.6596
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv96_iris": {
+      "count": 3391,
+      "z": [
+        114.6625,
+        116.0454
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv97_iris": {
+      "count": 3386,
+      "z": [
+        114.6624,
+        116.0453
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv98_lash": {
+      "count": 4677,
+      "z": [
+        114.2844,
+        116.7077
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    },
+    "Niv99_lash": {
+      "count": 4677,
+      "z": [
+        114.2844,
+        116.7076
+      ],
+      "bones": [
+        "NPC Head [Head]",
+        "NPC Neck [Neck]"
+      ]
+    }
+  },
+  "errors": []
+}
