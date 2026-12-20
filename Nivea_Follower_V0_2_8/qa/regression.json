@@ -1,0 +1,12 @@
+{
+  "core": 22,
+  "world": 43,
+  "cities": 60,
+  "people": 68,
+  "systems": 17,
+  "runtime": 17,
+  "test_daily": 19,
+  "total": 246,
+  "version": "0.2.8",
+  "notes": "The original D1 Lab command case reads the frozen R1 lab overlay. D2 QA has a separate test. The editorial cases are independent of PEX."
+}

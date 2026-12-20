@@ -1,0 +1,879 @@
+{
+  "api": [
+    "Actor.Actor Function GetDialogueTarget() native",
+    "Actor.Actor Function GetKiller() native",
+    "Actor.Bool Function HasLOS(ObjectReference arg0) native",
+    "Actor.Bool Function HasMagicEffect(MagicEffect arg0) native",
+    "Actor.Bool Function HasSpell(Form arg0) native",
+    "Actor.Bool Function IsAlerted() native",
+    "Actor.Bool Function IsArrested() native",
+    "Actor.Bool Function IsBleedingOut() native",
+    "Actor.Bool Function IsBribed() native",
+    "Actor.Bool Function IsChild() native",
+    "Actor.Bool Function IsDead() native",
+    "Actor.Bool Function IsEquipped(Form arg0) native",
+    "Actor.Bool Function IsGuard() native",
+    "Actor.Bool Function IsHostileToActor(Actor arg0) native",
+    "Actor.Bool Function IsInCombat() native",
+    "Actor.Bool Function IsInFaction(Faction arg0) native",
+    "Actor.Bool Function IsIntimidated() native",
+    "Actor.Bool Function IsOnMount() native",
+    "Actor.Bool Function IsPlayerTeammate() native",
+    "Actor.Bool Function IsRunning() native",
+    "Actor.Bool Function IsSneaking() native",
+    "Actor.Bool Function IsSprinting() native",
+    "Actor.Bool Function IsSwimming() native",
+    "Actor.Bool Function IsTrespassing() native",
+    "Actor.Bool Function IsWeaponDrawn() native",
+    "Actor.Event OnObjectEquipped(Form arg0, ObjectReference arg1)",
+    "Actor.Event OnPlayerFastTravelEnd(Float arg0)",
+    "Actor.Event OnPlayerLoadGame()",
+    "Actor.Event OnSit(ObjectReference arg0)",
+    "Actor.Float Function GetActorValue(String arg0) native",
+    "Actor.Float Function GetActorValuePercentage(String arg0) native",
+    "Actor.Float Function GetBaseActorValue(String arg0) native",
+    "Actor.Float Function GetLightLevel() native",
+    "Actor.Form Function GetWornForm(Int arg0) native",
+    "Actor.Function AddToFaction(Faction arg0) native",
+    "Actor.Function RemoveFromFaction(Faction arg0) native",
+    "Actor.Int Function GetCombatState() native",
+    "Actor.Int Function GetFactionRank(Faction arg0) native",
+    "Actor.Int Function GetRelationshipRank(Actor arg0) native",
+    "Actor.Int Function GetSitState() native",
+    "Actor.Int Function GetSleepState() native",
+    "Actor.ObjectReference Function GetFurnitureReference() native",
+    "Actor.Spell Function GetEquippedSpell(Int arg0) native",
+    "Actor.Weapon Function GetEquippedWeapon(Bool arg0) native",
+    "Actor.actorbase Function GetActorBase() native",
+    "ActorBase.Float Function GetWeight() native",
+    "Alias.Bool Function RegisterForAnimationEvent(ObjectReference arg0, String arg1) native",
+    "Alias.Event OnAnimationEvent(ObjectReference arg0, String arg1)",
+    "Alias.Event OnKeyDown(Int arg0)",
+    "Alias.Event OnMenuClose(String arg0)",
+    "Alias.Event OnMenuOpen(String arg0)",
+    "Alias.Event OnSleepStart(Float arg0, Float arg1)",
+    "Alias.Event OnSleepStop(Bool arg0)",
+    "Alias.Event OnUpdate()",
+    "Alias.Function RegisterForKey(Int arg0) native",
+    "Alias.Function RegisterForMenu(String arg0) native",
+    "Alias.Function RegisterForSingleUpdate(Float arg0) native",
+    "Alias.Function RegisterForSleep() native",
+    "Alias.Function UnregisterForKey(Int arg0) native",
+    "Alias.Function UnregisterForUpdate() native",
+    "Alias.Quest Function GetOwningQuest() native",
+    "Book.Spell Function GetSpell() native",
+    "Cell.ActorBase Function GetActorOwner() native",
+    "Cell.Bool Function IsInterior() native",
+    "Cell.Faction Function GetFactionOwner() native",
+    "Cell.Float Function GetActualWaterLevel() native",
+    "Debug.Function Trace(String arg0, Int arg1) global native",
+    "Form.Bool Function HasKeyword(Keyword arg0) native",
+    "Form.Bool Function RegisterForAnimationEvent(ObjectReference arg0, String arg1) native",
+    "Form.Event OnAnimationEvent(ObjectReference arg0, String arg1)",
+    "Form.Event OnKeyDown(Int arg0)",
+    "Form.Event OnMenuClose(String arg0)",
+    "Form.Event OnMenuOpen(String arg0)",
+    "Form.Event OnSleepStart(Float arg0, Float arg1)",
+    "Form.Event OnSleepStop(Bool arg0)",
+    "Form.Event OnUpdate()",
+    "Form.Float Function GetWeight() native",
+    "Form.Function RegisterForKey(Int arg0) native",
+    "Form.Function RegisterForMenu(String arg0) native",
+    "Form.Function RegisterForSingleUpdate(Float arg0) native",
+    "Form.Function RegisterForSleep() native",
+    "Form.Function UnregisterForKey(Int arg0) native",
+    "Form.Function UnregisterForUpdate() native",
+    "Form.Int Function GetFormID() native",
+    "Form.Int Function GetType() native",
+    "FormList.Int Function Find(Form arg0) native",
+    "Game.Actor Function GetPlayer() global native",
+    "Game.Bool Function IsActivateControlsEnabled() global native",
+    "Game.Bool Function IsMovementControlsEnabled() global native",
+    "Game.Form Function GetForm(Int arg0) global native",
+    "Game.Form Function GetFormFromFile(Int arg0, String arg1) global native",
+    "Game.Int Function GetModByName(String arg0) global native",
+    "Game.Int Function QueryStat(String arg0) global native",
+    "Game.ObjectReference Function FindClosestReferenceOfTypeFromRef(Form arg0, ObjectReference arg1, Float arg2) global native",
+    "Game.ObjectReference Function GetCurrentCrosshairRef() global native",
+    "Game.ObjectReference Function GetDialogueTarget() global native",
+    "GlobalVariable.Float Function GetValue() native",
+    "GlobalVariable.Function SetValue(Float arg0) native",
+    "Keyword.String Function GetString() native",
+    "LeveledItem.Form Function GetNthForm(Int arg0) native",
+    "Location.Bool Function IsChild(Location arg0) native",
+    "Location.Bool Function IsCleared() native",
+    "LocationAlias.Location Function GetLocation() native",
+    "Math.Float Function abs(Float arg0) global native",
+    "ObjectReference.ActorBase Function GetActorOwner() native",
+    "ObjectReference.Bool Function Is3DLoaded() native",
+    "ObjectReference.Bool Function IsActivationBlocked() native",
+    "ObjectReference.Bool Function IsDeleted() native",
+    "ObjectReference.Bool Function IsDisabled() native",
+    "ObjectReference.Bool Function IsFurnitureInUse(Bool arg0) native",
+    "ObjectReference.Bool Function IsInDialogueWithPlayer() native",
+    "ObjectReference.Bool Function IsInInterior() native",
+    "ObjectReference.Bool Function IsInLocation(location arg0) native",
+    "ObjectReference.Bool Function IsLocked() native",
+    "ObjectReference.Event OnItemAdded(Form arg0, Int arg1, ObjectReference arg2, ObjectReference arg3)",
+    "ObjectReference.Event OnItemRemoved(Form arg0, Int arg1, ObjectReference arg2, ObjectReference arg3)",
+    "ObjectReference.Event OnMagicEffectApply(ObjectReference arg0, MagicEffect arg1)",
+    "ObjectReference.Event OnSpellCast(Form arg0)",
+    "ObjectReference.Event OnWardHit(ObjectReference arg0, Spell arg1, Int arg2)",
+    "ObjectReference.Faction Function GetFactionOwner() native",
+    "ObjectReference.Float Function GetAngleZ() native",
+    "ObjectReference.Float Function GetAnimationVariableFloat(String arg0) native",
+    "ObjectReference.Float Function GetHeadingAngle(ObjectReference arg0) native",
+    "ObjectReference.Float Function GetPositionX() native",
+    "ObjectReference.Float Function GetPositionY() native",
+    "ObjectReference.Float Function GetPositionZ() native",
+    "ObjectReference.Float Function getDistance(ObjectReference arg0) native",
+    "ObjectReference.Form Function GetBaseObject() native",
+    "ObjectReference.Form Function GetNthForm(Int arg0) native",
+    "ObjectReference.Form[] Function GetContainerForms() native",
+    "ObjectReference.Function AddInventoryEventFilter(Form arg0) native",
+    "ObjectReference.Function RemoveAllInventoryEventFilters() native",
+    "ObjectReference.Int Function GetCurrentDestructionStage() native",
+    "ObjectReference.Int Function GetItemCount(Form arg0) native",
+    "ObjectReference.Int Function GetNumItems() native",
+    "ObjectReference.Int Function GetOpenState() native",
+    "ObjectReference.Scene Function GetCurrentScene() native",
+    "ObjectReference.WorldSpace Function GetWorldSpace() native",
+    "ObjectReference.cell Function GetParentCell() native",
+    "ObjectReference.location Function GetCurrentLocation() native",
+    "PO3_Events_Form.Event OnBookRead(Book arg0)",
+    "PO3_Events_Form.Event OnDragonSoulGained(Float arg0)",
+    "PO3_Events_Form.Event OnItemCrafted(ObjectReference arg0, Location arg1, Form arg2)",
+    "PO3_Events_Form.Event OnItemHarvested(Form arg0)",
+    "PO3_Events_Form.Event OnPlayerFastTravelEnd(Float arg0)",
+    "PO3_Events_Form.Event OnPlayerShoutAttack(Shout arg0)",
+    "PO3_Events_Form.Event OnQuestStageChange(Quest arg0, Int arg1)",
+    "PO3_Events_Form.Function RegisterForBookRead(Form arg0) global native",
+    "PO3_Events_Form.Function RegisterForDragonSoulGained(Form arg0) global native",
+    "PO3_Events_Form.Function RegisterForItemCrafted(Form arg0) global native",
+    "PO3_Events_Form.Function RegisterForItemHarvested(Form arg0) global native",
+    "PO3_Events_Form.Function RegisterForOnPlayerFastTravelEnd(Form arg0) global native",
+    "PO3_Events_Form.Function RegisterForQuestStage(Form arg0, Quest arg1) global native",
+    "PO3_Events_Form.Function RegisterForShoutAttack(Form arg0) global native",
+    "PO3_SKSEFunctions.Bool Function GetOffersServices(Actor arg0) global native",
+    "PO3_SKSEFunctions.Bool Function IsCasting(ObjectReference arg0, Form arg1) global native",
+    "PO3_SKSEFunctions.Bool Function IsQuestItem(ObjectReference arg0) global native",
+    "PO3_SKSEFunctions.Form[] Function GetQuestItems(ObjectReference arg0, Bool arg1, Bool arg2) global native",
+    "PO3_SKSEFunctions.ObjectReference Function GetDoorDestination(ObjectReference arg0) global native",
+    "PO3_SKSEFunctions.ObjectReference Function GetMenuContainer() global native",
+    "PO3_SKSEFunctions.ObjectReference Function GetObjectUnderFeet(Actor arg0) global native",
+    "PO3_SKSEFunctions.ObjectReference[] Function FindAllReferencesOfFormType(ObjectReference arg0, Int arg1, Float arg2) global native",
+    "PO3_SKSEFunctions.ObjectReference[] Function FindAllReferencesWithKeyword(ObjectReference arg0, Form arg1, Float arg2, Bool arg3) global native",
+    "PO3_SKSEFunctions.Quest[] Function GetActiveAssociatedQuests(ObjectReference arg0, Bool arg1) global native",
+    "PO3_SKSEFunctions.String Function GetActiveGamebryoAnimation(ObjectReference arg0) global native",
+    "PO3_SKSEFunctions.String Function GetLandMaterialType(Float arg0, Float arg1, Float arg2) global native",
+    "PO3_SKSEFunctions.String Function GetSurfaceMaterialType(Float arg0, Float arg1, Float arg2) global native",
+    "Package.Quest Function GetOwningQuest() native",
+    "Potion.Bool Function IsFood() native",
+    "Potion.Bool Function IsPoison() native",
+    "Quest.Alias Function GetAlias(Int arg0) native",
+    "Quest.Alias Function GetAliasById(Int arg0) native",
+    "Quest.Bool Function GetStageDone(Int arg0) native",
+    "Quest.Bool Function IsCompleted() native",
+    "Quest.Bool Function IsRunning() native",
+    "Quest.Bool Function IsStageDone(Int arg0) native",
+    "Quest.Int Function GetStage() native",
+    "ReferenceAlias.Actor Function GetActorReference() native",
+    "ReferenceAlias.Event OnItemAdded(Form arg0, Int arg1, ObjectReference arg2, ObjectReference arg3)",
+    "ReferenceAlias.Event OnItemRemoved(Form arg0, Int arg1, ObjectReference arg2, ObjectReference arg3)",
+    "ReferenceAlias.Event OnMagicEffectApply(ObjectReference arg0, MagicEffect arg1)",
+    "ReferenceAlias.Event OnObjectEquipped(Form arg0, ObjectReference arg1)",
+    "ReferenceAlias.Event OnPlayerFastTravelEnd(Float arg0)",
+    "ReferenceAlias.Event OnPlayerLoadGame()",
+    "ReferenceAlias.Event OnSit(ObjectReference arg0)",
+    "ReferenceAlias.Event OnSpellCast(Form arg0)",
+    "ReferenceAlias.Event OnWardHit(ObjectReference arg0, Spell arg1, Int arg2)",
+    "ReferenceAlias.Function AddInventoryEventFilter(Form arg0) native",
+    "ReferenceAlias.Function RemoveAllInventoryEventFilters() native",
+    "ResourceObjectScript.Event OnAnimationEvent(ObjectReference arg0, String arg1)",
+    "Scene.Bool Function IsActionComplete(Int arg0) native",
+    "Scene.Bool Function IsPlaying() native",
+    "Scene.Quest Function GetOwningQuest() native",
+    "StringUtil.Int Function Find(String arg0, String arg1, Int arg2) global native",
+    "TopicInfo.Quest Function GetOwningQuest() native",
+    "UI.Bool Function IsMenuOpen(String arg0) global native",
+    "UI.Bool Function IsTextInputEnabled() global native",
+    "UI.String Function GetString(String arg0, String arg1) global native",
+    "Utility.Bool Function IsInMenuMode() global native",
+    "Utility.Float Function GetCurrentGameTime() global native",
+    "Utility.Float Function GetCurrentRealTime() global native",
+    "Utility.Function WaitMenuMode(Float arg0) global native",
+    "Utility.Int Function RandomInt(Int arg0, Int arg1) global native",
+    "Weather.Float Function GetCurrentWeatherTransition() global native",
+    "Weather.Int Function GetClassification() native",
+    "Weather.Weather Function GetCurrentWeather() global native"
+  ],
+  "scripts": {
+    "NivD1Controller": {
+      "sha256": "849ec28b6dac8f2baa1b2d9738b12716d36a67b7b563c9d78fa1a9a5049c5f27",
+      "parent": "Quest",
+      "functions": 360,
+      "fields": 550
+    },
+    "NivD1Player": {
+      "sha256": "630b1762c6d230a1e2e26f60ac1e5d6945d3eab43d05f7095c88984d331f14ed",
+      "parent": "ReferenceAlias",
+      "functions": 13,
+      "fields": 2
+    },
+    "NivR8I001": {
+      "sha256": "0acb4a4df038c068179718c022f1ca51a0223c966833b8f4647eff18397fa5d6",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I002": {
+      "sha256": "84f357b216157ce129b31ba5ccb50d1e54301764cd243a3d2717c92b1a5092b5",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I003": {
+      "sha256": "151cdc1578576f9a4fb68b144b3b415715d623beeeae42afd5ffe6cc9cf60c5e",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I004": {
+      "sha256": "440df7c4335291eaa3e800c54d6813cda55c60ea073d7d7271a6a4344f711dd8",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I005": {
+      "sha256": "6d5de1894e0bb380b33142cd683ab20eb9b0dbb394bba40332f8107a72cc214f",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I006": {
+      "sha256": "559e518d194b99247ad57ac4b428f17bad16cc3f4138af9fe5f1c83ab5d8cf90",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I007": {
+      "sha256": "c4b97cd5b9b94f2ffbc9dd337d6185cff6056c6c7cbd7aacd7d8115a7dcc497c",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I008": {
+      "sha256": "466715fed0b12fc5de70ec223269054316b39440ca584ebbfecc69031ead6238",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I009": {
+      "sha256": "d39bf9f0d57324cc5c75b0f24a2de73f4ada7e13dc154091d19fbc0a27be7f42",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I010": {
+      "sha256": "8af19b29977393b30e75ab0d953027408866e102a9699d18e61eafa08685f42b",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I011": {
+      "sha256": "e037afffb153b5ac1c627bff63e8952f236e8f1714eff25d7ecf9da23416c68f",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I012": {
+      "sha256": "344550961bc16a64b421feb02d9211fe0dd6a86b82b0dbf275f1718919e4477b",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I013": {
+      "sha256": "9ade9e38a9d4ac179a0ca4899e7255861470907506f9c9cdafb2819c5470fd55",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I014": {
+      "sha256": "38bb69c6e1bc1f844f1b5ef88ebcb6202f5da3d613571c2aaa9de5558ce16e3f",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I015": {
+      "sha256": "590fecb43db9d6b95328492daa1f31986bc3fbed7b6157d73ccf6314f0da9534",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I016": {
+      "sha256": "a17f388ddbc04b2bacf7d47bf20c2dd64e6fee6c00e0be348b936640177d6a37",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I017": {
+      "sha256": "2f30948c734e7bc19b529ecb274df42539318b36454642fd8fbb1118a66a439a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I018": {
+      "sha256": "f1fdc8fca16830f7b12344a7ae0e125ad92262de8e6fbf9a81c271fe831d8553",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I019": {
+      "sha256": "fe2e47856d1011660df93c26a6341a34006dae257e07ec3900cd60d2d145dc03",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I020": {
+      "sha256": "53d1b2f9fff11944eeffd5572e96f26b6f55483e8a393816759fbd1d5dd94d58",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I021": {
+      "sha256": "2d1dd1b2b2d37848f4d80763b42a6104a8da411fb9b4a2d4cbce4cfe55af78bd",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I022": {
+      "sha256": "b7f30cc7134bf9de1669d71ebbbc38da8feeb9f25105882375ee7428cb4eb1ba",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I023": {
+      "sha256": "da7b98d817c283df7e7f26f2a2dc7a11b10eb74c7aad9297cbcf3a897bb42d91",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I024": {
+      "sha256": "343bb855710e813cc4a079b4f704e8117a0487b50480f1a64068943d45707a0b",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I025": {
+      "sha256": "cd7733cb9af7f7aefc06f6cfc21f94fd87fda0f3853c350d3431a030173d4c8a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I026": {
+      "sha256": "903742c9b1465e204942a4da6ab98309fdd1443ca37908796012213d1a9bb0c0",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I027": {
+      "sha256": "ae11a517926bb4dfca732d76022f7e139a3da797855101e116de8f3ceac7ccaa",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I028": {
+      "sha256": "7adf61e6cc45855ad5caefaa81acc33abe35597927e2389f58f87ece8edf2d2d",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I029": {
+      "sha256": "c08543d30d2031b48dfe168b8474b95a2e9fd850c7f4487ede007575f7e021d8",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I030": {
+      "sha256": "e3ac7ecfa6cb76102cfb9d5263e21b49b4cb94aa258c043e26bcb9b6c3cbd7eb",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I031": {
+      "sha256": "685d098cca2928a1d4376313800cc8766ae2e7c30348479903f0249a2405d859",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I032": {
+      "sha256": "a54fbe56fe78f8485a565acd0d532790cdb316d1eaf672533f0ee3b9f6da5f06",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I033": {
+      "sha256": "932d4e46f2a29297474982f638f203e73e0225ae69cf95b7c7dc2fd1f89dec09",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I034": {
+      "sha256": "e9a6d7a671b01f97ae8769c83c58d182e78d74f9856b2e5cca241d2a8b94fb06",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I035": {
+      "sha256": "b839ae3d3299e1627c45f6494bd4b0e80aef32cd108d3ee4c0c1ad0a4743ec10",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I036": {
+      "sha256": "e1e86c80dbc81ae40c01d8a0a1c414a6dea7e8cc9de0a600f81de9fe2bbd8ae3",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I037": {
+      "sha256": "7a1e7cecfa8129b510a0d20d1351a583bdc54db6212c60176911b54770b917e7",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I038": {
+      "sha256": "28e3d65a955b431d678c6efa4afb04daca27da3fdd53d45cf40fed7f032bbef3",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I039": {
+      "sha256": "684144abfa8a5d4729a05e754e451fe19779cfec54a6eeaae23a66346450b4f9",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I040": {
+      "sha256": "4aafccf1a2ac42378ab71b4cea7111291210f57475b71580add66711e21bd7a3",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I041": {
+      "sha256": "108f00735a9230f5804b8dc017b7eaee94319a5dfeb6f36223959585015a7227",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I042": {
+      "sha256": "d476a35cad2f499b830801098b46bf85dd2f20cae84eb6a02a3b866953e380d5",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I043": {
+      "sha256": "c74ee7a4d32af4721e4cef7a2c6fcc818845d668a45423f3ba2618db16463a77",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I044": {
+      "sha256": "56e15008815e6dcd9ca73eeb2bf519412b0a6dee46e4162deedfc6babfd6e175",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I045": {
+      "sha256": "95f060763301f5c0a445bbd8c005801e44164db71a5618eb5febc3bfbc82e40a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I046": {
+      "sha256": "59eb0bdd02f3be61bfd1eff2d4565d7e01b4cbf69b2001cdb1544317d68e3e2a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I047": {
+      "sha256": "0832b25bdaab795cb969874fe51167e57bd0b33147459724071a3391ed2b86f5",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I048": {
+      "sha256": "fa76ba253aea0b1d283831844bd901fd2eec37a941d0f7da17561b2d75be5c54",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I049": {
+      "sha256": "222322afe372d8eb4fa859f17d2a00cf7f008dbcde515d9e89f5e792a60fda65",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I050": {
+      "sha256": "6fc4d3304d622073f3f7ff87386f8a1463b77806bc52a99f3f15320d981b4cf9",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I051": {
+      "sha256": "8e4223df8b0233ef063d2d7260e7179a3138919e1d32fd8b025b0d51eb50da4d",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I052": {
+      "sha256": "8966ab43013f0d0845d5739c715857710040461a477cb0f6cb700decaf6f5eaf",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I053": {
+      "sha256": "735edc8e0a0ad79bccf4c2e319333b8e55d30ec44843a542881abc4e0a8c95ac",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I054": {
+      "sha256": "c1696460533441c69f5a9ebb99ef4a4d9c252ce058fe155cd1a73ae7998a4d6a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I055": {
+      "sha256": "3b336a925956fddf1e61434e7c5783bb632b5961fd37d467bc0150d5f0a70ce1",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I056": {
+      "sha256": "f6dd798ed75f1eb0b07e87c032312fa99fb65ed4514f545efa9ae982c91e048c",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I057": {
+      "sha256": "2b8bd2bffba6ef8f17f10100124738ac476e669c6ff4e6043e18b9575f74654e",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I062": {
+      "sha256": "a4ac495d0020c012fa94fae0667340630702c82c33fd2c6ea17d4336af8f258d",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I063": {
+      "sha256": "fc19df0ac1061e66a90a1c42f8b7beaa160eab0085c9f251e8ca11a40d65cf9d",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I064": {
+      "sha256": "e48670d8c9b67365bfd211c383265ecc23a86bd8d1ba3c9af0e52a333496f3d7",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I065": {
+      "sha256": "e5cf3b97c84f8dfa42d732464623ac0863c73ec5a6c07725cd26750ff751bbe7",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I066": {
+      "sha256": "c53a89d60642084a24d8a19cec41f0a9a267584d81d3966a8ebc159d38b9bd93",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I067": {
+      "sha256": "e9186b8c4295459f5c45c90df261a497d3e7ce88a8e894bbf3de32ab75d5525c",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I068": {
+      "sha256": "352118726b8e295c9c7b308919348192596378b564f49093df6dcbdba198d4fe",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I069": {
+      "sha256": "bf078c58c607dec7bb489c3aefc4110652083022fff546494e5abf37e8a7977e",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I070": {
+      "sha256": "d3303f5a101d6af670d0c32324fd11f6d419afa35e21360eaa2671080cd26885",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I071": {
+      "sha256": "d6904cb87a2eae387ccbf2c045c6eb98e5618b3bfed90443883e98a3d0f9febb",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I072": {
+      "sha256": "7589c4408ab46f412f1faede8830d74865132d73bf26e49c4a17348411b023a2",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I073": {
+      "sha256": "abcad9d267999a1ccac16eb3a788efb5251b426b2d4c86c43b7d9f0fd33445d5",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I074": {
+      "sha256": "7795805dbb89c32ea5a6ab6f375561e6ca4db53c530771861dbc19a914faf395",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I075": {
+      "sha256": "173b5224799d4197ce11a4bdddc5d95d21afa71b088243fb3ddaac7a64e257ed",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I076": {
+      "sha256": "6a4e4b6fdafc54f9a06ac397d17a332f925847cda60445426f13bbbe95484fd0",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I077": {
+      "sha256": "ce803f16b11244fe6299981c2622efd0a1b702cea72f15bfc42e830ddaa3b895",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I078": {
+      "sha256": "21ea3321a18a7b8a2b373d9ec3a7630093442b56c2a8e1651ea816971d02d3d3",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I079": {
+      "sha256": "4b90e244a6052bf6f959781cf63938b845c1e2f6e269f6ba97b7aec185db1bc5",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I080": {
+      "sha256": "2d2d8bc99d05eaa7798119db8773264443a9d6c3168c315864d82d1033df3f9f",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I081": {
+      "sha256": "9276abc6e9d77f421162668404671cc6cfc577711bb715e150205fd23547f76c",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I082": {
+      "sha256": "4649199286d9a8a5471e884ae58da1977976ac9ecb4dbbdb2249068939d514cf",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I083": {
+      "sha256": "1887d61389d8ae021dbf825059888305cb2ac35bd2fb073a4686e81e38b78ccc",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I084": {
+      "sha256": "ce6d167f2742df58a35fe8fa2d0bf74046606391e593eb03591b8eaef383aea6",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I085": {
+      "sha256": "e22d58fb91e8e6e81eed60bf3c30ae9aa847ef4b5c80987cd610a85163ab41bc",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I086": {
+      "sha256": "69d263c108e0c2c8f2513da1a507871b251a273791e10d71ef1d907f6f07336c",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I087": {
+      "sha256": "9e4cfae7a906af307f0f51ce22cd4cef7dc3bdd21c8c8133e4b16de21868f4c8",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I088": {
+      "sha256": "01542bc786dd77a0e8526d2ba7d650c155c2a6e1ec29f47822065ebd217f9eb8",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I089": {
+      "sha256": "175fa5c9c78cdd41d4aac337611fa2680808de24446eb3438fbb0ca42d59292a",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I090": {
+      "sha256": "40d05c8c81f2e0ae754fd3dd81e7d3ded176fcc8c5f2349a377973a1ee27afda",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I091": {
+      "sha256": "582fcdde9a76013b575c19a27f16f27e5bcf43c5df4af5eaa46c7a083a749328",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I092": {
+      "sha256": "9c172c183ec60d002de5e48b6fa2541c7b1f1879678e9f0a5ad3c8dc72b9f94e",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I093": {
+      "sha256": "43ce74b3968dc111f6b8b6f9d366895fb55721f87915db328ff2887cacd421d9",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I094": {
+      "sha256": "e47b823e6b76539e64f22763bf57cd1611090bb624fccb3e1fc4c73fdd0b53c6",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I095": {
+      "sha256": "f47190c02b490754a4885b134da2e3040a7f05a421190dbb425e8ad95dbdc955",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I096": {
+      "sha256": "8524a54db80859dfd65ecc2ca01e0dc86b006bbd05240d9cb9a053d9cfe70b62",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I097": {
+      "sha256": "fa1468d910846c02282e066108f92fe999bffdf4f48c4bbfc7eddfe576ca98ab",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I098": {
+      "sha256": "64a935fda0f5a79322cf339e57ecbc6d6f94ee50883601fc504cf0201faf6009",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I099": {
+      "sha256": "351bac5a1a6d0bab778d403bebedac24517d7047c51d465c422d9d5f7fe80a0e",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I100": {
+      "sha256": "9ce8783cd79b4129c21524527c4f17a68f8410a094ad0ab45394b144a2b3ceab",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I101": {
+      "sha256": "b8f17f7af798bdbf04fe52eae8d795eb7ec3d255e2687e8a95a0cfb4c56996ee",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I102": {
+      "sha256": "ef3abfafd4b0b6baf778fe47ee35e076e6d43bf2f9d0498a28b599b1f5c3552f",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I103": {
+      "sha256": "f5386c7a2cc9f425c7bc4b3e6c9c352d40ae9bccdf4c06eef79e2defe845e1a8",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I104": {
+      "sha256": "ba8f2ddbffb505b6fcf82b54bf158a9f1320f81a91923c913cdb8927f868baed",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I105": {
+      "sha256": "123c8d3e195c5d45089a95579fe64eda37723d1ed0b7aba5a447b21c7462c403",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I106": {
+      "sha256": "a7552823af88a641f112f6f541a4fa3088b1ce3edc1c501cecea537f0c12745d",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I107": {
+      "sha256": "6b6c5ff01d48d822254068eeb8a5d7c82f99862d5fad72fc7931a702e5eb0d21",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I108": {
+      "sha256": "61a052aa9985754f752ce6ef09ada9263a1a30b94d324031ef4d6fb4ef7a1d69",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I109": {
+      "sha256": "b3099464ec0784347d3c654c2597ab8d35df6d40bd8179732538115b4c3adee7",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I110": {
+      "sha256": "0432f41d0471ac932ba1619a574e51357b63b88df12f4370f8cd4006d13d1222",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I111": {
+      "sha256": "e303c706dac83c9cbfc33875f80d082541a674993d2f285493b7645f3e55fff2",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I112": {
+      "sha256": "bbb967f405e83fd6721e1a72bc5bc963b582d1955215715d1b4e73c4518a46ce",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    },
+    "NivR8I113": {
+      "sha256": "6ed70b0199fb91c1088e173e141d442b629674e6a9cd82171e337f69f9084783",
+      "parent": "TopicInfo",
+      "functions": 4,
+      "fields": 0
+    }
+  },
+  "compiler_sha256": "389fef19a803c36342fa7f733c96b6e27ef10fcd0b171af10427e29cbe153ec6"
+}

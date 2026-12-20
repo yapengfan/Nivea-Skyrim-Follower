@@ -1,0 +1,13 @@
+{
+  "passed": {
+    "q7signals": 70,
+    "s7social": 20
+  },
+  "completed": 220,
+  "scenes": 100,
+  "options": 88,
+  "echo": 32,
+  "missing": [],
+  "sha256": "849ec28b6dac8f2baa1b2d9738b12716d36a67b7b563c9d78fa1a9a5049c5f27",
+  "scope": "Each synthetic scene is replayed individually against the production PEX with fixture natives, event inputs and past history. No in-game tests."
+}

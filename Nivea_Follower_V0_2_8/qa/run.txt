@@ -1,0 +1,102 @@
+qa/regression.py
+core 22
+world 43
+cities 60
+people 68
+systems 17
+runtime 17
+test_daily 19
+
+qa/check_d2.py
+test_actual_turns (__main__.D2Checks.test_actual_turns) ... ok
+test_combat_proof (__main__.D2Checks.test_combat_proof) ... ok
+test_cross_volume (__main__.D2Checks.test_cross_volume) ... ok
+test_every_slot (__main__.D2Checks.test_every_slot) ... ok
+test_interrupt_and_late_answer (__main__.D2Checks.test_interrupt_and_late_answer) ... ok
+test_lab_isolated (__main__.D2Checks.test_lab_isolated) ... ok
+test_migration (__main__.D2Checks.test_migration) ... ok
+test_priority_and_cooldown (__main__.D2Checks.test_priority_and_cooldown) ... ok
+test_reload (__main__.D2Checks.test_reload) ... ok
+test_repeat (__main__.D2Checks.test_repeat) ... ok
+test_ward (__main__.D2Checks.test_ward) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.132s
+
+OK
+
+tests/event_bus.py
+test_absorption_and_loot (__main__.Events.test_absorption_and_loot) ... ok
+test_choice_after_sleep (__main__.Events.test_choice_after_sleep) ... ok
+test_combat_observer (__main__.Events.test_combat_observer) ... ok
+test_cross_quiet (__main__.Events.test_cross_quiet) ... ok
+test_cross_snow (__main__.Events.test_cross_snow) ... ok
+test_dragonstone (__main__.Events.test_dragonstone) ... ok
+test_leave_after_wait (__main__.Events.test_leave_after_wait) ... ok
+test_meal_transfer (__main__.Events.test_meal_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.270s
+
+OK
+
+qa/scenes.py
+Production INFO completed 220 missing [] errors {}
+
+tests/story.py
+test_all_side_recovery (__main__.Story.test_all_side_recovery) ... ok
+test_booking_disappeared (__main__.Story.test_booking_disappeared) ... ok
+test_choice_and_restore (__main__.Story.test_choice_and_restore) ... ok
+test_complete_story (__main__.Story.test_complete_story) ... ok
+test_d2_readonly (__main__.Story.test_d2_readonly) ... ok
+test_event_arbitration (__main__.Story.test_event_arbitration) ... ok
+test_friends (__main__.Story.test_friends) ... ok
+test_interrupt (__main__.Story.test_interrupt) ... ok
+test_late_d2_end (__main__.Story.test_late_d2_end) ... ok
+test_other_spouse (__main__.Story.test_other_spouse) ... ok
+test_parent_gate (__main__.Story.test_parent_gate) ... ok
+test_pause_and_retry (__main__.Story.test_pause_and_retry) ... ok
+test_sides (__main__.Story.test_sides) ... ok
+test_swap (__main__.Story.test_swap) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.927s
+
+OK
+PEX all 109 dialogue edges and 4 authority transitions / 18 endings
+
+tests/s8scenes.py
+..........................
+----------------------------------------------------------------------
+Ran 26 tests in 0.084s
+
+OK
+
+tests/n8native.py
+test_absence_needs_witness_same_wedding_and_timeout (__main__.Native.test_absence_needs_witness_same_wedding_and_timeout) ... ok
+test_bindings_and_voice_files (__main__.Native.test_bindings_and_voice_files) ... ok
+test_housing_ownership_safety (__main__.Native.test_housing_ownership_safety) ... ok
+test_neutral_failure_retry_and_second_booking (__main__.Native.test_neutral_failure_retry_and_second_booking) ... ok
+test_old_couple_and_missing_evidence (__main__.Native.test_old_couple_and_missing_evidence) ... ok
+test_other_spouse_and_booking_freeze (__main__.Native.test_other_spouse_and_booking_freeze) ... ok
+test_registration_booking_ceremony (__main__.Native.test_registration_booking_ceremony) ... ok
+test_relationship_and_authority_must_agree (__main__.Native.test_relationship_and_authority_must_agree) ... ok
+test_retract_only_added_candidate (__main__.Native.test_retract_only_added_candidate) ... ok
+test_unknown_not_missed (__main__.Native.test_unknown_not_missed) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.162s
+
+OK
+NivD1Controller.pex 849ec28b6dac8f2baa1b2d9738b12716d36a67b7b563c9d78fa1a9a5049c5f27
+
+tests/journey.py
+test_friend_exit (__main__.Travel.test_friend_exit) ... ok
+test_native_conflict (__main__.Travel.test_native_conflict) ... ok
+test_native_handoff (__main__.Travel.test_native_handoff) ... ok
+test_restore_or_cancel (__main__.Travel.test_restore_or_cancel) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.320s
+
+OK

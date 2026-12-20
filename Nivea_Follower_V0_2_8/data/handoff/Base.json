@@ -1,0 +1,18 @@
+{
+  "revision": "D2.1",
+  "baseline_zip_sha256": "2b0f1f81802f072717eb119df4fa9a9d710a5b48749035d72fc8ace8d381a7ec",
+  "baseline_tsv_sha256": "ffd6dde56be4f8f0b8d5db558a4d1bc50f3929b1f1b1eca4f0794d5853480bcd",
+  "base_replies": 220,
+  "base_text_options": 88,
+  "new_replies": 100,
+  "new_distinct_options": 68,
+  "operation": "ADD_ONLY",
+  "namespace": "NV_R01_",
+  "readOnly": [
+    "NV_D2_BOND_FUTURE_O",
+    "NV_D2_BOND_FUTURE_A",
+    "NV_D2_BOND_FUTURE_B",
+    "NV_D2_BOND_HOT_01",
+    "NV_D2_BOND_MATCH_A2"
+  ]
+}

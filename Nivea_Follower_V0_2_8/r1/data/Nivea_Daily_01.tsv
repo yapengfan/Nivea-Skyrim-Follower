@@ -1,0 +1,175 @@
+﻿LineID	GroupID	Category	Subject	Node	Mode	RequiresHeard	MinBond	TriggerZH	PlayerZH	PlayerEN	ResponseZH	VoiceEN	DeliveryZH	Repeat	Check
+NV_D1_DAILY_HELLO_01	NV_D1_DAILY_HELLO	随口聊聊	早上遇见	单句	主动闲聊		旅伴	清晨或上午第一次主动交谈，已结伴，安全			早啊，睡得怎么样？	Morning. Sleep well?	轻快，刚见面	OPEN	BASE
+NV_D1_DAILY_ASK_01	NV_D1_DAILY_ASK	随口聊聊	想聊天	单句	主动闲聊		旅伴	玩家在安全处主动打开闲聊话题，非指令			嗯？想聊什么？	Mm? What's on your mind?	随和	OPEN	BASE
+NV_D1_DAILY_HERE_01	NV_D1_DAILY_HERE	随口聊聊	走到身边	单句	主动闲聊		旅伴	玩家靠近后主动交谈，户外无事			嗯，你说。我听着呢。	Go on. I'm listening.	注意力转过来	OPEN	BASE
+NV_D1_DAILY_BACK_01	NV_D1_DAILY_BACK	随口聊聊	回来接她	单句	主动闲聊		旅伴	在安全地点等待过一阵，玩家回来主动交谈，尚未下指令			回来啦？我刚好歇够了。	You're back! That was just about long enough for a rest.	很自然	OPEN	BASE
+NV_D1_DAILY_SLOW_01	NV_D1_DAILY_SLOW	随口聊聊	落脚	单句	路上短评		旅伴	共同走了一段，玩家在安全处停下，妮薇娅跟上			你等等我啊，腿都快走酸了。	Wait for me, will you? My legs are aching.	有点喘	RARE	BASE
+NV_D1_DAILY_SHOP_01	NV_D1_DAILY_SHOP	随口聊聊	逛完店	单句	路上短评		旅伴	两人进过商店又离开，玩家没有完成交易			我也挺喜欢光看不买的。	I like having a look round without buying anything too.	悄悄笑	RARE	EVENT
+NV_D1_DAILY_TEA_01	NV_D1_DAILY_TEA	随口聊聊	进屋	单句	路上短评		旅伴	从寒冷户外进到旅店或自宅，已停步			你想喝点热的吗？我有点想。	Fancy something hot to drink? I do.	随口	RARE	BASE
+NV_D1_DAILY_DAY_01	NV_D1_DAILY_DAY	随口聊聊	旅店晚间	单句	主动闲聊		旅伴	晚上在旅店，玩家主动选择闲聊，平静日常			今天过得好快啊。你觉得呢？	Today went by so quickly. Did it feel like that to you?	放松	OPEN	BASE
+NV_D1_DAILY_BUSY_01	NV_D1_DAILY_BUSY	随口聊聊	陪你忙	单句	路上短评		挚友	关系达到挚友，在自宅看见玩家持续使用工作台，未处于菜单，安全			你忙你的，我在这儿陪你。	You carry on. I'll keep you company.	轻声，很随意	RARE	EVENT
+NV_D1_DAILY_AGAIN_01	NV_D1_DAILY_AGAIN	随口聊聊	刚刚聊过	单句	主动闲聊		挚友	关系达到挚友，刚结束一轮自选闲聊后短时间内再次选择闲聊			怎么啦，又想起什么了？	What is it? Thought of something else?	笑一下	OPEN	BASE
+NV_D1_DAILY_MISS_01	NV_D1_DAILY_MISS	随口聊聊	再见面	单句	主动闲聊		挚友	关系达到挚友，分开多日后已成功再招募，下一次主动交谈			这几天还挺想你的。你呢？	I missed you these last few days. Did you miss me?	坦率，声音别太甜	OPEN	EVENT
+NV_D1_DAILY_GOOD_01	NV_D1_DAILY_GOOD	随口聊聊	一起回去	单句	路上短评		挚友	关系达到挚友，傍晚一起走近已确认属于玩家的家			咱们今天就待家里吧，好不好？	Can we just stay in tonight?	像在商量	RARE	EVENT
+NV_D1_CHAT_PAGE_O	NV_D1_CHAT_PAGE	能接着聊	这页还没看完	开口	随口搭话		旅伴	旅店或家中，玩家刚合上普通书，妮薇娅在旁。屏蔽本次普通翻书短评			哎，等一下，翻回去。我还没看完呢。	Oh, hang on. Go back a page. I wasn't done.	小声抗议	ONCE	EVENT
+NV_D1_CHAT_PAGE_A	NV_D1_CHAT_PAGE	能接着聊	这页还没看完	接话A	玩家接话	NV_D1_CHAT_PAGE_O	旅伴	玩家选此句。与另一选项互斥	好，咱俩一起看。	All right, let's read it together.	你读到哪儿了？……哦，那你得等我看完这两页。	Where did you get to? …Oh, give me two pages to catch up.	马上开心	ONCE	BASE
+NV_D1_CHAT_PAGE_A2	NV_D1_CHAT_PAGE	能接着聊	这页还没看完	下次A	后续短评	NV_D1_CHAT_PAGE_A	旅伴	另一天在两人身边再打开并合上普通书			嘿嘿，这回我比你快。	Ha! Beat you this time.	笑着催	ONCE	EVENT
+NV_D1_CHAT_PAGE_B	NV_D1_CHAT_PAGE	能接着聊	这页还没看完	接话B	玩家接话	NV_D1_CHAT_PAGE_O	旅伴	玩家选此句。与另一选项互斥	你不是读过这本吗？	Haven't you read this one?	读过啊。你吃过苹果派，以后就不吃了吗？	I have. You've had apple pie before. Are you done with it for good?	理直气壮	ONCE	BASE
+NV_D1_CHAT_PAGE_B2	NV_D1_CHAT_PAGE	能接着聊	这页还没看完	下次B	后续短评	NV_D1_CHAT_PAGE_B	旅伴	之后在旅店或家中，亲眼见玩家吃苹果派			又吃苹果派啊？嗯，我就知道。	Apple pie again? Mm. Thought so.	轻笑，抓个正着	ONCE	EVENT
+NV_D1_CHAT_RAIN_O	NV_D1_CHAT_RAIN	能接着聊	角和雨	开口	随口搭话		旅伴	在户外淋过雨，进入安全室内，雨仍在下			你帮我看看，我这边头发是不是挂在角上了？	Will you have a look? Is my hair caught round this horn?	有点烦	ONCE	EVENT
+NV_D1_CHAT_RAIN_A	NV_D1_CHAT_RAIN	能接着聊	角和雨	接话A	玩家接话	NV_D1_CHAT_RAIN_O	旅伴	玩家选此句。与另一选项互斥	别动，我给你解开。	Keep still. Let me get it.	轻点轻点……好了，谢谢。你手怎么比我还凉啊？	Easy, easy… There. Thanks. How are your hands colder than mine?	忍笑，小声	ONCE	BASE
+NV_D1_CHAT_RAIN_A2	NV_D1_CHAT_RAIN	能接着聊	角和雨	下次A	后续短评	NV_D1_CHAT_RAIN_A	旅伴	另一次淋雨后进屋，二人靠近			又挂住了。你上回怎么弄开的来着？	It's caught again. How did you get it loose last time?	凑过来	ONCE	EVENT
+NV_D1_CHAT_RAIN_B	NV_D1_CHAT_RAIN	能接着聊	角和雨	接话B	玩家接话	NV_D1_CHAT_RAIN_O	旅伴	玩家选此句。与另一选项互斥	要不以后扎起来？	Why not tie it back?	扎过。两只角，一条辫子。你猜最后绕成什么样了？	I tried. Two horns, one plait. Guess how that went.	笑，有点委屈	ONCE	BASE
+NV_D1_CHAT_RAIN_B2	NV_D1_CHAT_RAIN	能接着聊	角和雨	下次B	后续短评	NV_D1_CHAT_RAIN_B	旅伴	另一天清晨离开住处或旅店			我想过了。两条辫子呢？……算了，你先别笑。	I've been thinking. Two plaits? …Oh, don't start laughing yet.	征求意见	ONCE	EVENT
+NV_D1_CHAT_BED_O	NV_D1_CHAT_BED	能接着聊	睡没睡着	开口	随口搭话		旅伴	夜深，两人在安全的旅店房间或家中停留。玩家仍醒着			你困不困？我有点困了，可我还不想睡。	Are you sleepy? I am, a bit. I just don't want to go to bed yet.	有点困，小声试探	ONCE	EVENT
+NV_D1_CHAT_BED_A	NV_D1_CHAT_BED	能接着聊	睡没睡着	接话A	玩家接话	NV_D1_CHAT_BED_O	旅伴	玩家选此句。与另一选项互斥	那就再聊一会儿。	Let's talk for a bit, then.	好啊。哎，你小时候睡不着，会不会把枕头翻过来，挑凉的那面睡？	All right. When you were little, did you flip your pillow over to get the cool side too?	声音软下来	ONCE	BASE
+NV_D1_CHAT_BED_A2	NV_D1_CHAT_BED	能接着聊	睡没睡着	下次A	后续短评	NV_D1_CHAT_BED_A	旅伴	经历一次室内睡眠后，次日早晨			昨晚那个问题，我好像问完就睡着了。你答了吗？	I think I fell asleep as soon as I asked you that last night. Did you answer?	没睡够，随口	ONCE	EVENT
+NV_D1_CHAT_BED_B	NV_D1_CHAT_BED	能接着聊	睡没睡着	接话B	玩家接话	NV_D1_CHAT_BED_O	旅伴	玩家选此句。与另一选项互斥	早点睡吧，明早还要赶路。	We'd better sleep. Early start tomorrow.	好吧……那明早你来叫我。我起床前说的话都不算数。	All right… You wake me, then. Anything I say before I'm on my feet doesn't count.	故意拖长	ONCE	BASE
+NV_D1_CHAT_BED_B2	NV_D1_CHAT_BED	能接着聊	睡没睡着	下次B	后续短评	NV_D1_CHAT_BED_B	旅伴	经历一次室内睡眠后，次日清晨			嗯，我醒了。眼睛得再睡一会儿。	Mm, I'm awake. My eyes need another minute.	含糊，很困	ONCE	EVENT
+NV_D1_CHAT_FORK_O	NV_D1_CHAT_FORK	能接着聊	谁来带路	开口	随口搭话		旅伴	普通野外左右均可走、可见弯道的岔路停步，非追踪或限时环节，无战斗			这回让我挑条路走呗？	Can I pick the way this time?	兴致勃勃	ONCE	EVENT
+NV_D1_CHAT_FORK_A	NV_D1_CHAT_FORK	能接着聊	谁来带路	接话A	玩家接话	NV_D1_CHAT_FORK_O	旅伴	玩家选此句。与另一选项互斥	行，你挑。	Go on, you pick.	往左。……你先别问，我就是想看看那个弯后头有什么。	Left. …Don't ask. I just want to see what's round that bend.	轻快，后半句心虚	ONCE	BASE
+NV_D1_CHAT_FORK_A2	NV_D1_CHAT_FORK	能接着聊	谁来带路	下次A	后续短评	NV_D1_CHAT_FORK_A	旅伴	数分钟后在野外继续同行，已离开岔口。无论选哪边			其实刚才往右我也想去。	I quite fancied going right as well, actually.	随口笑	ONCE	EVENT
+NV_D1_CHAT_FORK_B	NV_D1_CHAT_FORK	能接着聊	谁来带路	接话B	玩家接话	NV_D1_CHAT_FORK_O	旅伴	玩家选此句。与另一选项互斥	你确定你认路？	Are you sure you know the way?	去的路嘛……反正回来的路我认识。	Well… I know how to get back.	故意狡辩	ONCE	BASE
+NV_D1_CHAT_FORK_B2	NV_D1_CHAT_FORK	能接着聊	谁来带路	下次B	后续短评	NV_D1_CHAT_FORK_B	旅伴	另一天遇见岔路或路标			今天你带路。我保证只在旁边提一点点意见。	You lead today. I promise to keep my suggestions to a minimum.	装作很乖	ONCE	EVENT
+NV_D1_CHAT_BREAD_O	NV_D1_CHAT_BREAD	能接着聊	好吃的分谁	开口	随口搭话		挚友	关系达到挚友，同坐旅店或家中用餐，桌上有面包			你吃面包，喜欢外面那层脆的，还是里面软的？	When you have bread, do you like the crust or the soft bit in the middle?	像在商量大事	ONCE	EVENT
+NV_D1_CHAT_BREAD_A	NV_D1_CHAT_BREAD	能接着聊	好吃的分谁	接话A	玩家接话	NV_D1_CHAT_BREAD_O	挚友	玩家选此句。与另一选项互斥	我喜欢脆的。	I like the crust.	啊，我也是。那就一人一半吧。你可别挑。	Oh. So do I. Half each, then. No picking.	遗憾地笑	ONCE	BASE
+NV_D1_CHAT_BREAD_A2	NV_D1_CHAT_BREAD	能接着聊	好吃的分谁	下次A	后续短评	NV_D1_CHAT_BREAD_A	挚友	另一天在家中或旅店，餐桌上确有面包			脆的咱俩平分。我看着呢。	Half the crust each. I'm watching you.	故意认真	ONCE	EVENT
+NV_D1_CHAT_BREAD_B	NV_D1_CHAT_BREAD	能接着聊	好吃的分谁	接话B	玩家接话	NV_D1_CHAT_BREAD_O	挚友	玩家选此句。与另一选项互斥	软的。	The soft bit.	那正好。以后我掰开，你就拿中间那块。	Perfect. I'll break it open and you can have the middle.	很满意	ONCE	BASE
+NV_D1_CHAT_BREAD_B2	NV_D1_CHAT_BREAD	能接着聊	好吃的分谁	下次B	后续短评	NV_D1_CHAT_BREAD_B	挚友	另一天在家中或旅店，餐桌上确有面包			软的那块给你。没记错吧？	Soft bit for you. I've got that right, haven't I?	自然地记起	ONCE	EVENT
+NV_D1_CHAT_QUIET_O	NV_D1_CHAT_QUIET	能接着聊	叫你一声	开口	随口搭话		挚友	关系达到挚友，安全夜晚在家里或安静的营火旁并坐，无其他谈话			欸。	Hey.	很随意，像确认人还在	ONCE	EVENT
+NV_D1_CHAT_QUIET_A	NV_D1_CHAT_QUIET	能接着聊	叫你一声	接话A	玩家接话	NV_D1_CHAT_QUIET_O	挚友	玩家选此句。与另一选项互斥	嗯？怎么啦？	Mm? What's up?	没事呀，就是想叫你一声。	Oh, nothing. I just felt like saying hi.	轻轻笑	ONCE	BASE
+NV_D1_CHAT_QUIET_A2	NV_D1_CHAT_QUIET	能接着聊	叫你一声	下次A	后续短评	NV_D1_CHAT_QUIET_A	挚友	另一天夜晚或黄昏，两人再次静坐			欸……嗯，今天也没事。	Hey… No, nothing today either.	笑得有点不好意思	ONCE	EVENT
+NV_D1_CHAT_QUIET_B	NV_D1_CHAT_QUIET	能接着聊	叫你一声	接话B	玩家接话	NV_D1_CHAT_QUIET_O	挚友	玩家选此句。与另一选项互斥	我在呢。	I'm here.	嗯，知道。再坐会儿吧。	I know. Let's stay a bit longer.	满足，留半拍	ONCE	BASE
+NV_D1_CHAT_QUIET_B2	NV_D1_CHAT_QUIET	能接着聊	叫你一声	下次B	后续短评	NV_D1_CHAT_QUIET_B	挚友	另一次共同远行后，在家里或旅店并坐			今天走到半路，我就盼着能跟你坐会儿了。	Halfway through today I was already looking forward to sitting down with you.	闲聊，松弛	ONCE	EVENT
+NV_D1_WHO_LYD_O	NV_D1_WHO_LYD	人物评价	莱迪亚	开口	私下短评		旅伴	在白漫城亲历玩家和莱迪亚交谈，已知她担任玩家的侍卫。离开她身边后			哎，你知道莱迪亚平时歇着的时候都干嘛吗？	Hey, do you know what Lydia gets up to on her days off?	欣赏，带点好奇	ONCE	BASE
+NV_D1_WHO_LYD_A	NV_D1_WHO_LYD	人物评价	莱迪亚	接话A	玩家接话	NV_D1_WHO_LYD_O	旅伴	短评后私下追问。与另一选项互斥	怎么忽然想到这个？	What made you think of that?	我知道她能替你挡多少麻烦，可她爱吃什么，我还真答不上来。	I know just how much trouble she can get you out of. Couldn't tell you what she likes for supper, though.	温和，不责备	ONCE	BASE
+NV_D1_WHO_LYD_B	NV_D1_WHO_LYD	人物评价	莱迪亚	接话B	玩家接话	NV_D1_WHO_LYD_O	旅伴	短评后私下追问。与另一选项互斥	下次亲口问问她？	Why don't we ask her next time?	好。我想请她喝一杯。她要是提议去爬山，你得帮我想个借口。	Let's. I'll buy her a drink. If she suggests a hike, you'll have to think of an excuse for me.	认真，末句笑	ONCE	BASE
+NV_D1_WHO_SER_O	NV_D1_WHO_SER	人物评价	瑟拉娜	开口	私下短评		旅伴	已启用黎明守卫。在晴朗白天亲眼见到瑟拉娜戴上兜帽，之后私下交谈。状态或穿戴未核实则关闭			下回跟瑟拉娜一起歇脚，咱们挑个背阴的地方吧。	Next time we stop with Serana, let's find a bit of shade.	体贴，随口	ONCE	DLC_EVENT
+NV_D1_WHO_SER_A	NV_D1_WHO_SER	人物评价	瑟拉娜	接话A	玩家接话	NV_D1_WHO_SER_O	旅伴	短评后私下追问。与另一选项互斥	你也怕晒？	Does the sun bother you too?	我挺喜欢晒太阳的。就是想让她也能跟咱们坐一块儿。	I like the sun. I just want her to be able to sit with us.	轻笑	ONCE	DLC_EVENT
+NV_D1_WHO_SER_B	NV_D1_WHO_SER	人物评价	瑟拉娜	接话B	玩家接话	NV_D1_WHO_SER_O	旅伴	短评后私下追问。与另一选项互斥	你们倒挺合得来。	You two seem to get on.	嗯。跟她坐一块儿，谁都不说话也挺自在。	Yeah. I can sit with her and neither of us has to say a thing. It's nice.	认真，末尾放轻	ONCE	DLC_EVENT
+NV_D1_WHO_BAL_O	NV_D1_WHO_BAL	人物评价	巴尔古夫	开口	私下短评		旅伴	在龙临堡一起见过仍在位的巴尔古夫，离开大厅且无危机或战时场景			本来有件事想问巴尔古夫。见了他，又觉得明天也行。	I had a question for Balgruuf. Then I saw him and thought it could wait till tomorrow.	压低声音	ONCE	BASE
+NV_D1_WHO_BAL_A	NV_D1_WHO_BAL	人物评价	巴尔古夫	接话A	玩家接话	NV_D1_WHO_BAL_O	旅伴	短评后私下追问。与另一选项互斥	你想问什么？	What was it?	大厅上面那个龙头，平时谁给它掸灰啊？……你也想知道吧？	Who dusts that dragon's skull in the hall? …You want to know too, don't you?	认真，停顿后笑	ONCE	BASE
+NV_D1_WHO_BAL_B	NV_D1_WHO_BAL	人物评价	巴尔古夫	接话B	玩家接话	NV_D1_WHO_BAL_O	旅伴	短评后私下追问。与另一选项互斥	他看上去很累。	He looked tired.	我在龙临堡待过一阵。光是看着人一个接一个地来找他，我就想躲回书房了。	I spent some time at Dragonsreach. Just watching that queue of people come and go made me want to hide in the study.	若有所思	ONCE	BASE
+NV_D1_WHO_FAR_O	NV_D1_WHO_FAR	人物评价	法仁加	开口	私下短评		旅伴	在龙临堡亲历玩家与法仁加交谈，走出书房后			哎，刚才听法仁加说话，我突然有点担心。	You know, listening to Farengar just now got me a bit worried.	迟疑，忽然领悟	ONCE	BASE
+NV_D1_WHO_FAR_A	NV_D1_WHO_FAR	人物评价	法仁加	接话A	玩家接话	NV_D1_WHO_FAR_O	旅伴	短评后私下追问。与另一选项互斥	他得罪你了？	Did he offend you?	没。我给你讲附魔的时候，是不是也这副表情啊？下次你拽我一下。	No. Do I look like that when I explain enchanting? Give me a nudge next time, will you?	自嘲	ONCE	BASE
+NV_D1_WHO_FAR_B	NV_D1_WHO_FAR	人物评价	法仁加	接话B	玩家接话	NV_D1_WHO_FAR_O	旅伴	短评后私下追问。与另一选项互斥	你们俩挺像的。	You two have a lot in common.	你早就看出来啦？那怎么不早点打断我啊？	You'd noticed? Why didn't you stop me sooner?	被说中，微恼	ONCE	BASE
+NV_D1_WHO_IRI_O	NV_D1_WHO_IRI	人物评价	伊瑞莱斯	开口	私下短评		旅伴	在龙临堡见过伊瑞莱斯在领主身边值守，随后远离她。排除战斗与剧情			伊瑞莱斯在旁边的时候，我连掏支笔都想先打个招呼。	With Irileth about, I feel I ought to ask before I reach for a quill.	敬重	ONCE	BASE
+NV_D1_WHO_IRI_A	NV_D1_WHO_IRI	人物评价	伊瑞莱斯	接话A	玩家接话	NV_D1_WHO_IRI_O	旅伴	短评后私下追问。与另一选项互斥	她让你紧张了？	Does she make you nervous?	有一点。可我要请人守家门，也会挑那个先看我的手、再看我的角的人。	A little. But to guard my door I'd pick the person who looked at my hands before my horns.	坦率	ONCE	BASE
+NV_D1_WHO_IRI_B	NV_D1_WHO_IRI	人物评价	伊瑞莱斯	接话B	玩家接话	NV_D1_WHO_IRI_O	旅伴	短评后私下追问。与另一选项互斥	要换成你来守呢？	How would you guard the hall?	头一天我就会忍不住跟来访的学者聊上半个钟头。嗯，还是她来吧。	The first visiting scholar would have me talking for half an hour. Better leave it to her.	认真盘算，最后服气	ONCE	BASE
+NV_D1_WHO_NAZ_O	NV_D1_WHO_NAZ	人物评价	纳兹姆	开口	私下短评		旅伴	亲历他在白漫城市场说出傲慢的招呼，确认具体发言事件。离开市场后			我知道该怎么回纳兹姆了。刚一下想出三句。	I know what I should've said to Nazeem. I've got three good ones now.	得意，有些遗憾	ONCE	EVENT
+NV_D1_WHO_NAZ_A	NV_D1_WHO_NAZ	人物评价	纳兹姆	接话A	玩家接话	NV_D1_WHO_NAZ_O	旅伴	短评后私下追问。与另一选项互斥	怎么一个也没听见？	How come I didn't hear any of them?	第一个，刚出市场才想到。第二个，就在刚才。第三个……唉，真该让他听听。	The first came to me as we left the market. The second just now. The third… Oh, I do wish he'd heard the third.	越来越惋惜	ONCE	BASE
+NV_D1_WHO_NAZ_B	NV_D1_WHO_NAZ	人物评价	纳兹姆	接话B	玩家接话	NV_D1_WHO_NAZ_O	旅伴	短评后私下追问。与另一选项互斥	第三个是什么？	Let's hear the third one.	“你先等会儿，我得找个高点的地方，咱俩好平起平坐地说话。”	“Hang on. Let me find something to stand on so we can talk as equals.”	先摆出礼貌口吻	ONCE	BASE
+NV_D1_WHO_ARC_O	NV_D1_WHO_ARC	人物评价	阿卡迪娅	开口	私下短评		旅伴	玩家在阿卡迪娅的店中与她完成交易，两人已离店			你付钱的时候，我也想问阿卡迪娅买点药来着。	While you were paying, I nearly asked Arcadia for a remedy myself.	欲言又止	ONCE	EVENT
+NV_D1_WHO_ARC_A	NV_D1_WHO_ARC	人物评价	阿卡迪娅	接话A	玩家接话	NV_D1_WHO_ARC_O	旅伴	短评后私下追问。与另一选项互斥	哪儿不舒服？	What's wrong?	脖子疼。靠着背包看书看的。她要问，我就说跟熊打了一架。	Stiff neck. Reading with my head propped up on my pack. I'd tell her I fought a bear.	有点难为情	ONCE	BASE
+NV_D1_WHO_ARC_B	NV_D1_WHO_ARC	人物评价	阿卡迪娅	接话B	玩家接话	NV_D1_WHO_ARC_O	旅伴	短评后私下追问。与另一选项互斥	怎么又没买？	What stopped you?	一想到她也许会劝我少看点书，我就觉得好多了。	It occurred to me she might prescribe less reading. I felt much better straight away.	一本正经	ONCE	BASE
+NV_D1_WHO_AEL_O	NV_D1_WHO_AEL	人物评价	女猎手艾拉	开口	私下短评		旅伴	妮薇娅在场，玩家刚向艾拉学过一次弓术。只交谈不触发			艾拉教你的时候，我也在旁边偷偷学了一点。	I picked up a thing or two while Aela was teaching you.	跃跃欲试	ONCE	EVENT
+NV_D1_WHO_AEL_A	NV_D1_WHO_AEL	人物评价	女猎手艾拉	接话A	玩家接话	NV_D1_WHO_AEL_O	旅伴	短评后私下追问。与另一选项互斥	你也想学射箭？	Thinking of taking up the bow?	有点。可她要问我惯用哪只眼睛，我还得闭上一只试试。你替我望个风。	A little. If she asks which eye I favour, I'll have to shut one and see. Keep watch for me, will you?	小声，怕人听见	ONCE	BASE
+NV_D1_WHO_AEL_B	NV_D1_WHO_AEL	人物评价	女猎手艾拉	接话B	玩家接话	NV_D1_WHO_AEL_O	旅伴	短评后私下追问。与另一选项互斥	说说，你学会了什么？	Go on, what did you learn?	人家拉弓的时候，千万别凑过去问问题。她看了我一眼，我就记住了。	Never lean in to ask a question while someone's drawing a bow. One look from her and I'll remember it for life.	佩服	ONCE	BASE
+NV_D1_WHO_ULF_O	NV_D1_WHO_ULF	人物评价	乌弗瑞克	开口	私下短评		旅伴	玩家与乌弗瑞克在风盔城交谈，妮薇娅在场，听到他谈天际归属或故土。普通擦肩跳过			乌弗瑞克一说起家乡，我差点就跟着点头了。	When Ulfric started talking about home, I nearly found myself nodding along.	有点意外	ONCE	EVENT
+NV_D1_WHO_ULF_A	NV_D1_WHO_ULF	人物评价	乌弗瑞克	接话A	玩家接话	NV_D1_WHO_ULF_O	旅伴	短评后私下追问。与另一选项互斥	你也赞成他？	Do you agree with him?	我那会儿满脑子都是我家门口那几级台阶。他倒是挺会挑话说的。	I was thinking about the steps outside my front door. He knows just what to say, doesn't he?	想了想	ONCE	BASE
+NV_D1_WHO_ULF_B	NV_D1_WHO_ULF	人物评价	乌弗瑞克	接话B	玩家接话	NV_D1_WHO_ULF_O	旅伴	短评后私下追问。与另一选项互斥	你想家了？	Do you miss home?	嗯。有点想。我家门口有一级台阶是松的，谁半夜回来都瞒不住。	A bit, yes. There's a loose step by our door. You can't sneak in late. Everyone hears it.	坦率，轻一点	ONCE	BASE
+NV_D1_WHO_TUL_O	NV_D1_WHO_TUL	人物评价	图留斯将军	开口	私下短评		旅伴	在独孤城亲见图留斯和军用地图，离开议事区域。排除会议和战事进行中			图留斯将军那张地图，我挺想给他补几笔的。	I'd quite like to add a few things to General Tullius's map.	认真，像想起什么	ONCE	EVENT
+NV_D1_WHO_TUL_A	NV_D1_WHO_TUL	人物评价	图留斯将军	接话A	玩家接话	NV_D1_WHO_TUL_O	旅伴	短评后私下追问。与另一选项互斥	你还懂打仗？	You know how to fight a war?	那我哪儿懂。我想把沿路那几家农场画上去。要是我家刚好在两面旗子中间，我也想让他知道。	Hardly. I'd put in the little farms along the road. If my home was between two of those flags, I'd want him to know.	摇头，语气平实	ONCE	BASE
+NV_D1_WHO_TUL_B	NV_D1_WHO_TUL	人物评价	图留斯将军	接话B	玩家接话	NV_D1_WHO_TUL_O	旅伴	短评后私下追问。与另一选项互斥	他管的事已经够多了。	He's got enough to worry about.	我知道。才想替他画好。到时候他看一眼就行了。	I know. That's why I'd put them in for him. Then all he'd have to do is look.	轻声，有主见	ONCE	BASE
+NV_D1_WHO_BRY_O	NV_D1_WHO_BRY	人物评价	布伦乔夫	开口	私下短评		旅伴	在裂谷城集市实际听完布伦乔夫招徕人群，相关任务场面结束后。只路过不触发			布伦乔夫有个本事，我还真想花钱跟他学。	There's one thing I'd actually pay Brynjolf to teach me.	有点羡慕	ONCE	EVENT
+NV_D1_WHO_BRY_A	NV_D1_WHO_BRY	人物评价	布伦乔夫	接话A	玩家接话	NV_D1_WHO_BRY_O	旅伴	短评后私下追问。与另一选项互斥	什么本事？	What would that be?	怎么让一整条街的人停下来听他说话。我上次讲霜盐，讲到第三个用处，请我去的人都走了。	Getting a whole market to stop and listen. By my third use for frost salts, even the man who'd invited me had left.	说着说着想笑	ONCE	BASE
+NV_D1_WHO_BRY_B	NV_D1_WHO_BRY	人物评价	布伦乔夫	接话B	玩家接话	NV_D1_WHO_BRY_O	旅伴	短评后私下追问。与另一选项互斥	你也差点买了？	Were you tempted to buy some?	没有。……好吧，我是摸了一下钱袋。	No. …All right, I did reach for my purse.	嘴硬，很快认了	ONCE	BASE
+NV_D1_WHO_JZA_O	NV_D1_WHO_JZA	人物评价	扎格	开口	私下短评		旅伴	冬堡学院内亲耳听到扎格询问玩家的毁灭系造诣或公开较劲，非试验结果场景			扎格问你魔法学得怎么样。我怎么也跟着紧张了一下？	J'zargo asked how far you'd got with your spells. Why was I the one getting nervous?	好笑，也有点好胜	ONCE	EVENT
+NV_D1_WHO_JZA_A	NV_D1_WHO_JZA	人物评价	扎格	接话A	玩家接话	NV_D1_WHO_JZA_O	旅伴	短评后私下追问。与另一选项互斥	怕比不过他？	Afraid he'd beat you?	倒也没有。就是突然很想找个空地练练。现在就想。	Not really. I just fancy a bit of practice somewhere quiet. Right now.	说漏嘴	ONCE	BASE
+NV_D1_WHO_JZA_B	NV_D1_WHO_JZA	人物评价	扎格	接话B	玩家接话	NV_D1_WHO_JZA_O	旅伴	短评后私下追问。与另一选项互斥	你挺喜欢他的吧？	You quite like him, don't you?	嗯。想赢就直说，挺好的。跟他聊天不用回去再琢磨半天。	I do. He wants to win and he's happy to tell you. Saves me wondering what he meant all the way home.	坦然欣赏	ONCE	BASE
+NV_D1_WHO_URA_O	NV_D1_WHO_URA	人物评价	乌拉格	开口	私下短评		旅伴	在学院图书馆亲见管理员乌拉格，离开阅览范围后			我还挺喜欢乌拉格的。就是被他一看，我赶紧检查了一下手干不干净。	I like Urag. One look from him, though, and I was checking my hands for dirt.	有点心虚	ONCE	BASE
+NV_D1_WHO_URA_A	NV_D1_WHO_URA	人物评价	乌拉格	接话A	玩家接话	NV_D1_WHO_URA_O	旅伴	短评后私下追问。与另一选项互斥	你也怕他？	Even you're scared of him?	我借出去过一本书，还回来的时候里面夹着半条煎鱼。换我管，脾气还得差点。	I once lent someone a book. It came back with half a fried fish in it. I'd be much worse at that desk.	笑出声后认真	ONCE	BASE
+NV_D1_WHO_URA_B	NV_D1_WHO_URA	人物评价	乌拉格	接话B	玩家接话	NV_D1_WHO_URA_O	旅伴	短评后私下追问。与另一选项互斥	那你还敢借书吗？	Would you still borrow a book?	敢啊。我单子都写好了。你那边还能装几本？	Of course. I've got a list. How many can you fit in your bag?	答得特别快	ONCE	BASE
+NV_D1_WHO_MIR_O	NV_D1_WHO_MIR	人物评价	米拉贝勒	开口	私下短评		旅伴	玩家参加并完成米拉贝勒带领的学院参观，妮薇娅全程在场，人物仍在世			刚才米拉贝勒带着咱们转了一圈，我有好几次都想举手。	I nearly put my hand up three times while Mirabelle was showing us round.	忍住笑	ONCE	EVENT
+NV_D1_WHO_MIR_A	NV_D1_WHO_MIR	人物评价	米拉贝勒	接话A	玩家接话	NV_D1_WHO_MIR_O	旅伴	短评后私下追问。与另一选项互斥	你也有不好意思问的时候？	Since when are you shy about asking questions?	她太像我老师了。我以前一举手，老师就先坐下来，给自己倒杯茶。	She reminds me of my old tutor. Every time my hand went up, she'd sit down and pour herself a cup of tea first.	亲切回忆	ONCE	BASE
+NV_D1_WHO_MIR_B	NV_D1_WHO_MIR	人物评价	米拉贝勒	接话B	玩家接话	NV_D1_WHO_MIR_O	旅伴	短评后私下追问。与另一选项互斥	想问什么？	What did you want to ask?	图书馆晚上开到几点，能带吃的吗，还有……你怎么也开始找椅子了？	How late the library stays open, whether you can bring food in, and… are you looking for a chair too?	一口气，刹住	ONCE	BASE
+NV_D1_WHO_YSO_O	NV_D1_WHO_YSO	人物评价	伊索尔达	开口	私下短评		旅伴	在白漫城亲耳听到伊索尔达谈经商打算，无需完成相关任务			伊索尔达说起做生意，我都跟着想开家店了。	Hearing Ysolda talk about trade almost makes me want a shop of my own.	好奇，又有点佩服	ONCE	EVENT
+NV_D1_WHO_YSO_A	NV_D1_WHO_YSO	人物评价	伊索尔达	接话A	玩家接话	NV_D1_WHO_YSO_O	旅伴	短评后私下追问。与另一选项互斥	你想卖什么？	What would you sell?	旧书！……可万一有人真要买走我喜欢的那几本呢？	Old books! …Oh, what if somebody actually wanted to buy my favourites?	先兴奋，后犹豫	ONCE	BASE
+NV_D1_WHO_YSO_B	NV_D1_WHO_YSO	人物评价	伊索尔达	接话B	玩家接话	NV_D1_WHO_YSO_O	旅伴	短评后私下追问。与另一选项互斥	你能赚着钱吗？	Would you make any money?	够呛。她能把价格谈下来。我嘛，人家一说手头紧，我连路费都想给他凑点。	Doubt it. She can strike a bargain. If someone told me they were short, I'd end up paying their fare home.	很诚实	ONCE	BASE
+NV_D1_WHO_ELI_O	NV_D1_WHO_ELI	人物评价	艾莉西弗	开口	私下短评		旅伴	蓝宫内亲耳听见仍在位的艾莉西弗发言时，有数名廷臣插话。离开后，避开丧礼或宣告			我还想听听艾莉西弗自己怎么说呢。	I'd have liked to hear a bit more from Elisif herself.	轻微不满	ONCE	EVENT
+NV_D1_WHO_ELI_A	NV_D1_WHO_ELI	人物评价	艾莉西弗	接话A	玩家接话	NV_D1_WHO_ELI_O	旅伴	短评后私下追问。与另一选项互斥	你觉得她应付得来吗？	Do you think she's up to it?	就见了这么一会儿，我哪知道。反正旁边站那么多人盯着，我肯定得说错话。	I couldn't tell you after one visit. I'd get my words muddled with that many people watching me.	坦率，慢一点	ONCE	BASE
+NV_D1_WHO_ELI_B	NV_D1_WHO_ELI	人物评价	艾莉西弗	接话B	玩家接话	NV_D1_WHO_ELI_O	旅伴	短评后私下追问。与另一选项互斥	大家都在帮她。	They're trying to help her.	嗯。可你刚拿定主意，旁边三个人一起清嗓子。你试试。	I know. Just imagine making up your mind and having three people clear their throats at once.	温和，仍坚持	ONCE	BASE
+NV_D1_WHO_MAI_O	NV_D1_WHO_MAI	人物评价	迈克	开口	私下短评		旅伴	野外共同遇见迈克，听完一次交谈，走远后。排除路遇冲突			迈克说话的时候，我倒是一直在点头。现在想想，我同意什么了？	I kept nodding while M'aiq was talking. What did I just agree to?	忍笑	ONCE	BASE
+NV_D1_WHO_MAI_A	NV_D1_WHO_MAI	人物评价	迈克	接话A	玩家接话	NV_D1_WHO_MAI_O	旅伴	短评后私下追问。与另一选项互斥	你信他吗？	Do you believe him?	我得再跟他聊一回。要是他下回说得不一样，我就挑个更好玩的信。	I'd have to ask him again. If I get a different story, I'll believe whichever one's more fun.	玩味	ONCE	BASE
+NV_D1_WHO_MAI_B	NV_D1_WHO_MAI	人物评价	迈克	接话B	玩家接话	NV_D1_WHO_MAI_O	旅伴	短评后私下追问。与另一选项互斥	你刚刚还挺认真的。	You looked very serious.	我在忍啊。你要是在旁边笑一声，我肯定就忍不住了。	I was trying so hard to keep a straight face. One little laugh from you and I'd have been gone.	笑着揭底	ONCE	BASE
+NV_D1_WHO_MJO_O	NV_D1_WHO_MJO	人物评价	雌狮穆月尔	开口	私下短评		旅伴	妮薇娅亲眼见到玩家把失剑归还给穆月尔，交还成功后			我懂穆月尔为什么要找回那把剑了。换把新的，真不一样。	I get why Mjoll wanted that sword back. A new one wouldn't feel the same.	有同感	ONCE	EVENT
+NV_D1_WHO_MJO_A	NV_D1_WHO_MJO	人物评价	雌狮穆月尔	接话A	玩家接话	NV_D1_WHO_MJO_O	旅伴	短评后私下追问。与另一选项互斥	你也有舍不得换的东西？	Have you got anything like that?	我那个旧箱子。锁坏了两回，提手换了三次。再坏一次？那就再修一次呗。	My old case. Two broken locks, three new handles. If it breaks again? I'll mend it again.	很自然	ONCE	BASE
+NV_D1_WHO_MJO_B	NV_D1_WHO_MJO	人物评价	雌狮穆月尔	接话B	玩家接话	NV_D1_WHO_MJO_O	旅伴	短评后私下追问。与另一选项互斥	东西总有用坏的一天。	Things wear out eventually.	嗯。所以我才学会了缝皮子。你有东西要补吗？	They do. That's why I learnt to stitch leather. Got anything that needs mending?	平常，有点固执	ONCE	BASE
+NV_D1_WHO_MEE_O	NV_D1_WHO_MEE	人物评价	米科	开口	私下短评		旅伴	一起在小屋遇见米科并确认看过屋内情况，安静离开后。它仍活着，单独排除私语距离要求			我还在想米科。它吃过东西了吗？	I'm still thinking about Meeko. Has he eaten?	担心，直说	ONCE	EVENT
+NV_D1_WHO_MEE_A	NV_D1_WHO_MEE	人物评价	米科	接话A	玩家接话	NV_D1_WHO_MEE_O	旅伴	短评后私下追问。与另一选项互斥	你挺喜欢狗的？	Fond of dogs, are you?	挺喜欢的。我小时候一说想出去散步，家里人就知道又有条狗在门口等我。	Very. When I was little, if I asked to go for a walk, my family knew there was another dog at the door.	笑着认了	ONCE	BASE
+NV_D1_WHO_MEE_B	NV_D1_WHO_MEE	人物评价	米科	接话B	玩家接话	NV_D1_WHO_MEE_O	旅伴	短评后私下追问。与另一选项互斥	你担心它？	Are you worried about him?	嗯。我知道咱们还有事。就是……我走出去好远了，还总想回头看看它。	I know we've got things to do. I just… I keep wanting to turn round and check on him.	放轻，少点表演	ONCE	BASE
+NV_D1_WHO_PAR_O	NV_D1_WHO_PAR	人物评价	帕图纳克斯	开口	私下短评		旅伴	玩家与帕图纳克斯在山顶和平交谈，妮薇娅实际听见并一起下山。排除敌对、死亡和未相识			我还挺喜欢听帕图纳克斯说话的。刚开始我老以为他说完了。	I like listening to Paarthurnax. At first I kept thinking he'd finished.	慢慢说，带笑	ONCE	EVENT
+NV_D1_WHO_PAR_A	NV_D1_WHO_PAR	人物评价	帕图纳克斯	接话A	玩家接话	NV_D1_WHO_PAR_O	旅伴	短评后私下追问。与另一选项互斥	你差点插嘴了？	Did you nearly interrupt him?	三次。第三次他刚吸了口气，我连嘴都张开了。	Three times. The third time he drew breath I actually had my mouth open.	懊恼，逗自己	ONCE	BASE
+NV_D1_WHO_PAR_B	NV_D1_WHO_PAR	人物评价	帕图纳克斯	接话B	玩家接话	NV_D1_WHO_PAR_O	旅伴	短评后私下追问。与另一选项互斥	你们有点像。	You two have something in common.	角？还是我也能坐在山顶，把一件事从早讲到晚？	The horns? Or could I sit up a mountain talking about one thing all day too?	顺着开玩笑	ONCE	BASE
+NV_D1_CITY_WHI_01	NV_D1_CITY_WHI	九城见闻	白漫城	初到	地点短评		旅伴	首次一起走出龙临堡，白天，俯瞰城区			从这儿往下看，倒是很容易认路。下去以后就难说了。	It's easy enough to find your way from up here. Down there, well…	有点得意，收住	ONCE	LOCAL
+NV_D1_CITY_WHI_02	NV_D1_CITY_WHI	九城见闻	白漫城	地标	地点短评		旅伴	共同到访，沿城内水渠往下走			我在龙临堡看书看累了，就顺着这条水渠往下走。	When my eyes got tired of reading up at Dragonsreach, I'd follow this little stream downhill.	回忆	ONCE	LOCAL
+NV_D1_CITY_WHI_03	NV_D1_CITY_WHI	九城见闻	白漫城	再来	地点短评	NV_D1_CITY_WHI_02	旅伴	隔日复访时，重返水渠，沿下坡走			这回咱俩走到底吧。我以前一闻见面包香，就拐弯了。	Shall we follow it all the way this time? I always got sidetracked by the smell of fresh bread.	商量，忍笑	ONCE	LOCAL
+NV_D1_CITY_SOL_01	NV_D1_CITY_SOL	九城见闻	独孤城	初到	地点短评		旅伴	首次共同到访时，城外河岸，能看清城下天然石拱			等等。他们把城建在那上面了？让我再看一眼。	Wait. They built a city up there? Let me have another look.	惊叹	ONCE	LOCAL
+NV_D1_CITY_SOL_02	NV_D1_CITY_SOL	九城见闻	独孤城	地标	地点短评		旅伴	共同到访，白天经过吟游诗人学院门外			你说，吟游诗人唱错了词，能不能就说是自己新写的？	Do you think bards can get away with singing the wrong words if they say they've written a new verse?	故作认真	ONCE	LOCAL
+NV_D1_CITY_SOL_03	NV_D1_CITY_SOL	九城见闻	独孤城	再来	地点短评		旅伴	隔日复访时，进入服装店，店员可见，未在交易			你先逛。我去问问，给翅膀开俩口子要多收多少钱。	You have a look round. I'll ask how much extra they charge for a couple of slits for wings.	狐疑	ONCE	LOCAL
+NV_D1_CITY_WIN_01	NV_D1_CITY_WIN	九城见闻	风盔城	初到	地点短评		旅伴	首次共同到访时，踏上城外长桥，雪天			这桥真长。雪从我领口钻进去，都快从靴子里出来了。	That's a long bridge. The snow's gone down my collar and it's nearly out the bottom of my boots.	抱怨中带笑	ONCE	LOCAL
+NV_D1_CITY_WIN_02	NV_D1_CITY_WIN	九城见闻	风盔城	地标	地点短评		旅伴	共同到访，白天经过灰民区狭窄住家街巷，避开冲突			房子挨得真近。两口子吵架，邻居倒能把两边的理都听全了。	The houses are so close together. At least the neighbours get to hear both sides of an argument.	轻声，像说秘密	ONCE	LOCAL
+NV_D1_CITY_WIN_03	NV_D1_CITY_WIN	九城见闻	风盔城	再来	地点短评		旅伴	隔日复访时，从雪中进烛炉堂，靠近炉火			给我留块烤靴子的地方。人站哪儿都行。	Save me a spot by the fire for my boots. I can stand anywhere.	一本正经	ONCE	LOCAL
+NV_D1_CITY_RIF_01	NV_D1_CITY_RIF	九城见闻	裂谷城	初到	地点短评		旅伴	首次共同到访时，白天踏入集市，摊贩在场，无任务表演			我本来还不饿的。一逛集市就饿了。	I wasn't even hungry till we got to the market.	被吸引	ONCE	LOCAL
+NV_D1_CITY_RIF_02	NV_D1_CITY_RIF	九城见闻	裂谷城	地标	地点短评		旅伴	共同到访，走上运河下层临水栈道			每次走这种栈道，我都得摸一下兜里的钥匙。	I always have to check I've still got my keys when I walk along here.	随口	ONCE	LOCAL
+NV_D1_CITY_RIF_03	NV_D1_CITY_RIF	九城见闻	裂谷城	再来	地点短评	NV_D1_CITY_RIF_02	旅伴	隔日复访时，再次走上运河下层栈道			钥匙在。唔，刚才还在。	Keys are here. Well, they were a moment ago.	先笃定，后迟疑	ONCE	LOCAL
+NV_D1_CITY_MAR_01	NV_D1_CITY_MAR	九城见闻	马卡斯城	初到	地点短评		旅伴	首次共同到访时，瀑布声清晰处，已离开入口突发事件			你刚才说什么？……哦，没说。是水声。	What was that? …Oh, you didn't say anything. It's the falls.	听岔，轻笑	ONCE	LOCAL
+NV_D1_CITY_MAR_02	NV_D1_CITY_MAR	九城见闻	马卡斯城	地标	地点短评		旅伴	共同到访，看得见裸露的矮人石床			谁要是跟我说这床睡着舒服，我就请他睡一晚。	Anyone who tells me that's comfortable is welcome to spend the night on it.	一本正经	ONCE	LOCAL
+NV_D1_CITY_MAR_03	NV_D1_CITY_MAR	九城见闻	马卡斯城	再来	地点短评	NV_D1_CITY_MAR_02	旅伴	隔日复访时，进入银血客栈，未在交易			今晚要住这儿的话，我要两床被子。两床都垫在下面。	If we're staying here tonight, I'd like two quilts. Both underneath me.	恳切，重读第二个“两床”	ONCE	LOCAL
+NV_D1_CITY_WNT_01	NV_D1_CITY_WNT	九城见闻	冬堡	初到	地点短评		旅伴	首次共同到访时，街边残屋石阶确实可见			看那截台阶。以前一定有人每天早晨从那儿出门。	Look at those steps. Someone used to come down them every morning.	出神	ONCE	LOCAL
+NV_D1_CITY_WNT_02	NV_D1_CITY_WNT	九城见闻	冬堡	地标	地点短评		旅伴	共同到访，学院大桥前，守门对话未进行			来之前想了一堆问题。现在就想问，冬天这桥滑不滑啊？	I had a whole list of questions. Now I just want to know how slippery that bridge gets in winter.	屏息后忍笑	ONCE	LOCAL
+NV_D1_CITY_WNT_03	NV_D1_CITY_WNT	九城见闻	冬堡	再来	地点短评		旅伴	隔日复访时，夜间进入冬堡旅店			今晚我得把笔记再抄一遍。风一吹，我自己都认不出写的什么了。	I'd better copy out my notes tonight. With that wind, I can barely read my own writing.	无奈	ONCE	LOCAL
+NV_D1_CITY_DAW_01	NV_D1_CITY_DAW	九城见闻	晨星城	初到	地点短评		旅伴	首次共同到访时，白天看见港湾与靠岸的船			船靠得真近。咱们在岸上说悄悄话，甲板上听得见吗？	Those ships come in close. Do you think they can hear us whispering from up on deck?	好奇，渐轻	ONCE	LOCAL
+NV_D1_CITY_DAW_02	NV_D1_CITY_DAW	九城见闻	晨星城	地标	地点短评		旅伴	共同到访，经过矿区，可听到采矿声			听那镐声。我走着走着就跟上它的拍子了。	Hear the ring of those picks? I've started walking in time to it.	专注	ONCE	LOCAL
+NV_D1_CITY_DAW_03	NV_D1_CITY_DAW	九城见闻	晨星城	再来	地点短评		旅伴	隔日复访时，晴夜到港边，水面可见星光			你看看水里。哎，星星又凑到一块儿了。	Look at the water. Oh, there go the stars, coming back together again.	温柔	ONCE	LOCAL
+NV_D1_CITY_MOR_01	NV_D1_CITY_MOR	九城见闻	莫萨尔	初到	地点短评		旅伴	首次共同到访时，镇内靠近沼泽的木桥			这地方闻着像我老师的药柜。尤其是最下面那格。	This place smells like my tutor's medicine cupboard. The bottom drawer, especially.	鼻音，辨认气味	ONCE	LOCAL
+NV_D1_CITY_MOR_02	NV_D1_CITY_MOR	九城见闻	莫萨尔	地标	地点短评		旅伴	共同到访，在镇外沼泽采到沼泽真菌			轻点，别挤。那汁水能把半本笔记粘成一页。	Gently. Get that juice on your papers and half a notebook sticks together in one great page.	连忙提醒	ONCE	LOCAL
+NV_D1_CITY_MOR_03	NV_D1_CITY_MOR	九城见闻	莫萨尔	再来	地点短评	NV_D1_CITY_MOR_01	旅伴	隔日复访时，再到木桥或沼泽边			想起最底下那格放什么了。干蘑菇，还有我藏起来的那张不及格的卷子。	I remember what was in that drawer. Dried mushrooms, and a rather poor examination paper I'd hidden there.	突然想起，末句说快	ONCE	LOCAL
+NV_D1_CITY_FAL_01	NV_D1_CITY_FAL	九城见闻	佛克瑞斯	初到	地点短评		旅伴	首次共同到访时，城外松林通往镇口，刚下过雨			慢点，别碰树枝。上面够再下一场雨的。	Careful with those branches. There's a whole shower left up there.	提醒，带笑	ONCE	LOCAL
+NV_D1_CITY_FAL_02	NV_D1_CITY_FAL	九城见闻	佛克瑞斯	地标	地点短评		旅伴	共同到访，进入墓园，避开葬礼及任务场景			这么多名字啊。咱们小点声。	All those names. Let's keep our voices down.	放低声音	ONCE	LOCAL
+NV_D1_CITY_FAL_03	NV_D1_CITY_FAL	九城见闻	佛克瑞斯	再来	地点短评		旅伴	隔日复访时，白天靠近运转中的锯木厂			新锯开的松木……小时候我为了闻这个，把家里的桌子削出好几道口子。	Fresh-cut pine… I took a knife to our kitchen table more than once, just for that smell.	怀念，心虚	ONCE	LOCAL
+NV_D1_ACTION_BOOK_01	NV_D1_ACTION_BOOK	看你做事	翻书	单句	路上短评		旅伴	近处一起看普通书，刚合上，排除任务书和信件，与共读话题互斥			你看完啦？我才看到一半。	You're done? I'm only halfway down the page.	好奇，略急	RARE	EVENT
+NV_D1_ACTION_LOAD_01	NV_D1_ACTION_LOAD	看你做事	负重	单句	路上短评		旅伴	从正常变为超重，出菜单仍超重，妮薇娅可交易且还有负重余量			来，分我点。先把最沉的给我。	Here, let me take some of that. Heaviest things first.	干脆，带笑	RARE	EVENT
+NV_D1_ACTION_HERB_01	NV_D1_ACTION_HERB	看你做事	采花	单句	路上短评		旅伴	玩家刚采到蓝山花，行囊确实增加			蓝山花单独包啊。我上次随手一夹，半本书都蓝了。	Wrap those blue flowers separately. I pressed a few once and turned half a book blue.	认真提醒	ONCE	EVENT
+NV_D1_ACTION_PICK_01	NV_D1_ACTION_PICK	看你做事	开锁	单句	路上短评		旅伴	合法容器刚开锁成功，非潜行，未触发警报			最后那一下，你是听出来的，还是指尖能感觉到？	That last little click. Do you hear it, or do you feel it in your fingers?	诚心求教	ONCE	EVENT
+NV_D1_ACTION_SWIM_01	NV_D1_ACTION_SWIM	看你做事	上岸	单句	路上短评		旅伴	两人均离开游泳状态，安全上岸			你往那边站一点。我要抖抖翅膀了。	Stand a little further over. I'm about to shake my wings out.	忍着笑	RARE	EVENT
+NV_D1_ACTION_WALK_01	NV_D1_ACTION_WALK	看你做事	散步	单句	路上短评		旅伴	野外由奔跑转为慢行并保持一段时间			哦，原来你也会散步。	Oh, you do know how to stroll.	松口气	RARE	EVENT
+NV_D1_ACTION_SMITH_01	NV_D1_ACTION_SMITH	看你做事	磨刀	单句	路上短评		旅伴	玩家结束在磨刀石上的操作，离开交互			我喜欢砂轮慢慢停下来的声音。	I like the sound a grindstone makes as it slows.	欣赏	RARE	EVENT
+NV_D1_ACTION_BREW_01	NV_D1_ACTION_BREW	看你做事	炼金	单句	路上短评		旅伴	离开炼金台，刚成功配成药水，非毒药			给我闻一下？嗯……你先把瓶塞塞回去吧。	May I have a sniff? Ah. You can put the cork back now.	好奇，凑近	ONCE	EVENT
+NV_D1_ACTION_RUNE_01	NV_D1_ACTION_RUNE	看你做事	附魔	单句	路上短评		旅伴	玩家成功给物品命名并完成附魔			你起名字还挺干脆的。我的法杖到现在还有三个名字。	I wish I could make up my mind like that. My staff still has three names.	笑着自嘲	ONCE	EVENT
+NV_D1_ACTION_COIN_01	NV_D1_ACTION_COIN	看你做事	施舍	单句	路上短评		旅伴	两人在场，确认玩家刚给乞讨者钱，走远后			你刚才还特意停了一下。嗯，我挺喜欢你这一点的。	You went out of your way to stop just then. I like that about you.	很轻，真挚	ONCE	EVENT
+NV_D1_ACTION_CHOP_01	NV_D1_ACTION_CHOP	看你做事	劈柴	单句	路上短评		旅伴	完成数次劈柴且已收斧，非战斗			我帮你把柴摞好吧。哎，别笑，我可会摞了。	I'll stack it for you. Don't laugh, I'm good at it.	商量	ONCE	EVENT
+NV_D1_ACTION_SNEAK_01	NV_D1_ACTION_SNEAK	看你做事	潜行后	单句	路上短评		旅伴	玩家结束持续潜行并确认区域安全			可以直起腰了吧？我的尾巴都快打结了。	Can we stand up now? My tail's nearly tied itself in a knot.	舒气，轻声	RARE	EVENT
+NV_D1_SKY_SNOW_01	NV_D1_SKY_SNOW	天气时辰	雪初落	单句	路上短评		旅伴	面对面近距离停步，小雪刚起，无遮脸装备，非风暴			哎，别动。你睫毛上有片雪……化了。	Oh, hold still. There's a snowflake on your lashes… Ah, it's gone.	轻轻一笑	ONCE	EVENT
+NV_D1_SKY_POWDER_01	NV_D1_SKY_POWDER	天气时辰	雪地行路	单句	路上短评		旅伴	白天小雪中行走一段，积雪路面			听，雪在脚底下吱吱响。小时候我专挑没踩过的地方走。	Hear it squeak? When I was little, I'd go out of my way to find fresh snow.	愉快，放轻	RARE	BASE
+NV_D1_SKY_WHITE_01	NV_D1_SKY_WHITE	天气时辰	风雪	单句	路上短评		旅伴	室外暴雪中彼此靠近，无敌情			这边！看得见我的角吗？好，别走散了。	Over here! Can you see my horns? Good. Stay close.	清楚短促	RARE	EVENT
+NV_D1_SKY_RAIN_01	NV_D1_SKY_RAIN	天气时辰	下雨	单句	路上短评		旅伴	室外持续降雨，行走中			雨水沿着角往下淌，正好滴进领口。两边都是。	The rain runs down my horns and straight into my collar. On both sides.	一本正经	RARE	BASE
+NV_D1_SKY_DRY_01	NV_D1_SKY_DRY	天气时辰	雨停	单句	路上短评		旅伴	两人淋过雨，转晴后仍在户外			雨是停了。我翅膀还在下。	The rain's stopped. My wings are still dripping.	如释重负	ONCE	EVENT
+NV_D1_SKY_MIST_01	NV_D1_SKY_MIST	天气时辰	雾天	单句	路上短评		旅伴	户外浓雾，开阔地，队伍停步			你还能看见路吗？我只看得见你了。	Can you still see the path? All I can see is you.	出神	RARE	BASE
+NV_D1_SKY_AM_01	NV_D1_SKY_AM	天气时辰	日出	单句	路上短评		旅伴	东面视野开阔的野外，清晨晴天			好看是好看。就是得起这么早。	It is lovely. It's just so early.	困倦中带笑	RARE	BASE
+NV_D1_SKY_PM_01	NV_D1_SKY_PM	天气时辰	日落	单句	路上短评		旅伴	晴朗黄昏，户外停步，山景可见			你看，山尖上还有一点儿亮。再等一会儿吧。	Look, there's still a bit of light on the peaks. Let's stay a minute.	安静欣赏	RARE	LOCAL
+NV_D1_SKY_NOON_01	NV_D1_SKY_NOON	天气时辰	午间	单句	路上短评		旅伴	野外晴朗近正午，停步休整			我有点饿了。你要是也饿，那咱们就算到饭点了。	I'm getting hungry. If you are too, I'm calling it lunchtime.	略饿	RARE	BASE
+NV_D1_SKY_NIGHT_01	NV_D1_SKY_NIGHT	天气时辰	夜路	单句	路上短评		旅伴	晴夜赶路，非城镇，无警戒，附近只有两人			奇怪，明知道这儿就咱俩，我还是忍不住小声说话。	Funny. It's just the two of us out here and I'm still whispering.	低声	RARE	BASE
+NV_D1_SKY_DAWN_01	NV_D1_SKY_DAWN	天气时辰	赶了通宵	单句	路上短评		旅伴	亲历深夜至天亮，期间无睡眠、等待或快旅			天都亮了？咱俩昨晚怎么谁也没说困啊。	Is it morning already? How did neither of us say we were tired?	疲惫，笑意很轻	ONCE	EVENT
+NV_D1_SKY_SUN_01	NV_D1_SKY_SUN	天气时辰	暖和的石头	单句	路上短评		旅伴	白天晴朗，野外围岩附近停留，非雪地			这块石头晒得热乎乎的。哎，我不想走了。	This rock's so lovely and warm. I could stay here all day.	惬意	RARE	LOCAL
+NV_D1_INN_ROOM_01	NV_D1_INN_ROOM	旅店和家	住店	单句	路上短评		旅伴	旅店内成功租房，店主对话已结束			今晚有床了。连床板响我都乐意听。	A bed tonight. I'll be glad to hear it creak.	如愿以偿	RARE	EVENT
+NV_D1_INN_BARD_01	NV_D1_INN_BARD	旅店和家	吟游诗人	单句	路上短评		旅伴	在旅店听完一段演奏，歌声已停			完了，我这几天脑子里都是这首了。	Oh no. I'll have that tune stuck in my head for days.	微笑，拖半拍	ONCE	EVENT
+NV_D1_INN_SEAT_01	NV_D1_INN_SEAT	旅店和家	坐下	单句	路上短评		旅伴	玩家在旅店坐定，旁边确有空位			这儿有人吗？我想坐你旁边。	Is this seat taken? I'd like to sit by you.	试探，亲切	RARE	EVENT
+NV_D1_INN_FIRE_01	NV_D1_INN_FIRE	旅店和家	炉边	单句	路上短评		旅伴	靠近燃烧的室内壁炉，闲置			翅膀靠火近了会发烫。再挪半步……嗯，刚好。	My wings get a bit hot near the fire. Half a step… there.	惬意	RARE	BASE
+NV_D1_INN_WINE_01	NV_D1_INN_WINE	旅店和家	热酒	单句	路上短评		旅伴	傍晚入旅店，附近可见酒瓶			我想喝点热酒。蜂蜜加一点点就行……我来加。	I fancy some warm wine. Just a little honey… I'll pour it.	期待	ONCE	BASE
+NV_D1_INN_PIE_01	NV_D1_INN_PIE	旅店和家	甜点	单句	路上短评		旅伴	旅店或自宅内，玩家刚吃掉一块苹果派			等一下。你刚吃的……是最后一块吗？	Hang on. Was that… was that the last slice?	佯作严肃	ONCE	EVENT
+NV_D1_INN_HOME_01	NV_D1_INN_HOME	旅店和家	归家	单句	路上短评		旅伴	进入已确认归玩家所有且此前同访过的住宅			到家啦。……嗯，我喜欢这么说。	We're home. …I like saying that.	卸下疲惫	RARE	BASE
+NV_D1_INN_LOW_01	NV_D1_INN_LOW	旅店和家	门框	单句	路上短评		旅伴	进入核验过的低门框住宅，两人已通过			低头，收翅膀，留神尾巴。好，进来了。	Head down, wings in, mind the tail. There. I'm in.	小声提醒自己	ONCE	LOCAL
+NV_D1_INN_SHELF_01	NV_D1_INN_SHELF	旅店和家	书架	单句	路上短评		旅伴	自宅，靠近有书的书架并停步			我就挪一本。嗯……旁边那几本也得跟着挪一下。	I'll just move one book. Well… those few will have to move too.	心虚，越说越轻	ONCE	LOCAL
+NV_D1_INN_SOUP_01	NV_D1_INN_SOUP	旅店和家	煮汤	单句	路上短评		旅伴	在室内刚煮好一份汤，烹饪已结束			能给我留一小碗吗？锅底稠的那点，最好了。	Could you save me a bowl? I like the thick bit at the bottom.	认真讨要	RARE	EVENT
+NV_D1_INN_WAKE_01	NV_D1_INN_WAKE	旅店和家	清晨醒来	单句	路上短评		旅伴	玩家在安全室内睡过至少六小时，早晨醒来			早。先别急着穿靴子，今天想去哪儿？	Morning. Before you get your boots on, where do you fancy going today?	温和，日常	RARE	EVENT
+NV_D1_INN_LATE_01	NV_D1_INN_LATE	旅店和家	夜深	单句	路上短评		旅伴	自宅，午夜后玩家仍在读普通书，合上后			你也跟自己说再看一页啊？	Do you tell yourself 'just one more page' as well?	忍笑，放低声音	ONCE	EVENT
+NV_D1_ROAD_NORD_01	NV_D1_ROAD_NORD	路上见闻	墓室	单句	路上短评		旅伴	安全诺德墓室，近处确有可辨人名的铭文。非潜行			这几个名字我认识。就是不知道念对了没有。	I know a few of these names. I wonder if I'm saying them right.	压低声音	ONCE	LOCAL
+NV_D1_ROAD_GEAR_01	NV_D1_ROAD_GEAR	路上见闻	机械遗迹	单句	路上短评		旅伴	矮人遗迹中，靠近转动的齿轮，安全			你听听，这个齿轮是不是有点卡？	Listen. Do you think that gear's catching on something?	入迷，小声数拍	ONCE	LOCAL
+NV_D1_ROAD_CAVE_01	NV_D1_ROAD_CAVE	路上见闻	山洞	单句	路上短评		旅伴	安全洞穴，靠近滴水处，有环境滴水声			四十七。……没事，我数水滴呢。	Forty-seven. …Oh, nothing. I'm counting drips.	走神，轻笑	ONCE	LOCAL
+NV_D1_ROAD_RIVER_01	NV_D1_ROAD_RIVER	路上见闻	过桥	单句	路上短评		旅伴	沿路踏上有水流的桥，白天安全			小时候我喜欢往这边扔片叶子，再跑到那边去接它。	I used to drop a leaf in on this side and run across to catch it on the other.	轻快	ONCE	LOCAL
+NV_D1_ROAD_CAMP_01	NV_D1_ROAD_CAMP	路上见闻	营火	单句	路上短评		旅伴	野外安全营火旁停步，非敌营			把手伸过来烤烤。嗯，我也知道自己手凉。	Come warm your hands. Yes, I know mine are cold as well.	恳切	RARE	LOCAL
+NV_D1_ROAD_TOMB_01	NV_D1_ROAD_TOMB	路上见闻	离开墓穴	单句	路上短评		旅伴	刚走出墓穴，日间，户外明亮			哎哟，太阳。给我一会儿，我还没看清路。	Oh, the sun! Give me a moment. I can't see the path yet.	眯眼，欣喜	RARE	EVENT
+NV_D1_ROAD_SPRING_01	NV_D1_ROAD_SPRING	路上见闻	温泉	单句	路上短评		旅伴	抵达已核验且有蒸汽的野外温泉，安全			这水烫不烫？我是想说……要是你赶时间，我只泡脚。	How hot is it? I mean… if you're in a hurry, I'll just do my feet.	小心翼翼，期待	ONCE	LOCAL
+NV_D1_ROAD_SHRINE_01	NV_D1_ROAD_SHRINE	路上见闻	神龛	单句	路上短评		旅伴	玩家触碰室外神龛，离开后，排除任务仪式			我刚也许了个愿。嗯，先不告诉你。	I made a wish too. No, I'm keeping it to myself for now.	轻柔，留白	ONCE	EVENT
+NV_D1_ROAD_SIGN_01	NV_D1_ROAD_SIGN	路上见闻	岔路	单句	路上短评		旅伴	普通道路岔口，路牌旁停步，非城镇			要我选的话，哪个地名好听咱们就去哪儿。	If it's up to me, let's go with whichever name sounds nicest.	笑自己	ONCE	LOCAL

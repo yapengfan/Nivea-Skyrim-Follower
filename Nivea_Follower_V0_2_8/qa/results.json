@@ -1,0 +1,18 @@
+{
+  "total": 409,
+  "tests": {
+    "qa/regression.py": 246,
+    "qa/check_d2.py": 11,
+    "tests/event_bus.py": 8,
+    "qa/scenes.py": 90,
+    "tests/story.py": 14,
+    "tests/s8scenes.py": 26,
+    "tests/n8native.py": 10,
+    "tests/journey.py": 4
+  },
+  "controller": "849ec28b6dac8f2baa1b2d9738b12716d36a67b7b563c9d78fa1a9a5049c5f27",
+  "package": "38ecc76d3fda5b126c4c7015a9af030d2df48b72f48a1a36bc0d342677f27b75",
+  "game": false,
+  "save": false,
+  "scope": "Offline PEX subset interpreter with controlled engine facts. D1 editorial tests and D1/D2 old QA overlays are part of regression only."
+}

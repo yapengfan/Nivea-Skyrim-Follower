@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "version": "0.2.8",
+  "html_sha256": "88244c0e23e406d1c8857beb2f19d47e0eb5f126843bd532d2f2e947d620567a",
+  "offline": true,
+  "mode": "headless Chrome, muted audio. Preview routes only. No game run.",
+  "slots_per_viewport": {
+    "320": 100,
+    "390": 100,
+    "780": 100,
+    "1280": 100
+  },
+  "no_autoplay": true,
+  "browser": "159.0.8154.108",
+  "lines": 100,
+  "groups": 38,
+  "d2_prologue": 3,
+  "decoded_mp3": 103,
+  "verified_mp3_hashes": 103,
+  "min_waveform_match": 0.994084,
+  "max_duration_error_s": 0.001771,
+  "origins": 32,
+  "route_edges": 117,
+  "choices": 83,
+  "unique_player_text": 68,
+  "playable_ids_in_story": 103,
+  "untested_routes": [],
+  "search_language_filters": true,
+  "play_pause_seek_end_history_batch": true,
+  "touch": true,
+  "browser_errors": []
+}
