@@ -2,15 +2,15 @@
 
 《上古卷轴 V：天际 特别版》独立随从 MOD。妮薇娅是一名擅长寒霜与恢复魔法的龙人法师。角色沿用银白色长发、弯角、膜翼、鳞尾与白紫长裙，使用独立的模型与贴图路径。
 
-**[V0.2.5 日常对白第一辑](Nivea_Follower_V0_2_5/README.md)** 保留 0.2.4 的颈部修正和 NFF 招募，首批新增 34 条英语配音回应和 8 个中文选项，共有 73 条带语音的回应。四组可接话的场景涉及法仁加、一起看书、雨后整理头发和睡前闲聊。174 句完整试听稿中仍有 140 句未开放。已核对 MO2 安装及依赖，游戏内效果待实测。
+**[V0.2.6 日常对白第一辑完整测试版](Nivea_Follower_V0_2_6/README.md)** 已接入第一辑全部 174 句，包含 52 个中文选项、26 组对话和 12 条记忆回调。与原有 39 条回应合计 213 条游戏语音。保留原有外观、NFF 招募和英语测试配音。244 项离线验证通过，游戏内表现和旧存档兼容性仍需实测。
 
-[安装与回滚](Nivea_Follower_V0_2_5/README.md#本机测试与回滚) · [逐句开放状态](Nivea_Follower_V0_2_5/qa/integration.tsv) · [安装核验](Nivea_Follower_V0_2_5/qa/installed.json) · [V0.2.4 回退版本](Nivea_Follower_V0_2_4/README.md) · [颈部与高领对比](Nivea_Follower_V0_2_4/README.md#颈部与高领) · [NFF 脚本](Nivea_Follower_V0_2_3/dialogue/) · [模型与发型](Nivea_Follower_V0_2_3/art/)
+[安装与回滚](Nivea_Follower_V0_2_6/docs/安装升级回滚.md) · [逐句条件](Nivea_Follower_V0_2_6/qa/integration.tsv) · [实机清单](Nivea_Follower_V0_2_6/docs/实机测试.md) · [安装核验](Nivea_Follower_V0_2_6/qa/deployed.json) · [上一版 V0.2.5](Nivea_Follower_V0_2_5/README.md) · [颈部与高领对比](Nivea_Follower_V0_2_4/README.md#颈部与高领) · [NFF 脚本](Nivea_Follower_V0_2_3/dialogue/) · [模型与发型](Nivea_Follower_V0_2_3/art/)
 
-含临时合成语音的完整包、制作素材及离线试听页保存在维护者的 GitHub 发行草稿中。源码标签为 `v0.2.5-test`，上版 `v0.2.4-test` 及其原始完整包保留。
+源码标签为 `v0.2.6-test`，保留 `v0.2.5-test` 及对应发行草稿。测试配音的公开分发许可尚未确认。含音频的完整包、试听页面、语音库和带构建输入的工程压缩包均限维护者在发行草稿中访问。公开源码不含这些资源。
 
 **默认公开发行版为 [0.1.7](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/tag/v0.1.7)**，本版校正了手臂和手腕的蒙皮，沿开衩、荷叶袖和裙摆加入了花叶刺绣与缎面暗纹。
 
-历史测试版 [0.2.3](Nivea_Follower_V0_2_3/README.md)、[0.2.0](Nivea_Follower_V0_2_0/README.md) 及 [37 条双语台词本](Nivea_Follower_V0_2_0/localization/README.md) 保留供回查。测试 0.2.5 时请停用早期版本和独立颈部补丁。
+历史测试版 [0.2.3](Nivea_Follower_V0_2_3/README.md)、[0.2.0](Nivea_Follower_V0_2_0/README.md) 及 [37 条双语台词本](Nivea_Follower_V0_2_0/localization/README.md) 保留供回查。测试 0.2.6 时请停用早期版本和独立颈部补丁。
 
 | 正面 | 背面 | 屈肘测试 |
 | :---: | :---: | :---: |

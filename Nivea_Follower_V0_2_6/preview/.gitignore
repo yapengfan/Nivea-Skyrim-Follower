@@ -1,0 +1,7 @@
+/audio/
+*.mp3
+*.ogg
+*.wav
+*.png
+*.webp
+__pycache__/

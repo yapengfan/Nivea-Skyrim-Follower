@@ -1,0 +1,29 @@
+{
+  "version": "0.2.6",
+  "status": "PASS",
+  "browser": "159.0.8154.108",
+  "sha256": "d3b6e9e6d3e59796d6d959495cd342d2f17798b201c5501c08f41f7b83b35aa1",
+  "integration_sha256": "409b5e9b61cd190461919821a50a00346d7408916861487ef9d7330c435857e5",
+  "topics": 92,
+  "seen": 174,
+  "groups": 26,
+  "options": 52,
+  "later": 12,
+  "decoded": 174,
+  "minEnvelopeMatch": 0.9965732439178809,
+  "slotSearches": 696,
+  "viewportWidths": [
+    1310,
+    390,
+    320,
+    780
+  ],
+  "labCommands": 174,
+  "gateLabels": 174,
+  "offline": true,
+  "noAutoplay": true,
+  "playPause": true,
+  "stopsOnChange": true,
+  "mobileSelection": true,
+  "scope": "Local offline browser and MP3 tests only. No in-game validation."
+}

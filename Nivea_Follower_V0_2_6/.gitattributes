@@ -1,0 +1,5 @@
+# Keep the original CRLF exports byte-identical to the voice library ZIP.
+voice/*.tsv -text whitespace=cr-at-eol
+# Retain the bytes hashed in contracts.json.
+interfaces/*.psc -text whitespace=cr-at-eol
+docs/*.csv -text whitespace=cr-at-eol

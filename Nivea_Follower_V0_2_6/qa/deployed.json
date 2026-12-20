@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "profile": "Nivea01Test",
+  "active": "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST",
+  "disabled": "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST",
+  "files_checked": 417,
+  "rollback_files_checked": 137,
+  "inherited_unchanged": 134,
+  "winning_files": 417,
+  "counts": {
+    ".esp": 1,
+    ".seq": 1,
+    ".pex": 185,
+    ".fuz": 213,
+    ".nif": 1,
+    ".dds": 16
+  },
+  "verified_dependencies": 12,
+  "nff_before_follower": true,
+  "qa_overlay_enabled": false,
+  "pre_025_layers": 0,
+  "esp_sha256": "4191997868f63e49bd4f7a76534e91916c263d0947e35da5cc91f4ee095eb8b8",
+  "rollback_round_trip_in_isolated_copy": true,
+  "scope": "Static loose files and profile, no gameplay or save compatibility claim."
+}

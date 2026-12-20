@@ -1,0 +1,175 @@
+﻿编号,版本,话题,阶段,方式,条件,选项,中文字幕,英语台词,实机触发,字幕核对,声音,口型,互斥或回忆,备注,QA专用指令
+1,原已接入,早上遇见,旅伴,主动问候,05–12 时当日首次主动说话，上一句问候不同,,早啊，睡得怎么样？,Morning. Sleep well?,,,,,,,set NivLabLine to 1
+2,原已接入,想聊天,旅伴,主动闲聊,主动点闲聊，上一句闲聊不同,,嗯？想聊什么？,Mm? What's on your mind?,,,,,,,set NivLabLine to 2
+3,原已接入,走到身边,旅伴,主动问候,户外主动说话，重逢与早安优先,,嗯，你说。我听着呢。,Go on. I'm listening.,,,,,,,set NivLabLine to 3
+4,原已接入,回来接她,旅伴,主动问候,原地等候满 30 秒再主动交谈,,回来啦？我刚好歇够了。,You're back! That was just about long enough for a rest.,,,,,,,set NivLabLine to 4
+5,本轮接入,落脚,旅伴,情境闲聊,野外连续跑 24 秒再停步 4 秒，同伴在 350 内,,你等等我啊，腿都快走酸了。,"Wait for me, will you? My legs are aching.",,,,,,,set NivLabLine to 5
+6,本轮接入,逛完店,旅伴,情境闲聊,一起进商店后出门，期间不打开交易菜单,,我也挺喜欢光看不买的。,I like having a look round without buying anything too.,,,,,,,set NivLabLine to 6
+7,本轮接入,进屋,旅伴,情境闲聊,淋湿或雪天进旅店或自宅，22 秒内停步 4 秒,,你想喝点热的吗？我有点想。,Fancy something hot to drink? I do.,,,,,,,set NivLabLine to 7
+8,原已接入,旅店晚间,旅伴,主动闲聊,18 时以后在旅店主动选择闲聊,,今天过得好快啊。你觉得呢？,Today went by so quickly. Did it feel like that to you?,,,,,,,set NivLabLine to 8
+9,本轮接入,陪你忙,挚友,情境闲聊,自宅持续使用工作台至少 12 秒，关菜单并起身,,你忙你的，我在这儿陪你。,You carry on. I'll keep you company.,,,,,,,set NivLabLine to 9
+10,本轮接入,刚刚聊过,挚友,主动闲聊,闲聊后 35 秒内再选闲聊,,怎么啦，又想起什么了？,What is it? Thought of something else?,,,,,,,set NivLabLine to 10
+11,本轮接入,再见面,挚友,主动问候,离队至少 3 个游戏日再招募后首谈,,这几天还挺想你的。你呢？,I missed you these last few days. Did you miss me?,,,,,,,set NivLabLine to 11
+12,本轮接入,一起回去,挚友,情境闲聊,17–21 时从户外进入本人住宅,,咱们今天就待家里吧，好不好？,Can we just stay in tonight?,,,,,,,set NivLabLine to 12
+13,原已接入,这页还没看完,旅伴,情境闲聊,家或旅店，持有并读完普通书白名单之一，关书,,哎，等一下，翻回去。我还没看完呢。,"Oh, hang on. Go back a page. I wasn't done.",,,,,,,set NivLabLine to 13
+14,原已接入,这页还没看完,旅伴,玩家接话,完整听完 #13 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,好，咱俩一起看。,你读到哪儿了？……哦，那你得等我看完这两页。,"Where did you get to? …Oh, give me two pages to catch up.",,,,,,,set NivLabLine to 14
+15,原已接入,这页还没看完,旅伴,记忆回调,选 A 后隔日再读白名单普通书,,嘿嘿，这回我比你快。,Ha! Beat you this time.,,,,,,,set NivLabLine to 15
+16,原已接入,这页还没看完,旅伴,玩家接话,完整听完 #13 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你不是读过这本吗？,读过啊。你吃过苹果派，以后就不吃了吗？,I have. You've had apple pie before. Are you done with it for good?,,,,,,,set NivLabLine to 16
+17,原已接入,这页还没看完,旅伴,记忆回调,选 B 后在住处吃苹果派，须同时收到装备与消耗事件,,又吃苹果派啊？嗯，我就知道。,Apple pie again? Mm. Thought so.,,,,,,,set NivLabLine to 17
+18,原已接入,角和雨,旅伴,情境闲聊,户外稳定降雨至少 10 秒后进屋，仍在下雨,,你帮我看看，我这边头发是不是挂在角上了？,Will you have a look? Is my hair caught round this horn?,,,,,,,set NivLabLine to 18
+19,原已接入,角和雨,旅伴,玩家接话,完整听完 #18 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,别动，我给你解开。,轻点轻点……好了，谢谢。你手怎么比我还凉啊？,"Easy, easy… There. Thanks. How are your hands colder than mine?",,,,,,,set NivLabLine to 19
+20,原已接入,角和雨,旅伴,记忆回调,选 A 后再淋雨进屋,,又挂住了。你上回怎么弄开的来着？,It's caught again. How did you get it loose last time?,,,,,,,set NivLabLine to 20
+21,原已接入,角和雨,旅伴,玩家接话,完整听完 #18 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,要不以后扎起来？,扎过。两只角，一条辫子。你猜最后绕成什么样了？,"I tried. Two horns, one plait. Guess how that went.",,,,,,,set NivLabLine to 21
+22,原已接入,角和雨,旅伴,记忆回调,选 B 后隔日 05–10 时离开住处或旅店,,我想过了。两条辫子呢？……算了，你先别笑。,"I've been thinking. Two plaits? …Oh, don't start laughing yet.",,,,,,,set NivLabLine to 22
+23,原已接入,睡没睡着,旅伴,情境闲聊,22 时以后在自宅或已租房旅店停留至少 12 秒,,你困不困？我有点困了，可我还不想睡。,"Are you sleepy? I am, a bit. I just don't want to go to bed yet.",,,,,,,set NivLabLine to 23
+24,原已接入,睡没睡着,旅伴,玩家接话,完整听完 #23 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,那就再聊一会儿。,好啊。哎，你小时候睡不着，会不会把枕头翻过来，挑凉的那面睡？,"All right. When you were little, did you flip your pillow over to get the cool side too?",,,,,,,set NivLabLine to 24
+25,原已接入,睡没睡着,旅伴,记忆回调,答 A 当晚室内入睡，次日 05–10 时正常醒来,,昨晚那个问题，我好像问完就睡着了。你答了吗？,I think I fell asleep as soon as I asked you that last night. Did you answer?,,,,,,,set NivLabLine to 25
+26,原已接入,睡没睡着,旅伴,玩家接话,完整听完 #23 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,早点睡吧，明早还要赶路。,好吧……那明早你来叫我。我起床前说的话都不算数。,"All right… You wake me, then. Anything I say before I'm on my feet doesn't count.",,,,,,,set NivLabLine to 26
+27,原已接入,睡没睡着,旅伴,记忆回调,答 B 当晚室内入睡，次日 05–10 时正常醒来,,嗯，我醒了。眼睛得再睡一会儿。,"Mm, I'm awake. My eyes need another minute.",,,,,,,set NivLabLine to 27
+28,本轮接入,谁来带路,旅伴,情境闲聊,野外核验过的多向路牌 430 内停步 4 秒,,这回让我挑条路走呗？,Can I pick the way this time?,,,,,,,set NivLabLine to 28
+29,本轮接入,谁来带路,旅伴,玩家接话,完整听完 #28 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,行，你挑。,往左。……你先别问，我就是想看看那个弯后头有什么。,Left. …Don't ask. I just want to see what's round that bend.,,,,,,,set NivLabLine to 29
+30,本轮接入,谁来带路,旅伴,记忆回调,选 A 后 120–600 秒仍在野外，水平轴向总位移超过 1200,,其实刚才往右我也想去。,"I quite fancied going right as well, actually.",,,,,,,set NivLabLine to 30
+31,本轮接入,谁来带路,旅伴,玩家接话,完整听完 #28 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你确定你认路？,去的路嘛……反正回来的路我认识。,Well… I know how to get back.,,,,,,,set NivLabLine to 31
+32,本轮接入,谁来带路,旅伴,记忆回调,选 B 后隔日在多向路牌停步,,今天你带路。我保证只在旁边提一点点意见。,You lead today. I promise to keep my suggestions to a minimum.,,,,,,,set NivLabLine to 32
+33,本轮接入,好吃的分谁,挚友,情境闲聊,旅店或自宅有面包，坐下停留 8 秒，同伴坐下或在身旁,,你吃面包，喜欢外面那层脆的，还是里面软的？,"When you have bread, do you like the crust or the soft bit in the middle?",,,,,,,set NivLabLine to 33
+34,本轮接入,好吃的分谁,挚友,玩家接话,完整听完 #33 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,我喜欢脆的。,啊，我也是。那就一人一半吧。你可别挑。,"Oh. So do I. Half each, then. No picking.",,,,,,,set NivLabLine to 34
+35,本轮接入,好吃的分谁,挚友,记忆回调,选 A 后隔日在住处靠近面包，距离 260 内,,脆的咱俩平分。我看着呢。,Half the crust each. I'm watching you.,,,,,,,set NivLabLine to 35
+36,本轮接入,好吃的分谁,挚友,玩家接话,完整听完 #33 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,软的。,那正好。以后我掰开，你就拿中间那块。,Perfect. I'll break it open and you can have the middle.,,,,,,,set NivLabLine to 36
+37,本轮接入,好吃的分谁,挚友,记忆回调,选 B 后隔日在住处靠近面包，距离 260 内,,软的那块给你。没记错吧？,"Soft bit for you. I've got that right, haven't I?",,,,,,,set NivLabLine to 37
+38,本轮接入,叫你一声,挚友,情境闲聊,21–05 时在家或火边坐下，同伴坐下或在身旁,,欸。,Hey.,,,,,,,set NivLabLine to 38
+39,本轮接入,叫你一声,挚友,玩家接话,完整听完 #38 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,嗯？怎么啦？,没事呀，就是想叫你一声。,"Oh, nothing. I just felt like saying hi.",,,,,,,set NivLabLine to 39
+40,本轮接入,叫你一声,挚友,记忆回调,选 A 后隔日 18–05 时在家或火边再坐,,欸……嗯，今天也没事。,"Hey… No, nothing today either.",,,,,,,set NivLabLine to 40
+41,本轮接入,叫你一声,挚友,玩家接话,完整听完 #38 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,我在呢。,嗯，知道。再坐会儿吧。,I know. Let's stay a bit longer.,,,,,,,set NivLabLine to 41
+42,本轮接入,叫你一声,挚友,记忆回调,选 B 后共同行进 180 秒以上，再在住处坐下,,今天走到半路，我就盼着能跟你坐会儿了。,Halfway through today I was already looking forward to sitting down with you.,,,,,,,set NivLabLine to 42
+43,本轮接入,莱迪亚,旅伴,情境闲聊,白漫城内同侍卫莱迪亚交谈。当天离开当事人后私评,,哎，你知道莱迪亚平时歇着的时候都干嘛吗？,"Hey, do you know what Lydia gets up to on her days off?",,,,,,,set NivLabLine to 43
+44,本轮接入,莱迪亚,旅伴,玩家接话,完整听完 #43 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,怎么忽然想到这个？,我知道她能替你挡多少麻烦，可她爱吃什么，我还真答不上来。,"I know just how much trouble she can get you out of. Couldn't tell you what she likes for supper, though.",,,,,,,set NivLabLine to 44
+45,本轮接入,莱迪亚,旅伴,玩家接话,完整听完 #43 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,下次亲口问问她？,好。我想请她喝一杯。她要是提议去爬山，你得帮我想个借口。,"Let's. I'll buy her a drink. If she suggests a hike, you'll have to think of an excuse for me.",,,,,,,set NivLabLine to 45
+46,本轮接入,瑟拉娜,旅伴,情境闲聊,黎明守卫，晴天 08–17 时目击未治愈的瑟拉娜从未戴到戴上兜帽，6 秒内。当天离开当事人后私评,,下回跟瑟拉娜一起歇脚，咱们挑个背阴的地方吧。,"Next time we stop with Serana, let's find a bit of shade.",,,,,,,set NivLabLine to 46
+47,本轮接入,瑟拉娜,旅伴,玩家接话,完整听完 #46 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也怕晒？,我挺喜欢晒太阳的。就是想让她也能跟咱们坐一块儿。,I like the sun. I just want her to be able to sit with us.,,,,,,,set NivLabLine to 47
+48,本轮接入,瑟拉娜,旅伴,玩家接话,完整听完 #46 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你们倒挺合得来。,嗯。跟她坐一块儿，谁都不说话也挺自在。,Yeah. I can sit with her and neither of us has to say a thing. It's nice.,,,,,,,set NivLabLine to 48
+49,本轮接入,巴尔古夫,旅伴,情境闲聊,龙临堡连续近观在位的巴尔古夫，避开围城与巨龙危机后出厅。当天离开当事人后私评,,本来有件事想问巴尔古夫。见了他，又觉得明天也行。,I had a question for Balgruuf. Then I saw him and thought it could wait till tomorrow.,,,,,,,set NivLabLine to 49
+50,本轮接入,巴尔古夫,旅伴,玩家接话,完整听完 #49 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你想问什么？,大厅上面那个龙头，平时谁给它掸灰啊？……你也想知道吧？,"Who dusts that dragon's skull in the hall? …You want to know too, don't you?",,,,,,,set NivLabLine to 50
+51,本轮接入,巴尔古夫,旅伴,玩家接话,完整听完 #49 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,他看上去很累。,我在龙临堡待过一阵。光是看着人一个接一个地来找他，我就想躲回书房了。,I spent some time at Dragonsreach. Just watching that queue of people come and go made me want to hide in the study.,,,,,,,set NivLabLine to 51
+52,原已接入,法仁加,旅伴,情境闲聊,龙临堡与法仁加交谈后出厅。当天离开当事人后私评,,哎，刚才听法仁加说话，我突然有点担心。,"You know, listening to Farengar just now got me a bit worried.",,,,,,,set NivLabLine to 52
+53,原已接入,法仁加,旅伴,玩家接话,完整听完 #52 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,他得罪你了？,没。我给你讲附魔的时候，是不是也这副表情啊？下次你拽我一下。,"No. Do I look like that when I explain enchanting? Give me a nudge next time, will you?",,,,,,,set NivLabLine to 53
+54,原已接入,法仁加,旅伴,玩家接话,完整听完 #52 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你们俩挺像的。,你早就看出来啦？那怎么不早点打断我啊？,You'd noticed? Why didn't you stop me sooner?,,,,,,,set NivLabLine to 54
+55,本轮接入,伊瑞莱斯,旅伴,情境闲聊,龙临堡内连续近观在位领主旁值守的伊瑞莱斯，离厅。当天离开当事人后私评,,伊瑞莱斯在旁边的时候，我连掏支笔都想先打个招呼。,"With Irileth about, I feel I ought to ask before I reach for a quill.",,,,,,,set NivLabLine to 55
+56,本轮接入,伊瑞莱斯,旅伴,玩家接话,完整听完 #55 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,她让你紧张了？,有一点。可我要请人守家门，也会挑那个先看我的手、再看我的角的人。,A little. But to guard my door I'd pick the person who looked at my hands before my horns.,,,,,,,set NivLabLine to 56
+57,本轮接入,伊瑞莱斯,旅伴,玩家接话,完整听完 #55 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,要换成你来守呢？,头一天我就会忍不住跟来访的学者聊上半个钟头。嗯，还是她来吧。,The first visiting scholar would have me talking for half an hour. Better leave it to her.,,,,,,,set NivLabLine to 57
+58,本轮接入,纳兹姆,旅伴,情境闲聊,白漫市场目击纳齐姆指定交谈场景的发言或连续两次看到他向玩家说话，离开市场。当天离开当事人后私评,,我知道该怎么回纳兹姆了。刚一下想出三句。,I know what I should've said to Nazeem. I've got three good ones now.,,,,,,,set NivLabLine to 58
+59,本轮接入,纳兹姆,旅伴,玩家接话,完整听完 #58 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,怎么一个也没听见？,第一个，刚出市场才想到。第二个，就在刚才。第三个……唉，真该让他听听。,"The first came to me as we left the market. The second just now. The third… Oh, I do wish he'd heard the third.",,,,,,,set NivLabLine to 59
+60,本轮接入,纳兹姆,旅伴,玩家接话,完整听完 #58 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,第三个是什么？,“你先等会儿，我得找个高点的地方，咱俩好平起平坐地说话。”,“Hang on. Let me find something to stand on so we can talk as equals.”,,,,,,,set NivLabLine to 60
+61,本轮接入,阿卡迪娅,旅伴,情境闲聊,阿卡迪娅店中交易，金币净减少后离店。当天离开当事人后私评,,你付钱的时候，我也想问阿卡迪娅买点药来着。,"While you were paying, I nearly asked Arcadia for a remedy myself.",,,,,,,set NivLabLine to 61
+62,本轮接入,阿卡迪娅,旅伴,玩家接话,完整听完 #61 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,哪儿不舒服？,脖子疼。靠着背包看书看的。她要问，我就说跟熊打了一架。,Stiff neck. Reading with my head propped up on my pack. I'd tell her I fought a bear.,,,,,,,set NivLabLine to 62
+63,本轮接入,阿卡迪娅,旅伴,玩家接话,完整听完 #61 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,怎么又没买？,一想到她也许会劝我少看点书，我就觉得好多了。,It occurred to me she might prescribe less reading. I felt much better straight away.,,,,,,,set NivLabLine to 63
+64,本轮接入,女猎手艾拉,旅伴,情境闲聊,艾拉的训练菜单关闭时弓术基础值上升。当天离开当事人后私评,,艾拉教你的时候，我也在旁边偷偷学了一点。,I picked up a thing or two while Aela was teaching you.,,,,,,,set NivLabLine to 64
+65,本轮接入,女猎手艾拉,旅伴,玩家接话,完整听完 #64 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也想学射箭？,有点。可她要问我惯用哪只眼睛，我还得闭上一只试试。你替我望个风。,"A little. If she asks which eye I favour, I'll have to shut one and see. Keep watch for me, will you?",,,,,,,set NivLabLine to 65
+66,本轮接入,女猎手艾拉,旅伴,玩家接话,完整听完 #64 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,说说，你学会了什么？,人家拉弓的时候，千万别凑过去问问题。她看了我一眼，我就记住了。,Never lean in to ask a question while someone's drawing a bow. One look from her and I'll remember it for life.,,,,,,,set NivLabLine to 66
+67,本轮接入,乌弗瑞克,旅伴,情境闲聊,众王之殿与乌弗瑞克谈至少 8 秒，排除战事。当天离开当事人后私评,,乌弗瑞克一说起家乡，我差点就跟着点头了。,"When Ulfric started talking about home, I nearly found myself nodding along.",,,,,,,set NivLabLine to 67
+68,本轮接入,乌弗瑞克,旅伴,玩家接话,完整听完 #67 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也赞成他？,我那会儿满脑子都是我家门口那几级台阶。他倒是挺会挑话说的。,"I was thinking about the steps outside my front door. He knows just what to say, doesn't he?",,,,,,,set NivLabLine to 68
+69,本轮接入,乌弗瑞克,旅伴,玩家接话,完整听完 #67 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你想家了？,嗯。有点想。我家门口有一级台阶是松的，谁半夜回来都瞒不住。,"A bit, yes. There's a loose step by our door. You can't sneak in late. Everyone hears it.",,,,,,,set NivLabLine to 69
+70,本轮接入,图留斯将军,旅伴,情境闲聊,独孤城军营地图前连续近观图留斯后离室，排除战事。当天离开当事人后私评,,图留斯将军那张地图，我挺想给他补几笔的。,I'd quite like to add a few things to General Tullius's map.,,,,,,,set NivLabLine to 70
+71,本轮接入,图留斯将军,旅伴,玩家接话,完整听完 #70 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你还懂打仗？,那我哪儿懂。我想把沿路那几家农场画上去。要是我家刚好在两面旗子中间，我也想让他知道。,"Hardly. I'd put in the little farms along the road. If my home was between two of those flags, I'd want him to know.",,,,,,,set NivLabLine to 71
+72,本轮接入,图留斯将军,旅伴,玩家接话,完整听完 #70 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,他管的事已经够多了。,我知道。才想替他画好。到时候他看一眼就行了。,I know. That's why I'd put them in for him. Then all he'd have to do is look.,,,,,,,set NivLabLine to 72
+73,本轮接入,布伦乔夫,旅伴,情境闲聊,裂谷市场亲历布伦乔夫招徕场景的指定动作完成，散场。当天离开当事人后私评,,布伦乔夫有个本事，我还真想花钱跟他学。,There's one thing I'd actually pay Brynjolf to teach me.,,,,,,,set NivLabLine to 73
+74,本轮接入,布伦乔夫,旅伴,玩家接话,完整听完 #73 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,什么本事？,怎么让一整条街的人停下来听他说话。我上次讲霜盐，讲到第三个用处，请我去的人都走了。,"Getting a whole market to stop and listen. By my third use for frost salts, even the man who'd invited me had left.",,,,,,,set NivLabLine to 74
+75,本轮接入,布伦乔夫,旅伴,玩家接话,完整听完 #73 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你也差点买了？,没有。……好吧，我是摸了一下钱袋。,"No. …All right, I did reach for my purse.",,,,,,,set NivLabLine to 75
+76,本轮接入,扎格,旅伴,情境闲聊,学院内与扎格谈至少 8 秒，卷轴试验任务未到 20。当天离开当事人后私评,,扎格问你魔法学得怎么样。我怎么也跟着紧张了一下？,J'zargo asked how far you'd got with your spells. Why was I the one getting nervous?,,,,,,,set NivLabLine to 76
+77,本轮接入,扎格,旅伴,玩家接话,完整听完 #76 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,怕比不过他？,倒也没有。就是突然很想找个空地练练。现在就想。,Not really. I just fancy a bit of practice somewhere quiet. Right now.,,,,,,,set NivLabLine to 77
+78,本轮接入,扎格,旅伴,玩家接话,完整听完 #76 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你挺喜欢他的吧？,嗯。想赢就直说，挺好的。跟他聊天不用回去再琢磨半天。,I do. He wants to win and he's happy to tell you. Saves me wondering what he meant all the way home.,,,,,,,set NivLabLine to 78
+79,本轮接入,乌拉格,旅伴,情境闲聊,学院图书馆近观乌拉格后离室。当天离开当事人后私评,,我还挺喜欢乌拉格的。就是被他一看，我赶紧检查了一下手干不干净。,"I like Urag. One look from him, though, and I was checking my hands for dirt.",,,,,,,set NivLabLine to 79
+80,本轮接入,乌拉格,旅伴,玩家接话,完整听完 #79 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也怕他？,我借出去过一本书，还回来的时候里面夹着半条煎鱼。换我管，脾气还得差点。,I once lent someone a book. It came back with half a fried fish in it. I'd be much worse at that desk.,,,,,,,set NivLabLine to 80
+81,本轮接入,乌拉格,旅伴,玩家接话,完整听完 #79 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,那你还敢借书吗？,敢啊。我单子都写好了。你那边还能装几本？,Of course. I've got a list. How many can you fit in your bag?,,,,,,,set NivLabLine to 81
+82,本轮接入,米拉贝勒,旅伴,情境闲聊,参观开始即随行、经过换室、捕获讲解动作且随米拉贝勒走到结束。当天离开当事人后私评,,刚才米拉贝勒带着咱们转了一圈，我有好几次都想举手。,I nearly put my hand up three times while Mirabelle was showing us round.,,,,,,,set NivLabLine to 82
+83,本轮接入,米拉贝勒,旅伴,玩家接话,完整听完 #82 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也有不好意思问的时候？,她太像我老师了。我以前一举手，老师就先坐下来，给自己倒杯茶。,"She reminds me of my old tutor. Every time my hand went up, she'd sit down and pour herself a cup of tea first.",,,,,,,set NivLabLine to 83
+84,本轮接入,米拉贝勒,旅伴,玩家接话,完整听完 #82 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,想问什么？,图书馆晚上开到几点，能带吃的吗，还有……你怎么也开始找椅子了？,"How late the library stays open, whether you can bring food in, and… are you looking for a chair too?",,,,,,,set NivLabLine to 84
+85,本轮接入,伊索尔达,旅伴,情境闲聊,白漫市场与伊索尔达交谈至少 8 秒。当天离开当事人后私评,,伊索尔达说起做生意，我都跟着想开家店了。,Hearing Ysolda talk about trade almost makes me want a shop of my own.,,,,,,,set NivLabLine to 85
+86,本轮接入,伊索尔达,旅伴,玩家接话,完整听完 #85 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你想卖什么？,旧书！……可万一有人真要买走我喜欢的那几本呢？,"Old books! …Oh, what if somebody actually wanted to buy my favourites?",,,,,,,set NivLabLine to 86
+87,本轮接入,伊索尔达,旅伴,玩家接话,完整听完 #85 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你能赚着钱吗？,够呛。她能把价格谈下来。我嘛，人家一说手头紧，我连路费都想给他凑点。,"Doubt it. She can strike a bargain. If someone told me they were short, I'd end up paying their fare home.",,,,,,,set NivLabLine to 87
+88,本轮接入,艾莉西弗,旅伴,情境闲聊,蓝宫内听到在位艾莉西弗的指定廷议场景动作完成后离厅。当天离开当事人后私评,,我还想听听艾莉西弗自己怎么说呢。,I'd have liked to hear a bit more from Elisif herself.,,,,,,,set NivLabLine to 88
+89,本轮接入,艾莉西弗,旅伴,玩家接话,完整听完 #88 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你觉得她应付得来吗？,就见了这么一会儿，我哪知道。反正旁边站那么多人盯着，我肯定得说错话。,I couldn't tell you after one visit. I'd get my words muddled with that many people watching me.,,,,,,,set NivLabLine to 89
+90,本轮接入,艾莉西弗,旅伴,玩家接话,完整听完 #88 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,大家都在帮她。,嗯。可你刚拿定主意，旁边三个人一起清嗓子。你试试。,I know. Just imagine making up your mind and having three people clear their throats at once.,,,,,,,set NivLabLine to 90
+91,本轮接入,迈克,旅伴,情境闲聊,野外亲历迈克交谈或向玩家说话。当天离开当事人后私评,,迈克说话的时候，我倒是一直在点头。现在想想，我同意什么了？,I kept nodding while M'aiq was talking. What did I just agree to?,,,,,,,set NivLabLine to 91
+92,本轮接入,迈克,旅伴,玩家接话,完整听完 #91 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你信他吗？,我得再跟他聊一回。要是他下回说得不一样，我就挑个更好玩的信。,"I'd have to ask him again. If I get a different story, I'll believe whichever one's more fun.",,,,,,,set NivLabLine to 92
+93,本轮接入,迈克,旅伴,玩家接话,完整听完 #91 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你刚刚还挺认真的。,我在忍啊。你要是在旁边笑一声，我肯定就忍不住了。,I was trying so hard to keep a straight face. One little laugh from you and I'd have been gone.,,,,,,,set NivLabLine to 93
+94,本轮接入,雌狮穆月尔,旅伴,情境闲聊,见证穆月尔收剑，任务完成且双方物品变更。当天离开当事人后私评,,我懂穆月尔为什么要找回那把剑了。换把新的，真不一样。,I get why Mjoll wanted that sword back. A new one wouldn't feel the same.,,,,,,,set NivLabLine to 94
+95,本轮接入,雌狮穆月尔,旅伴,玩家接话,完整听完 #94 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你也有舍不得换的东西？,我那个旧箱子。锁坏了两回，提手换了三次。再坏一次？那就再修一次呗。,"My old case. Two broken locks, three new handles. If it breaks again? I'll mend it again.",,,,,,,set NivLabLine to 95
+96,本轮接入,雌狮穆月尔,旅伴,玩家接话,完整听完 #94 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,东西总有用坏的一天。,嗯。所以我才学会了缝皮子。你有东西要补吗？,They do. That's why I learnt to stitch leather. Got anything that needs mending?,,,,,,,set NivLabLine to 96
+97,本轮接入,米科,旅伴,情境闲聊,米科小屋近看活着的米科与已故主人，离开后允许狗在旁。须当天,,我还在想米科。它吃过东西了吗？,I'm still thinking about Meeko. Has he eaten?,,,,,,,set NivLabLine to 97
+98,本轮接入,米科,旅伴,玩家接话,完整听完 #97 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你挺喜欢狗的？,挺喜欢的。我小时候一说想出去散步，家里人就知道又有条狗在门口等我。,"Very. When I was little, if I asked to go for a walk, my family knew there was another dog at the door.",,,,,,,set NivLabLine to 98
+99,本轮接入,米科,旅伴,玩家接话,完整听完 #97 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你担心它？,嗯。我知道咱们还有事。就是……我走出去好远了，还总想回头看看它。,I know we've got things to do. I just… I keep wanting to turn round and check on him.,,,,,,,set NivLabLine to 99
+100,本轮接入,帕图纳克斯,旅伴,情境闲聊,山顶与帕图纳克斯和平交谈，随后一起下到高度 35500 以下。当天离开当事人后私评,,我还挺喜欢听帕图纳克斯说话的。刚开始我老以为他说完了。,I like listening to Paarthurnax. At first I kept thinking he'd finished.,,,,,,,set NivLabLine to 100
+101,本轮接入,帕图纳克斯,旅伴,玩家接话,完整听完 #100 后，在有效窗口内主动选A，另一回答互斥。现场须仍有效,你差点插嘴了？,三次。第三次他刚吸了口气，我连嘴都张开了。,Three times. The third time he drew breath I actually had my mouth open.,,,,,,,set NivLabLine to 101
+102,本轮接入,帕图纳克斯,旅伴,玩家接话,完整听完 #100 后，在有效窗口内主动选B，另一回答互斥。现场须仍有效,你们有点像。,角？还是我也能坐在山顶，把一件事从早讲到晚？,The horns? Or could I sit up a mountain talking about one thing all day too?,,,,,,,set NivLabLine to 102
+103,本轮接入,白漫城,旅伴,情境闲聊,首次共同出龙临堡后 28 秒内，07–19 时高台观城,,从这儿往下看，倒是很容易认路。下去以后就难说了。,"It's easy enough to find your way from up here. Down there, well…",,,,,,,set NivLabLine to 103
+104,本轮接入,白漫城,旅伴,情境闲聊,共同沿白漫水渠向南下坡，高差至少 22,,我在龙临堡看书看累了，就顺着这条水渠往下走。,"When my eyes got tired of reading up at Dragonsreach, I'd follow this little stream downhill.",,,,,,,set NivLabLine to 104
+105,本轮接入,白漫城,旅伴,情境闲聊,听过 104 后另一次复访再下坡。共同离城且离城日之后再来,,这回咱俩走到底吧。我以前一闻见面包香，就拐弯了。,Shall we follow it all the way this time? I always got sidetracked by the smell of fresh bread.,,,,,,,set NivLabLine to 105
+106,本轮接入,独孤城,旅伴,情境闲聊,首访独孤城晴朗时站码头河岸面向石拱,,等等。他们把城建在那上面了？让我再看一眼。,Wait. They built a city up there? Let me have another look.,,,,,,,set NivLabLine to 106
+107,本轮接入,独孤城,旅伴,情境闲聊,07–19 时经过吟游诗人学院外门 920 以内,,你说，吟游诗人唱错了词，能不能就说是自己新写的？,Do you think bards can get away with singing the wrong words if they say they've written a new verse?,,,,,,,set NivLabLine to 107
+108,本轮接入,独孤城,旅伴,情境闲聊,复访进服装店 45 秒内见到店员，非交易中。共同离城且离城日之后再来,,你先逛。我去问问，给翅膀开俩口子要多收多少钱。,You have a look round. I'll ask how much extra they charge for a couple of slits for wings.,,,,,,,set NivLabLine to 108
+109,本轮接入,风盔城,旅伴,情境闲聊,首次共访风盔城，雪天站在城外长桥桥面,,这桥真长。雪从我领口钻进去，都快从靴子里出来了。,That's a long bridge. The snow's gone down my collar and it's nearly out the bottom of my boots.,,,,,,,set NivLabLine to 109
+110,本轮接入,风盔城,旅伴,情境闲聊,07–19 时经灰民区窄巷，避开两场演出,,房子挨得真近。两口子吵架，邻居倒能把两边的理都听全了。,The houses are so close together. At least the neighbours get to hear both sides of an argument.,,,,,,,set NivLabLine to 110
+111,本轮接入,风盔城,旅伴,情境闲聊,复访，从雪中进入烛炉堂，60 秒内近炉。共同离城且离城日之后再来,,给我留块烤靴子的地方。人站哪儿都行。,Save me a spot by the fire for my boots. I can stand anywhere.,,,,,,,set NivLabLine to 111
+112,本轮接入,裂谷城,旅伴,情境闲聊,首次同访裂谷市场，白天可见摊贩并排除五场演出,,我本来还不饿的。一逛集市就饿了。,I wasn't even hungry till we got to the market.,,,,,,,set NivLabLine to 112
+113,本轮接入,裂谷城,旅伴,情境闲聊,裂谷运河下层临水栈道，核对高度及岸边位置,,每次走这种栈道，我都得摸一下兜里的钥匙。,I always have to check I've still got my keys when I walk along here.,,,,,,,set NivLabLine to 113
+114,本轮接入,裂谷城,旅伴,情境闲聊,听过 113 后另一次复访再上栈道。共同离城且离城日之后再来,,钥匙在。唔，刚才还在。,"Keys are here. Well, they were a moment ago.",,,,,,,set NivLabLine to 114
+115,本轮接入,马卡斯城,旅伴,情境闲聊,首次同访马卡斯，入口袭击者已死、两场演出结束后接近瀑布,,你刚才说什么？……哦，没说。是水声。,"What was that? …Oh, you didn't say anything. It's the falls.",,,,,,,set NivLabLine to 115
+116,本轮接入,马卡斯城,旅伴,情境闲聊,银血客栈内看见指定石床，580 以内,,谁要是跟我说这床睡着舒服，我就请他睡一晚。,Anyone who tells me that's comfortable is welcome to spend the night on it.,,,,,,,set NivLabLine to 116
+117,本轮接入,马卡斯城,旅伴,情境闲聊,听过 116 后复访银血客栈。共同离城且离城日之后再来,,今晚要住这儿的话，我要两床被子。两床都垫在下面。,"If we're staying here tonight, I'd like two quilts. Both underneath me.",,,,,,,set NivLabLine to 117
+118,本轮接入,冬堡,旅伴,情境闲聊,首次同访冬堡，可见指定残阶，附近有残屋,,看那截台阶。以前一定有人每天早晨从那儿出门。,Look at those steps. Someone used to come down them every morning.,,,,,,,set NivLabLine to 118
+119,本轮接入,冬堡,旅伴,情境闲聊,冬堡学院桥头，守门人未参与谈话或场景,,来之前想了一堆问题。现在就想问，冬天这桥滑不滑啊？,I had a whole list of questions. Now I just want to know how slippery that bridge gets in winter.,,,,,,,set NivLabLine to 119
+120,本轮接入,冬堡,旅伴,情境闲聊,复访冬堡，21–05 时进旅店后 45 秒内。共同离城且离城日之后再来,,今晚我得把笔记再抄一遍。风一吹，我自己都认不出写的什么了。,"I'd better copy out my notes tonight. With that wind, I can barely read my own writing.",,,,,,,set NivLabLine to 120
+121,本轮接入,晨星城,旅伴,情境闲聊,晨星城首次同访，白天晴朗，到港区看靠岸的船,,船靠得真近。咱们在岸上说悄悄话，甲板上听得见吗？,Those ships come in close. Do you think they can hear us whispering from up on deck?,,,,,,,set NivLabLine to 121
+122,本轮接入,晨星城,旅伴,情境闲聊,晨星两矿内靠近正在使用的采矿设施,,听那镐声。我走着走着就跟上它的拍子了。,Hear the ring of those picks? I've started walking in time to it.,,,,,,,set NivLabLine to 122
+123,本轮接入,晨星城,旅伴,情境闲聊,复访晨星港，21–05 时晴朗不游泳。共同离城且离城日之后再来,,你看看水里。哎，星星又凑到一块儿了。,"Look at the water. Oh, there go the stars, coming back together again.",,,,,,,set NivLabLine to 123
+124,本轮接入,莫萨尔,旅伴,情境闲聊,首次共访莫萨尔，站在指定木桥区域,,这地方闻着像我老师的药柜。尤其是最下面那格。,"This place smells like my tutor's medicine cupboard. The bottom drawer, especially.",,,,,,,set NivLabLine to 124
+125,本轮接入,莫萨尔,旅伴,情境闲聊,莫萨尔外特定湿地采沼泽真菌，18 秒内同区域有实物,,轻点，别挤。那汁水能把半本笔记粘成一页。,Gently. Get that juice on your papers and half a notebook sticks together in one great page.,,,,,,,set NivLabLine to 125
+126,本轮接入,莫萨尔,旅伴,情境闲聊,听过 124 后复访木桥或沼泽边。共同离城且离城日之后再来,,想起最底下那格放什么了。干蘑菇，还有我藏起来的那张不及格的卷子。,"I remember what was in that drawer. Dried mushrooms, and a rather poor examination paper I'd hidden there.",,,,,,,set NivLabLine to 126
+127,本轮接入,佛克瑞斯,旅伴,情境闲聊,首次共访佛克瑞斯，雨停后 80 秒内在指定松林路口,,慢点，别碰树枝。上面够再下一场雨的。,Careful with those branches. There's a whole shower left up there.,,,,,,,set NivLabLine to 127
+128,本轮接入,佛克瑞斯,旅伴,情境闲聊,进入佛克瑞斯墓园范围，避开两场演出,,这么多名字啊。咱们小点声。,All those names. Let's keep our voices down.,,,,,,,set NivLabLine to 128
+129,本轮接入,佛克瑞斯,旅伴,情境闲聊,复访佛克瑞斯，07–19 时近锯木厂，机器脚本处于 busy。共同离城且离城日之后再来,,新锯开的松木……小时候我为了闻这个，把家里的桌子削出好几道口子。,"Fresh-cut pine… I took a knife to our kitchen table more than once, just for that smell.",,,,,,,set NivLabLine to 129
+130,原已接入,翻书,旅伴,情境闲聊,白名单普通书关书，无剧情物品，优先 15 / 13 / 165,,你看完啦？我才看到一半。,You're done? I'm only halfway down the page.,,,,,,,set NivLabLine to 130
+131,本轮接入,负重,旅伴,情境闲聊,由未超重转超重，同伴至少有 5 负重余量,,来，分我点。先把最沉的给我。,"Here, let me take some of that. Heaviest things first.",,,,,,,set NivLabLine to 131
+132,原已接入,采花,旅伴,情境闲聊,两秒内同时收到蓝山花采集与入包事件,,蓝山花单独包啊。我上次随手一夹，半本书都蓝了。,Wrap those blue flowers separately. I pressed a few once and turned half a book blue.,,,,,,,set NivLabLine to 132
+133,本轮接入,开锁,旅伴,情境闲聊,准星或菜单指向未标记所有者的上锁容器，合法解锁，非潜行,,最后那一下，你是听出来的，还是指尖能感觉到？,"That last little click. Do you hear it, or do you feel it in your fingers?",,,,,,,set NivLabLine to 133
+134,原已接入,上岸,旅伴,情境闲聊,两人一度同时游泳，现均已上岸,,你往那边站一点。我要抖抖翅膀了。,Stand a little further over. I'm about to shake my wings out.,,,,,,,set NivLabLine to 134
+135,本轮接入,散步,旅伴,情境闲聊,野外跑至少 10 秒后慢行并保持位移 6 秒,,哦，原来你也会散步。,"Oh, you do know how to stroll.",,,,,,,set NivLabLine to 135
+136,本轮接入,磨刀,旅伴,情境闲聊,使用磨刀石并退出，90 秒内仍在附近,,我喜欢砂轮慢慢停下来的声音。,I like the sound a grindstone makes as it slows.,,,,,,,set NivLabLine to 136
+137,原已接入,炼金,旅伴,情境闲聊,工作台成功制作非毒非食物药水，入包后退台,,给我闻一下？嗯……你先把瓶塞塞回去吧。,May I have a sniff? Ah. You can put the cork back now.,,,,,,,set NivLabLine to 137
+138,本轮接入,附魔,旅伴,情境闲聊,附魔台进入命名输入并完成制作，离台，默认键盘 F,,你起名字还挺干脆的。我的法杖到现在还有三个名字。,I wish I could make up my mind like that. My staff still has three names.,,,,,,,set NivLabLine to 138
+139,本轮接入,施舍,旅伴,情境闲聊,乞丐对话金币减少 1，获得施舍祝福，55 秒内走远 600,,你刚才还特意停了一下。嗯，我挺喜欢你这一点的。,You went out of your way to stop just then. I like that about you.,,,,,,,set NivLabLine to 139
+140,本轮接入,劈柴,旅伴,情境闲聊,劈柴桩 120 秒内获得至少 6 根柴，离台收斧,,我帮你把柴摞好吧。哎，别笑，我可会摞了。,"I'll stack it for you. Don't laugh, I'm good at it.",,,,,,,set NivLabLine to 140
+141,原已接入,潜行后,旅伴,情境闲聊,潜行至少 12 秒结束，安全,,可以直起腰了吧？我的尾巴都快打结了。,Can we stand up now? My tail's nearly tied itself in a knot.,,,,,,,set NivLabLine to 141
+142,本轮接入,雪初落,旅伴,情境闲聊,小雪初起 32 秒内，近距离面对面停步，玩家未遮脸,,哎，别动。你睫毛上有片雪……化了。,"Oh, hold still. There's a snowflake on your lashes… Ah, it's gone.",,,,,,,set NivLabLine to 142
+143,本轮接入,雪地行路,旅伴,情境闲聊,07–18 时原版小雪，在雪地连续行走三轮,,听，雪在脚底下吱吱响。小时候我专挑没踩过的地方走。,"Hear it squeak? When I was little, I'd go out of my way to find fresh snow.",,,,,,,set NivLabLine to 143
+144,本轮接入,风雪,旅伴,情境闲聊,原版暴雪，彼此 350 以内,,这边！看得见我的角吗？好，别走散了。,Over here! Can you see my horns? Good. Stay close.,,,,,,,set NivLabLine to 144
+145,原已接入,下雨,旅伴,情境闲聊,户外行走，稳定降雨三次采样,,雨水沿着角往下淌，正好滴进领口。两边都是。,The rain runs down my horns and straight into my collar. On both sides.,,,,,,,set NivLabLine to 145
+146,原已接入,雨停,旅伴,情境闲聊,淋雨后 135 秒内转晴，38 秒内仍在户外,,雨是停了。我翅膀还在下。,The rain's stopped. My wings are still dripping.,,,,,,,set NivLabLine to 146
+147,本轮接入,雾天,旅伴,情境闲聊,白漫平原指定雾天，两人停步,,你还能看见路吗？我只看得见你了。,Can you still see the path? All I can see is you.,,,,,,,set NivLabLine to 147
+148,本轮接入,日出,旅伴,情境闲聊,白漫平原 05 时至 07 时半，晴天朝东，允许偏差 35 度,,好看是好看。就是得起这么早。,It is lovely. It's just so early.,,,,,,,set NivLabLine to 148
+149,本轮接入,日落,旅伴,情境闲聊,白漫平原 17 时至 19 时半，晴天停步，朝向 135 度附近,,你看，山尖上还有一点儿亮。再等一会儿吧。,"Look, there's still a bit of light on the peaks. Let's stay a minute.",,,,,,,set NivLabLine to 149
+150,本轮接入,午间,旅伴,情境闲聊,野外晴天 11 时半至 13 时，停步两轮,,我有点饿了。你要是也饿，那咱们就算到饭点了。,"I'm getting hungry. If you are too, I'm calling it lunchtime.",,,,,,,set NivLabLine to 150
+151,本轮接入,夜路,旅伴,情境闲聊,晴夜 21 时至 04 时半，野外两人赶路，无旁人,,奇怪，明知道这儿就咱俩，我还是忍不住小声说话。,Funny. It's just the two of us out here and I'm still whispering.,,,,,,,set NivLabLine to 151
+152,本轮接入,赶了通宵,旅伴,情境闲聊,前后半夜连续采样，位移至少 12 次，05–07 时到天亮，不等待睡眠或快旅,,天都亮了？咱俩昨晚怎么谁也没说困啊。,Is it morning already? How did neither of us say we were tired?,,,,,,,set NivLabLine to 152
+153,本轮接入,暖和的石头,旅伴,情境闲聊,09–17 时晴，在选定野外岩石旁非雪地停步两轮,,这块石头晒得热乎乎的。哎，我不想走了。,This rock's so lovely and warm. I could stay here all day.,,,,,,,set NivLabLine to 153
+154,本轮接入,住店,旅伴,情境闲聊,旅店与店主交谈付款，金额符合房费或客房任务运行,,今晚有床了。连床板响我都乐意听。,A bed tonight. I'll be glad to hear it creak.,,,,,,,set NivLabLine to 154
+155,本轮接入,吟游诗人,旅伴,情境闲聊,旅店亲历白名单演奏至少 10 秒后停奏,,完了，我这几天脑子里都是这首了。,Oh no. I'll have that tune stuck in my head for days.,,,,,,,set NivLabLine to 155
+156,本轮接入,坐下,旅伴,情境闲聊,旅店玩家坐下，350 内存在空闲座椅白名单物件,,这儿有人吗？我想坐你旁边。,Is this seat taken? I'd like to sit by you.,,,,,,,set NivLabLine to 156
+157,本轮接入,炉边,旅伴,情境闲聊,在住处燃烧壁炉旁两人停步,,翅膀靠火近了会发烫。再挪半步……嗯，刚好。,My wings get a bit hot near the fire. Half a step… there.,,,,,,,set NivLabLine to 157
+158,本轮接入,热酒,旅伴,情境闲聊,17–22 时进旅店 45 秒内看见酒瓶,,我想喝点热酒。蜂蜜加一点点就行……我来加。,I fancy some warm wine. Just a little honey… I'll pour it.,,,,,,,set NivLabLine to 158
+159,原已接入,甜点,旅伴,情境闲聊,家或旅店两秒内装备且消耗苹果派，17 优先,,等一下。你刚吃的……是最后一块吗？,Hang on. Was that… was that the last slice?,,,,,,,set NivLabLine to 159
+160,原已接入,归家,旅伴,情境闲聊,共同再次进入同一处已确认归玩家的住宅,,到家啦。……嗯，我喜欢这么说。,We're home. …I like saying that.,,,,,,,set NivLabLine to 160
+161,本轮接入,门框,旅伴,情境闲聊,进入已归属玩家的微风阁，门框参照物附近,,低头，收翅膀，留神尾巴。好，进来了。,"Head down, wings in, mind the tail. There. I'm in.",,,,,,,set NivLabLine to 161
+162,本轮接入,书架,旅伴,情境闲聊,自宅有书的原版书架 215 以内停步,,我就挪一本。嗯……旁边那几本也得跟着挪一下。,I'll just move one book. Well… those few will have to move too.,,,,,,,set NivLabLine to 162
+163,本轮接入,煮汤,旅伴,情境闲聊,室内烹饪白名单汤品，成品入包后退出,,能给我留一小碗吗？锅底稠的那点，最好了。,Could you save me a bowl? I like the thick bit at the bottom.,,,,,,,set NivLabLine to 163
+164,原已接入,清晨醒来,旅伴,情境闲聊,室内连续睡足 6 游戏小时，05–10 时醒来，25/27 优先,,早。先别急着穿靴子，今天想去哪儿？,"Morning. Before you get your boots on, where do you fancy going today?",,,,,,,set NivLabLine to 164
+165,原已接入,夜深,旅伴,情境闲聊,自宅 00–04 时合上白名单书，15/13 优先,,你也跟自己说再看一页啊？,Do you tell yourself 'just one more page' as well?,,,,,,,set NivLabLine to 165
+166,本轮接入,墓室,旅伴,情境闲聊,格尔蒙德大厅原版墓志 300 内，仍有铭文实物,,这几个名字我认识。就是不知道念对了没有。,I know a few of these names. I wonder if I'm saying them right.,,,,,,,set NivLabLine to 166
+167,本轮接入,机械遗迹,旅伴,情境闲聊,矮人遗迹指定齿轮运转，405 以内,,你听听，这个齿轮是不是有点卡？,Listen. Do you think that gear's catching on something?,,,,,,,set NivLabLine to 167
+168,本轮接入,山洞,旅伴,情境闲聊,洞穴或冰洞内靠近原版滴水效果,,四十七。……没事，我数水滴呢。,"Forty-seven. …Oh, nothing. I'm counting drips.",,,,,,,set NivLabLine to 168
+169,本轮接入,过桥,旅伴,情境闲聊,07–18 时移动踏上指定八座桥之一,,小时候我喜欢往这边扔片叶子，再跑到那边去接它。,I used to drop a leaf in on this side and run across to catch it on the other.,,,,,,,set NivLabLine to 169
+170,本轮接入,营火,旅伴,情境闲聊,野外普通燃烧营火旁两人停步，排除敌营,,把手伸过来烤烤。嗯，我也知道自己手凉。,"Come warm your hands. Yes, I know mine are cold as well.",,,,,,,set NivLabLine to 170
+171,本轮接入,离开墓穴,旅伴,情境闲聊,07–18 时晴，从诺德遗迹或墓穴走到户外 32 秒内,,哎哟，太阳。给我一会儿，我还没看清路。,"Oh, the sun! Give me a moment. I can't see the path yet.",,,,,,,set NivLabLine to 171
+172,本轮接入,温泉,旅伴,情境闲聊,东境核验区，温泉与蒸汽效果同时在附近,,这水烫不烫？我是想说……要是你赶时间，我只泡脚。,"How hot is it? I mean… if you're in a hurry, I'll just do my feet.",,,,,,,set NivLabLine to 172
+173,本轮接入,神龛,旅伴,情境闲聊,激活野外神龛收到对应祝福，45 秒内离开 440–2800,,我刚也许了个愿。嗯，先不告诉你。,"I made a wish too. No, I'm keeping it to myself for now.",,,,,,,set NivLabLine to 173
+174,本轮接入,岔路,旅伴,情境闲聊,16 处指定野外岔路牌 430 以内停步，28 优先,,要我选的话，哪个地名好听咱们就去哪儿。,"If it's up to me, let's go with whichever name sounds nicest.",,,,,,,set NivLabLine to 174

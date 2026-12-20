@@ -1,0 +1,3 @@
+PASS 628 plugin files, 20 ACHR/base pairs, 4 role factions, 7 scene speakers, MG01 and Dawnguard records.
+MG01 provider college of winterhold - quest expansion.esp
+Static loose-plugin order only. No script replacements, runtime faction changes or game loading tested.

@@ -1,0 +1,20 @@
+{
+  "tickStep": 2,
+  "tuneCoolMin": 90,
+  "tuneCoolMax": 150,
+  "tuneFriend": 16,
+  "tuneTrust": 55,
+  "tuneFriendTime": 180,
+  "tuneTrustTime": 720,
+  "tuneBattle": 3,
+  "tuneBattleGap": 120,
+  "tunePlace": 2,
+  "tunePlaceCap": 4,
+  "tuneTalkGap": 240,
+  "tuneAnswer": 2,
+  "tuneEcho": 2,
+  "tuneStory": 4,
+  "tuneTravelStep": 60,
+  "tuneWindow": 90,
+  "tuneRepeat": 3
+}

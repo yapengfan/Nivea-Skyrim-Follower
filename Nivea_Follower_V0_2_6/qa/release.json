@@ -1,0 +1,32 @@
+{
+  "zip_sha256": "80780140cfcc61ee105d79497b1b9a6aa7ff19ac91a50cacb74637234aaa9d09",
+  "esp_sha256": "4191997868f63e49bd4f7a76534e91916c263d0947e35da5cc91f4ee095eb8b8",
+  "files": 417,
+  "previous_esp_records_retained_by_id": 144,
+  "records": 374,
+  "types": {
+    ".esp": 1,
+    ".seq": 1,
+    ".pex": 185,
+    ".fuz": 213,
+    ".nif": 1,
+    ".dds": 16
+  },
+  "new_voiced_responses": 174,
+  "new_player_choices": 52,
+  "new_branch_groups": 26,
+  "unchanged_025_files": 134,
+  "verified_paths": 213,
+  "mutagen": true,
+  "runtime_environment": "offline, no Skyrim process or save modifications",
+  "before_install": {
+    "profile": "Nivea01Test",
+    "active": "0.2.5",
+    "baseline_only": true,
+    "old_matching_files": 137,
+    "higher_priority_loose_conflicts": 0,
+    "nff_hashes_matched": true,
+    "po3_and_skse_files_found": true,
+    "changed_profile": false
+  }
+}

@@ -1,0 +1,175 @@
+Slot	LineID	INFO	OfferCases	ConfirmedCases	Cases
+1	NV_D1_DAILY_HELLO_01	NivD1I001	0	1	core.Daily.test_all_manual
+2	NV_D1_DAILY_ASK_01	NivD1I002	0	1	core.Daily.test_all_manual
+3	NV_D1_DAILY_HERE_01	NivD1I003	0	1	core.Daily.test_all_manual
+4	NV_D1_DAILY_BACK_01	NivD1I004	0	1	core.Daily.test_all_manual
+5	NV_D1_DAILY_SLOW_01	NivD1I005	1	1	core.Daily.test_running_pause_and_walk
+6	NV_D1_DAILY_SHOP_01	NivD1I006	1	1	core.Daily.test_window_shop
+7	NV_D1_DAILY_TEA_01	NivD1I007	1	1	core.Daily.test_snow_and_evening
+8	NV_D1_DAILY_DAY_01	NivD1I008	0	1	core.Daily.test_all_manual
+9	NV_D1_DAILY_BUSY_01	NivD1I009	1	1	core.Daily.test_workspace
+10	NV_D1_DAILY_AGAIN_01	NivD1I010	0	1	core.Daily.test_all_manual
+11	NV_D1_DAILY_MISS_01	NivD1I011	0	1	core.Daily.test_all_manual
+12	NV_D1_DAILY_GOOD_01	NivD1I012	1	1	core.Daily.test_snow_and_evening
+13	NV_D1_CHAT_PAGE_O	NivD1I013	3	3	core.Actions.test_books | core.Daily.test_missed_and_resumed | core.Daily.test_read_revisit
+14	NV_D1_CHAT_PAGE_A	NivD1I014	0	1	core.Daily.test_read_revisit
+15	NV_D1_CHAT_PAGE_A2	NivD1I015	1	1	core.Daily.test_read_revisit
+16	NV_D1_CHAT_PAGE_B	NivD1I016	0	2	core.Daily.test_missed_and_resumed | core.Daily.test_read_revisit
+17	NV_D1_CHAT_PAGE_B2	NivD1I017	1	1	core.Daily.test_read_revisit
+18	NV_D1_CHAT_RAIN_O	NivD1I018	1	1	core.Daily.test_rain_revisit
+19	NV_D1_CHAT_RAIN_A	NivD1I019	0	1	core.Daily.test_rain_revisit
+20	NV_D1_CHAT_RAIN_A2	NivD1I020	1	1	core.Daily.test_rain_revisit
+21	NV_D1_CHAT_RAIN_B	NivD1I021	0	1	core.Daily.test_rain_revisit
+22	NV_D1_CHAT_RAIN_B2	NivD1I022	1	1	core.Daily.test_rain_revisit
+23	NV_D1_CHAT_BED_O	NivD1I023	1	1	core.Daily.test_wake_revisit
+24	NV_D1_CHAT_BED_A	NivD1I024	0	1	core.Daily.test_wake_revisit
+25	NV_D1_CHAT_BED_A2	NivD1I025	1	1	core.Daily.test_wake_revisit
+26	NV_D1_CHAT_BED_B	NivD1I026	0	1	core.Daily.test_wake_revisit
+27	NV_D1_CHAT_BED_B2	NivD1I027	1	1	core.Daily.test_wake_revisit
+28	NV_D1_CHAT_FORK_O	NivD1I028	1	1	core.Daily.test_fork_revisit
+29	NV_D1_CHAT_FORK_A	NivD1I029	0	1	core.Daily.test_fork_revisit
+30	NV_D1_CHAT_FORK_A2	NivD1I030	1	1	core.Daily.test_fork_revisit
+31	NV_D1_CHAT_FORK_B	NivD1I031	0	1	core.Daily.test_fork_revisit
+32	NV_D1_CHAT_FORK_B2	NivD1I032	1	1	core.Daily.test_fork_revisit
+33	NV_D1_CHAT_BREAD_O	NivD1I033	1	1	core.Daily.test_bread_revisit
+34	NV_D1_CHAT_BREAD_A	NivD1I034	0	1	core.Daily.test_bread_revisit
+35	NV_D1_CHAT_BREAD_A2	NivD1I035	1	1	core.Daily.test_bread_revisit
+36	NV_D1_CHAT_BREAD_B	NivD1I036	0	1	core.Daily.test_bread_revisit
+37	NV_D1_CHAT_BREAD_B2	NivD1I037	1	1	core.Daily.test_bread_revisit
+38	NV_D1_CHAT_QUIET_O	NivD1I038	1	1	core.Daily.test_quiet_revisit
+39	NV_D1_CHAT_QUIET_A	NivD1I039	0	1	core.Daily.test_quiet_revisit
+40	NV_D1_CHAT_QUIET_A2	NivD1I040	1	1	core.Daily.test_quiet_revisit
+41	NV_D1_CHAT_QUIET_B	NivD1I041	0	1	core.Daily.test_quiet_revisit
+42	NV_D1_CHAT_QUIET_B2	NivD1I042	1	1	core.Daily.test_quiet_revisit
+43	NV_D1_WHO_LYD_O	NivD1I043	4	3	people.PeopleTests.test_faction_changes_after_opening | people.PeopleTests.test_person_043_side_1 | people.PeopleTests.test_person_043_side_2
+44	NV_D1_WHO_LYD_A	NivD1I044	0	1	people.PeopleTests.test_person_043_side_1
+45	NV_D1_WHO_LYD_B	NivD1I045	0	1	people.PeopleTests.test_person_043_side_2
+46	NV_D1_WHO_SER_O	NivD1I046	4	2	people.PeopleTests.test_person_046_side_1 | people.PeopleTests.test_person_046_side_2
+47	NV_D1_WHO_SER_A	NivD1I047	0	1	people.PeopleTests.test_person_046_side_1
+48	NV_D1_WHO_SER_B	NivD1I048	0	1	people.PeopleTests.test_person_046_side_2
+49	NV_D1_WHO_BAL_O	NivD1I049	5	3	people.PeopleTests.test_faction_changes_after_opening | people.PeopleTests.test_person_049_side_1 | people.PeopleTests.test_person_049_side_2
+50	NV_D1_WHO_BAL_A	NivD1I050	0	1	people.PeopleTests.test_person_049_side_1
+51	NV_D1_WHO_BAL_B	NivD1I051	0	1	people.PeopleTests.test_person_049_side_2
+52	NV_D1_WHO_FAR_O	NivD1I052	5	4	people.PeopleTests.test_no_stale_topic_after_load_or_day_change | people.PeopleTests.test_person_052_side_1 | people.PeopleTests.test_person_052_side_2 | people.PeopleTests.test_skip_is_not_an_answer
+53	NV_D1_WHO_FAR_A	NivD1I053	0	2	people.PeopleTests.test_no_stale_topic_after_load_or_day_change | people.PeopleTests.test_person_052_side_1
+54	NV_D1_WHO_FAR_B	NivD1I054	0	1	people.PeopleTests.test_person_052_side_2
+55	NV_D1_WHO_IRI_O	NivD1I055	4	2	people.PeopleTests.test_person_055_side_1 | people.PeopleTests.test_person_055_side_2
+56	NV_D1_WHO_IRI_A	NivD1I056	0	1	people.PeopleTests.test_person_055_side_1
+57	NV_D1_WHO_IRI_B	NivD1I057	0	1	people.PeopleTests.test_person_055_side_2
+58	NV_D1_WHO_NAZ_O	NivD1I058	5	2	people.PeopleTests.test_person_058_side_1 | people.PeopleTests.test_person_058_side_2
+59	NV_D1_WHO_NAZ_A	NivD1I059	0	1	people.PeopleTests.test_person_058_side_1
+60	NV_D1_WHO_NAZ_B	NivD1I060	0	1	people.PeopleTests.test_person_058_side_2
+61	NV_D1_WHO_ARC_O	NivD1I061	3	2	people.PeopleTests.test_person_061_side_1 | people.PeopleTests.test_person_061_side_2
+62	NV_D1_WHO_ARC_A	NivD1I062	0	1	people.PeopleTests.test_person_061_side_1
+63	NV_D1_WHO_ARC_B	NivD1I063	0	1	people.PeopleTests.test_person_061_side_2
+64	NV_D1_WHO_AEL_O	NivD1I064	3	2	people.PeopleTests.test_person_064_side_1 | people.PeopleTests.test_person_064_side_2
+65	NV_D1_WHO_AEL_A	NivD1I065	0	1	people.PeopleTests.test_person_064_side_1
+66	NV_D1_WHO_AEL_B	NivD1I066	0	1	people.PeopleTests.test_person_064_side_2
+67	NV_D1_WHO_ULF_O	NivD1I067	5	3	people.PeopleTests.test_faction_changes_after_opening | people.PeopleTests.test_person_067_side_1 | people.PeopleTests.test_person_067_side_2
+68	NV_D1_WHO_ULF_A	NivD1I068	0	1	people.PeopleTests.test_person_067_side_1
+69	NV_D1_WHO_ULF_B	NivD1I069	0	1	people.PeopleTests.test_person_067_side_2
+70	NV_D1_WHO_TUL_O	NivD1I070	4	2	people.PeopleTests.test_person_070_side_1 | people.PeopleTests.test_person_070_side_2
+71	NV_D1_WHO_TUL_A	NivD1I071	0	1	people.PeopleTests.test_person_070_side_1
+72	NV_D1_WHO_TUL_B	NivD1I072	0	1	people.PeopleTests.test_person_070_side_2
+73	NV_D1_WHO_BRY_O	NivD1I073	4	2	people.PeopleTests.test_person_073_side_1 | people.PeopleTests.test_person_073_side_2
+74	NV_D1_WHO_BRY_A	NivD1I074	0	1	people.PeopleTests.test_person_073_side_1
+75	NV_D1_WHO_BRY_B	NivD1I075	0	1	people.PeopleTests.test_person_073_side_2
+76	NV_D1_WHO_JZA_O	NivD1I076	4	2	people.PeopleTests.test_person_076_side_1 | people.PeopleTests.test_person_076_side_2
+77	NV_D1_WHO_JZA_A	NivD1I077	0	1	people.PeopleTests.test_person_076_side_1
+78	NV_D1_WHO_JZA_B	NivD1I078	0	1	people.PeopleTests.test_person_076_side_2
+79	NV_D1_WHO_URA_O	NivD1I079	3	2	people.PeopleTests.test_person_079_side_1 | people.PeopleTests.test_person_079_side_2
+80	NV_D1_WHO_URA_A	NivD1I080	0	1	people.PeopleTests.test_person_079_side_1
+81	NV_D1_WHO_URA_B	NivD1I081	0	1	people.PeopleTests.test_person_079_side_2
+82	NV_D1_WHO_MIR_O	NivD1I082	5	2	people.PeopleTests.test_person_082_side_1 | people.PeopleTests.test_person_082_side_2
+83	NV_D1_WHO_MIR_A	NivD1I083	0	1	people.PeopleTests.test_person_082_side_1
+84	NV_D1_WHO_MIR_B	NivD1I084	0	1	people.PeopleTests.test_person_082_side_2
+85	NV_D1_WHO_YSO_O	NivD1I085	3	2	people.PeopleTests.test_person_085_side_1 | people.PeopleTests.test_person_085_side_2
+86	NV_D1_WHO_YSO_A	NivD1I086	0	1	people.PeopleTests.test_person_085_side_1
+87	NV_D1_WHO_YSO_B	NivD1I087	0	1	people.PeopleTests.test_person_085_side_2
+88	NV_D1_WHO_ELI_O	NivD1I088	6	3	people.PeopleTests.test_faction_changes_after_opening | people.PeopleTests.test_person_088_side_1 | people.PeopleTests.test_person_088_side_2
+89	NV_D1_WHO_ELI_A	NivD1I089	0	1	people.PeopleTests.test_person_088_side_1
+90	NV_D1_WHO_ELI_B	NivD1I090	0	1	people.PeopleTests.test_person_088_side_2
+91	NV_D1_WHO_MAI_O	NivD1I091	4	2	people.PeopleTests.test_person_091_side_1 | people.PeopleTests.test_person_091_side_2
+92	NV_D1_WHO_MAI_A	NivD1I092	0	1	people.PeopleTests.test_person_091_side_1
+93	NV_D1_WHO_MAI_B	NivD1I093	0	1	people.PeopleTests.test_person_091_side_2
+94	NV_D1_WHO_MJO_O	NivD1I094	4	2	people.PeopleTests.test_person_094_side_1 | people.PeopleTests.test_person_094_side_2
+95	NV_D1_WHO_MJO_A	NivD1I095	0	1	people.PeopleTests.test_person_094_side_1
+96	NV_D1_WHO_MJO_B	NivD1I096	0	1	people.PeopleTests.test_person_094_side_2
+97	NV_D1_WHO_MEE_O	NivD1I097	3	2	people.PeopleTests.test_person_097_side_1 | people.PeopleTests.test_person_097_side_2
+98	NV_D1_WHO_MEE_A	NivD1I098	0	1	people.PeopleTests.test_person_097_side_1
+99	NV_D1_WHO_MEE_B	NivD1I099	0	1	people.PeopleTests.test_person_097_side_2
+100	NV_D1_WHO_PAR_O	NivD1I100	3	2	people.PeopleTests.test_person_100_side_1 | people.PeopleTests.test_person_100_side_2
+101	NV_D1_WHO_PAR_A	NivD1I101	0	1	people.PeopleTests.test_person_100_side_1
+102	NV_D1_WHO_PAR_B	NivD1I102	0	1	people.PeopleTests.test_person_100_side_2
+103	NV_D1_CITY_WHI_01	NivD1I103	1	1	cities.CityTests.test_city_103_allow
+104	NV_D1_CITY_WHI_02	NivD1I104	7	6	cities.CityTests.test_city_104_allow | cities.CityTests.test_city_105_allow | cities.CityTests.test_city_105_block | cities.CityTests.test_late_antecedent_and_reload | cities.CityTests.test_nine_no_overnight_in_town | cities.CityTests.test_nine_no_same_day_return
+105	NV_D1_CITY_WHI_03	NivD1I105	2	2	cities.CityTests.test_city_105_allow | cities.CityTests.test_late_antecedent_and_reload
+106	NV_D1_CITY_SOL_01	NivD1I106	1	1	cities.CityTests.test_city_106_allow
+107	NV_D1_CITY_SOL_02	NivD1I107	1	1	cities.CityTests.test_city_107_allow
+108	NV_D1_CITY_SOL_03	NivD1I108	1	1	cities.CityTests.test_city_108_allow
+109	NV_D1_CITY_WIN_01	NivD1I109	2	2	cities.CityTests.test_city_109_allow | cities.CityTests.test_lost_party_and_stale_evidence
+110	NV_D1_CITY_WIN_02	NivD1I110	1	1	cities.CityTests.test_city_110_allow
+111	NV_D1_CITY_WIN_03	NivD1I111	1	1	cities.CityTests.test_city_111_allow
+112	NV_D1_CITY_RIF_01	NivD1I112	1	1	cities.CityTests.test_city_112_allow
+113	NV_D1_CITY_RIF_02	NivD1I113	8	6	cities.CityTests.test_city_113_allow | cities.CityTests.test_city_114_allow | cities.CityTests.test_city_114_block | cities.CityTests.test_late_antecedent_and_reload | cities.CityTests.test_nine_no_overnight_in_town | cities.CityTests.test_nine_no_same_day_return
+114	NV_D1_CITY_RIF_03	NivD1I114	2	2	cities.CityTests.test_city_114_allow | cities.CityTests.test_late_antecedent_and_reload
+115	NV_D1_CITY_MAR_01	NivD1I115	1	1	cities.CityTests.test_city_115_allow
+116	NV_D1_CITY_MAR_02	NivD1I116	7	6	cities.CityTests.test_city_116_allow | cities.CityTests.test_city_117_allow | cities.CityTests.test_city_117_block | cities.CityTests.test_late_antecedent_and_reload | cities.CityTests.test_nine_no_overnight_in_town | cities.CityTests.test_nine_no_same_day_return
+117	NV_D1_CITY_MAR_03	NivD1I117	2	2	cities.CityTests.test_city_117_allow | cities.CityTests.test_late_antecedent_and_reload
+118	NV_D1_CITY_WNT_01	NivD1I118	1	1	cities.CityTests.test_city_118_allow
+119	NV_D1_CITY_WNT_02	NivD1I119	1	1	cities.CityTests.test_city_119_allow
+120	NV_D1_CITY_WNT_03	NivD1I120	1	1	cities.CityTests.test_city_120_allow
+121	NV_D1_CITY_DAW_01	NivD1I121	1	1	cities.CityTests.test_city_121_allow
+122	NV_D1_CITY_DAW_02	NivD1I122	1	1	cities.CityTests.test_city_122_allow
+123	NV_D1_CITY_DAW_03	NivD1I123	1	1	cities.CityTests.test_city_123_allow
+124	NV_D1_CITY_MOR_01	NivD1I124	6	5	cities.CityTests.test_city_124_allow | cities.CityTests.test_city_126_allow | cities.CityTests.test_city_126_block | cities.CityTests.test_nine_no_overnight_in_town | cities.CityTests.test_nine_no_same_day_return
+125	NV_D1_CITY_MOR_02	NivD1I125	2	1	cities.CityTests.test_city_125_allow
+126	NV_D1_CITY_MOR_03	NivD1I126	1	1	cities.CityTests.test_city_126_allow
+127	NV_D1_CITY_FAL_01	NivD1I127	1	1	cities.CityTests.test_city_127_allow
+128	NV_D1_CITY_FAL_02	NivD1I128	1	1	cities.CityTests.test_city_128_allow
+129	NV_D1_CITY_FAL_03	NivD1I129	1	1	cities.CityTests.test_city_129_allow
+130	NV_D1_ACTION_BOOK_01	NivD1I130	1	1	core.Actions.test_books
+131	NV_D1_ACTION_LOAD_01	NivD1I131	1	1	core.Actions.test_overloaded
+132	NV_D1_ACTION_HERB_01	NivD1I132	1	1	core.Actions.test_flower_pie
+133	NV_D1_ACTION_PICK_01	NivD1I133	1	1	core.Actions.test_lockpick
+134	NV_D1_ACTION_SWIM_01	NivD1I134	1	1	core.Actions.test_swim_sneak
+135	NV_D1_ACTION_WALK_01	NivD1I135	1	1	core.Daily.test_running_pause_and_walk
+136	NV_D1_ACTION_SMITH_01	NivD1I136	1	1	core.Actions.test_work
+137	NV_D1_ACTION_BREW_01	NivD1I137	1	1	core.Actions.test_work
+138	NV_D1_ACTION_RUNE_01	NivD1I138	2	2	core.Actions.test_enchant_stat_fallback | core.Actions.test_work
+139	NV_D1_ACTION_COIN_01	NivD1I139	1	1	core.Actions.test_give_and_rent
+140	NV_D1_ACTION_CHOP_01	NivD1I140	1	1	core.Actions.test_work
+141	NV_D1_ACTION_SNEAK_01	NivD1I141	1	1	core.Actions.test_swim_sneak
+142	NV_D1_SKY_SNOW_01	NivD1I142	2	1	world.WorldIntegration.test_scene_142
+143	NV_D1_SKY_POWDER_01	NivD1I143	2	1	world.WorldIntegration.test_scene_143
+144	NV_D1_SKY_WHITE_01	NivD1I144	2	1	world.WorldIntegration.test_scene_144
+145	NV_D1_SKY_RAIN_01	NivD1I145	2	1	world.WorldIntegration.test_scene_145
+146	NV_D1_SKY_DRY_01	NivD1I146	2	1	world.WorldIntegration.test_scene_146
+147	NV_D1_SKY_MIST_01	NivD1I147	2	1	world.WorldIntegration.test_scene_147
+148	NV_D1_SKY_AM_01	NivD1I148	2	1	world.WorldIntegration.test_scene_148
+149	NV_D1_SKY_PM_01	NivD1I149	2	1	world.WorldIntegration.test_scene_149
+150	NV_D1_SKY_NOON_01	NivD1I150	3	1	world.WorldIntegration.test_scene_150
+151	NV_D1_SKY_NIGHT_01	NivD1I151	2	1	world.WorldIntegration.test_scene_151
+152	NV_D1_SKY_DAWN_01	NivD1I152	2	1	world.WorldIntegration.test_scene_152
+153	NV_D1_SKY_SUN_01	NivD1I153	2	1	world.WorldIntegration.test_scene_153
+154	NV_D1_INN_ROOM_01	NivD1I154	1	1	core.Actions.test_give_and_rent
+155	NV_D1_INN_BARD_01	NivD1I155	1	1	core.Actions.test_music_seat
+156	NV_D1_INN_SEAT_01	NivD1I156	1	1	core.Actions.test_music_seat
+157	NV_D1_INN_FIRE_01	NivD1I157	2	1	world.WorldIntegration.test_scene_157
+158	NV_D1_INN_WINE_01	NivD1I158	2	1	world.WorldIntegration.test_scene_158
+159	NV_D1_INN_PIE_01	NivD1I159	1	1	core.Actions.test_flower_pie
+160	NV_D1_INN_HOME_01	NivD1I160	2	1	core.Daily.test_snow_and_evening
+161	NV_D1_INN_LOW_01	NivD1I161	2	1	world.WorldIntegration.test_scene_161
+162	NV_D1_INN_SHELF_01	NivD1I162	2	1	world.WorldIntegration.test_scene_162
+163	NV_D1_INN_SOUP_01	NivD1I163	1	1	core.Actions.test_work
+164	NV_D1_INN_WAKE_01	NivD1I164	1	1	core.Actions.test_overnight
+165	NV_D1_INN_LATE_01	NivD1I165	1	1	core.Actions.test_books
+166	NV_D1_ROAD_NORD_01	NivD1I166	2	1	world.WorldIntegration.test_scene_166
+167	NV_D1_ROAD_GEAR_01	NivD1I167	2	1	world.WorldIntegration.test_scene_167
+168	NV_D1_ROAD_CAVE_01	NivD1I168	2	1	world.WorldIntegration.test_scene_168
+169	NV_D1_ROAD_RIVER_01	NivD1I169	3	2	world.WorldIntegration.test_bridge_can_finish_on_far_bank_only | world.WorldIntegration.test_scene_169
+170	NV_D1_ROAD_CAMP_01	NivD1I170	2	1	world.WorldIntegration.test_scene_170
+171	NV_D1_ROAD_TOMB_01	NivD1I171	2	1	world.WorldIntegration.test_scene_171
+172	NV_D1_ROAD_SPRING_01	NivD1I172	2	1	world.WorldIntegration.test_scene_172
+173	NV_D1_ROAD_SHRINE_01	NivD1I173	2	1	world.WorldIntegration.test_scene_173
+174	NV_D1_ROAD_SIGN_01	NivD1I174	3	1	world.WorldIntegration.test_scene_174

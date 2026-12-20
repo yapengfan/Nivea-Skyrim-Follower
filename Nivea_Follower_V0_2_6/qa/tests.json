@@ -1,0 +1,22 @@
+{
+  "version": "0.2.6",
+  "controller": "91a5a913b9bcd2a46faa64df8264e6b4bb3babc625a71badb3bb82b7dd21c3b5",
+  "passed": 244,
+  "failed": 0,
+  "skipped": 0,
+  "groups": {
+    "core": 22,
+    "world": 43,
+    "cities": 60,
+    "people": 68,
+    "system": 14,
+    "legacy_pex": 17,
+    "editorial": 19,
+    "lab_isolated": 1
+  },
+  "unique_production_slots": 174,
+  "options": 52,
+  "groups_answered_both": 26,
+  "memories": 12,
+  "scope": "Production PEX under native fixtures. 174 is the union of alternate runs, excluding QA and source-only simulation. No Skyrim VM, dialogue UI, save, NFF or live audio test."
+}
