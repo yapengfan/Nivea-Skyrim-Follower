@@ -53,7 +53,7 @@ def main():
     check('lab_isolated',systems.IsolatedLab)
     require(stats['legacy_pex']==17 and stats['editorial']==19,'regression counts')
     (REPORT/'cases.txt').write_text(out.getvalue(),encoding='utf-8')
-    report=dict(version='0.2.6',controller=sha((DATA/'Scripts/NivD1Controller.pex').read_bytes()),passed=sum(stats.values()),
+    report=dict(version='0.2.6-r1',controller=sha((DATA/'Scripts/NivD1Controller.pex').read_bytes()),passed=sum(stats.values()),
         failed=0,skipped=0,groups=stats,unique_production_slots=len(traces),options=len(set(traces)&set(REPLY)),
         groups_answered_both=sum(set(pair)<=set(traces) for pair in OPEN.values()),memories=len(set(traces)&set(AFTER)),
         scope='Production PEX under native fixtures. 174 is the union of alternate runs, excluding QA and source-only simulation. No Skyrim VM, dialogue UI, save, NFF or live audio test.')

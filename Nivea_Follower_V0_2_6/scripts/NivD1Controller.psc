@@ -2971,8 +2971,8 @@ Function Configure()
     tuneCoolMax = 150
     tuneFriend = 16
     tuneTrust = 55
-    tuneFriendTime = 180
-    tuneTrustTime = 720
+    tuneFriendTime = 10800
+    tuneTrustTime = 54000
     tuneBattle = 3
     tuneBattleGap = 120
     tunePlace = 2

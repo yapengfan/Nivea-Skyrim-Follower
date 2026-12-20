@@ -1,4 +1,5 @@
-"""Install D1 in Nivea01Test or switch back to the retained 0.2.5 folder."""
+"""Install 0.2.6 R1 in Nivea01Test or select the retained 0.2.6 or 0.2.5."""
+from codecs import BOM_UTF8
 from pathlib import Path
 import argparse
 from datetime import datetime
@@ -41,7 +42,11 @@ def atomic_change(path, expected, data):
 
 
 OLD = "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST"
-NEW = "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST"
+ORIGINAL = "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST"
+NEW = "NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST"
+VERSIONS = (NEW, ORIGINAL, OLD)
+CONTROLLER = "Scripts/NivD1Controller.pex"
+ORIGINAL_CONTROLLER = "91a5a913b9bcd2a46faa64df8264e6b4bb3babc625a71badb3bb82b7dd21c3b5"
 ARCHIVE = ROOT / "dist" / (NEW + "_Full.zip")
 BACKUPS = ROOT / "deployment"
 
@@ -51,16 +56,29 @@ def sha(path):
         return file_digest(f, "sha256").hexdigest()
 
 
+def checksums(idx):
+    entries = idx.read_text(encoding="utf-8-sig").splitlines()
+    result = {path: digest for digest, path in (s.split("  ", 1) for s in entries)}
+    check(len(result) == len(entries) == len(set(k.casefold() for k in result)), "Duplicate paths")
+    check(all(k and not Path(k).anchor and ".." not in Path(k).parts and ":" not in k for k in result),
+          "Unsafe archive path")
+    check(all(len(d) == 64 and all(c in "0123456789abcdef" for c in d) for d in result.values()),
+          "Invalid SHA256 in " + idx.name)
+    return result
+
+
 def manifest(root):
     idx = root / "files.sha256"
     if root == PREV and not idx.exists():
         idx = ROOT / "inputs/v025.sha256"
-    entries = idx.read_text(encoding="utf-8-sig").splitlines()
-    result = {path: digest for digest, path in (s.split("  ", 1) for s in entries)}
-    check(len(result) == len(entries) == len(set(k.casefold() for k in result)), "Duplicate paths")
-    check(all(not Path(k).anchor and ".." not in Path(k).parts and ":" not in k for k in result),
-          "Unsafe archive path")
-    return result
+    return checksums(idx)
+
+
+def manifests():
+    old, new = manifest(PREV), manifest(ROOT)
+    check((len(old), len(new)) == (137, 417), "Manifest counts")
+    check(CONTROLLER in new and new[CONTROLLER] != ORIGINAL_CONTROLLER, "Expected R1 controller")
+    return {NEW: new, ORIGINAL: {**new, CONTROLLER: ORIGINAL_CONTROLLER}, OLD: old}
 
 
 def validate_tree(folder, expected):
@@ -70,32 +88,32 @@ def validate_tree(folder, expected):
     check(actual == expected, "Folder differs from manifest: " + folder.name)
 
 
-def change(raw, rollback):
-    rows = raw.decode("utf-8").splitlines(keepends=True)
-    current, target = (NEW, OLD) if rollback else (OLD, NEW)
-    active = [s[1:].rstrip("\r\n") for s in rows if s.lower().startswith("+niveafollower_se_")]
-    check(active == [current], "Unexpected active versions: " + str(active))
+def change(raw, target):
+    check(target in VERSIONS, "Unknown target")
+    bom = BOM_UTF8 if raw.startswith(BOM_UTF8) else b""
+    rows = raw.decode("utf-8-sig").splitlines(keepends=True)
     existing = {}
     for i, row in enumerate(rows):
         key = row[1:].rstrip("\r\n")
-        if key.casefold() in (NEW.casefold(), OLD.casefold()):
-            check(key in (NEW, OLD) and key not in existing and row[0] in "+-", "Ambiguous row " + key)
+        if key.casefold().startswith("niveafollower_se_"):
+            check(key in VERSIONS and key not in existing and row[0] in "+-", "Ambiguous row " + key)
             existing[key] = i
-    i = existing[current]
-    rows[i] = "-" + rows[i][1:]
-    if target in existing:
-        j = existing[target]
-        rows[j] = "+" + rows[j][1:]
-    else:
-        check(not rollback, "Missing rollback entry")
-        rows.insert(i, rows[i].replace("-" + OLD, "+" + NEW, 1))
-    return "".join(rows).encode("utf-8")
+    check(ORIGINAL in existing and OLD in existing, "Missing 0.2.6 or 0.2.5 rollback entry")
+    active = [name for name, i in existing.items() if rows[i].startswith("+")]
+    check(len(active) == 1, "Unexpected active versions: " + str(active))
+    for name, i in existing.items():
+        rows[i] = ("+" if name == target else "-") + rows[i][1:]
+    if target == NEW and NEW not in existing:
+        i = existing[ORIGINAL]
+        ending = rows[i][len(ORIGINAL) + 1:] or "\r\n"
+        rows.insert(i, "+" + NEW + ending)
+    return bom + "".join(rows).encode("utf-8")
 
 
-def protected(root, listing):
+def protected(root, listing, installing=False):
     paths = [p for p in (root / "profiles").glob("*/*") if p.is_file() and p != listing]
     for folder in (root / "mods").glob("NiveaFollower_SE_*"):
-        if folder.name != NEW:
+        if not installing or folder.name != NEW:
             paths.extend(p for p in folder.rglob("*") if p.is_file())
     return {p.relative_to(root).as_posix(): sha(p) for p in paths}
 
@@ -113,49 +131,50 @@ def preflight(root, raw, name, files):
     check(not any((p/"NiveaD1Lab.esp").is_file() for p in roots), "Disable QA before switching")
     for k in files:
         check(not any((p/k).exists() for p in before), "Higher-priority file " + k)
-    if name == NEW:
+    if name in (NEW, ORIGINAL):
         for k in ("Scripts/PO3_Events_Form.pex", "Scripts/PO3_SKSEFunctions.pex", "SKSE/Plugins/po3_PapyrusExtender.dll"):
             check(any((p/k).is_file() for p in roots), "Missing dependency " + k)
     check(any((p/"nwsFollowerFramework.esp").is_file() for p in roots), "Missing NFF")
 
 
-def run(root, rollback, apply):
+def run(root, target=NEW, apply=False):
     closed()
     mods = root / "mods"
     path = root / "profiles" / PROFILE / "modlist.txt"
     check(mods.resolve() == mods and path.resolve() == path, "Unexpected path redirection")
-    old, new = manifest(PREV), manifest(ROOT)
-    check((len(old), len(new)) == (137, 417), "Manifest counts")
-    validate_tree(mods / OLD, old)
+    files = manifests()
+    for name in (OLD, ORIGINAL):
+        validate_tree(mods / name, files[name])
     raw = path.read_bytes()
-    updated = change(raw, rollback)
-    target = OLD if rollback else NEW
-    expected = old if rollback else new
+    updated = change(raw, target)
+    expected = files[target]
     preflight(root, updated, target, expected)
-    if rollback:
+    new = files[NEW]
+    present = (mods / NEW).exists()
+    install = not present and target == NEW
+    if install:
+        hashes = checksums(ROOT / "SHA256SUMS")
+        check(sha(ARCHIVE) == hashes.get(ARCHIVE.name), "Unexpected R1 archive")
+        with ZipFile(ARCHIVE) as z:
+            check(sorted(z.namelist()) == sorted(new), "Unexpected ZIP entries")
+            for key in new:
+                with z.open(key) as f:
+                    check(file_digest(f, "sha256").hexdigest() == new[key], key)
+    elif present:
         validate_tree(mods / NEW, new)
     else:
-        if (mods / NEW).exists():
-            validate_tree(mods / NEW, new)
-        else:
-            check(sha(ARCHIVE) == "80780140cfcc61ee105d79497b1b9a6aa7ff19ac91a50cacb74637234aaa9d09", "Unexpected D1 archive")
-            with ZipFile(ARCHIVE) as z:
-                check(sorted(z.namelist()) == sorted(new), "Unexpected ZIP entries")
-                for key in new:
-                    with z.open(key) as f:
-                        check(file_digest(f, "sha256").hexdigest() == new[key], key)
+        check(not any(s[1:] == NEW for s in raw.decode("utf-8-sig").splitlines()), "Missing R1 folder")
     print("Apply" if apply else "Preview", PROFILE, "->", target)
-    if not apply:
+    if not apply or (not install and raw == updated):
         return
-    keep = protected(root, path)
+    keep = protected(root, path, install)
     folder = BACKUPS / (PROFILE + "-" + datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
     folder.mkdir(parents=True)
     print("Backup:", folder)
     (folder / "modlist.before.txt").write_bytes(raw)
     (folder / "modlist.after.txt").write_bytes(updated)
     (folder / "preserved.json").write_text(json.dumps(keep, indent=2), encoding="utf-8")
-    if not (mods / target).exists():
-        check(not rollback, "Missing 0.2.5")
+    if install:
         stage = mods / (".nivea-stage-" + uuid4().hex)
         stage.mkdir()
         with ZipFile(ARCHIVE) as z:
@@ -170,8 +189,8 @@ def run(root, rollback, apply):
         check(path.read_bytes() == updated, "Unexpected profile readback")
         preflight(root, path.read_bytes(), target, expected)
         validate_tree(mods / target, expected)
-        check(protected(root, path) == keep, "An older version or profile file changed")
-        receipt = dict(active=target, rollback=rollback, files=len(expected), preserved=len(keep),
+        check(protected(root, path, install) == keep, "A retained version or profile file changed")
+        receipt = dict(active=target, rollback=target != NEW, files=len(expected), preserved=len(keep),
                        before=sha(folder / "modlist.before.txt"), after=sha(path))
         (folder / "receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
         print("PASS", receipt)
@@ -184,7 +203,10 @@ def run(root, rollback, apply):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mo2", required=True, type=Path)
-    parser.add_argument("--rollback", action="store_true")
+    versions = parser.add_mutually_exclusive_group()
+    versions.add_argument("--rollback", dest="target", action="store_const", const=OLD, help="Select 0.2.5")
+    versions.add_argument("--original", dest="target", action="store_const", const=ORIGINAL, help="Select original 0.2.6")
+    parser.set_defaults(target=NEW)
     parser.add_argument("--apply", action="store_true", help="Default is a read-only preview")
     args = parser.parse_args()
-    run(args.mo2.resolve(), args.rollback, args.apply)
+    run(args.mo2.resolve(), args.target, args.apply)

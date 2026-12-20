@@ -2,7 +2,7 @@
 from package_d1 import *
 from lab import LAB
 import csv
-SOURCE='NiveaFollower_SE_0.2.6_Source.zip'
+SOURCE='NiveaFollower_SE_0.2.6_R1_Source.zip'
 ARTIFACTS=[FULL,LAB,DEMO,LIB]
 def cases():
     with (ROOT/'docs/实机逐句记录.csv').open('w',encoding='utf-8-sig',newline='') as f:

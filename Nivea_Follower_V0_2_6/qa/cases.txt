@@ -22,7 +22,7 @@ test_window_shop (core.Daily.test_window_shop) ... ok
 test_workspace (core.Daily.test_workspace) ... ok
 
 ----------------------------------------------------------------------
-Ran 22 tests in 0.912s
+Ran 22 tests in 0.569s
 
 OK
 test_altar_requires_players_own_effect (world.WorldIntegration.test_altar_requires_players_own_effect) ... ok
@@ -70,7 +70,7 @@ test_sun_after_tomb_171 (world.WorldTests.test_sun_after_tomb_171) ... ok
 test_warm_rock_153 (world.WorldTests.test_warm_rock_153) ... ok
 
 ----------------------------------------------------------------------
-Ran 43 tests in 1.334s
+Ran 43 tests in 1.088s
 
 OK
 test_city_103_allow (cities.CityTests.test_city_103_allow) ... ok
@@ -135,7 +135,7 @@ test_nine_no_same_day_return (cities.CityTests.test_nine_no_same_day_return) ...
 test_skipped_is_not_heard (cities.CityTests.test_skipped_is_not_heard) ... ok
 
 ----------------------------------------------------------------------
-Ran 60 tests in 0.575s
+Ran 60 tests in 0.348s
 
 OK
 test_alternate_scenes (people.PeopleTests.test_alternate_scenes) ... ok
@@ -208,11 +208,13 @@ test_person_100_side_2 (people.PeopleTests.test_person_100_side_2) ... ok
 test_skip_is_not_an_answer (people.PeopleTests.test_skip_is_not_an_answer) ... ok
 
 ----------------------------------------------------------------------
-Ran 68 tests in 2.076s
+Ran 68 tests in 1.161s
 
 OK
 test_all_branches (systems.Systems.test_all_branches) ... ok
 test_battle_cooldown (systems.Systems.test_battle_cooldown) ... ok
+test_bond_experience_required (systems.Systems.test_bond_experience_required) ... ok
+test_bond_time_upgrade (systems.Systems.test_bond_time_upgrade) ... ok
 test_fail_closed_actions (systems.Systems.test_fail_closed_actions) ... ok
 test_first_join (systems.Systems.test_first_join) ... ok
 test_friend_lock (systems.Systems.test_friend_lock) ... ok
@@ -227,7 +229,7 @@ test_registrations (systems.Systems.test_registrations) ... ok
 test_timing (systems.Systems.test_timing) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 1.920s
+Ran 16 tests in 3.879s
 
 OK
 test_blockers (runtime.Tests.test_blockers) ... ok
@@ -249,7 +251,7 @@ test_rare_interval (runtime.Tests.test_rare_interval) ... ok
 test_refuse_invalid_book (runtime.Tests.test_refuse_invalid_book) ... ok
 
 ----------------------------------------------------------------------
-Ran 17 tests in 0.405s
+Ran 17 tests in 0.224s
 
 OK
 test_all_57_singles_require_their_facts (test_daily.Tests.test_all_57_singles_require_their_facts) ... ok
@@ -273,12 +275,12 @@ test_unknown_facts_and_interrupted_saves (test_daily.Tests.test_unknown_facts_an
 test_visit_alone_does_not_unlock_a_story (test_daily.Tests.test_visit_alone_does_not_unlock_a_story) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.116s
+Ran 19 tests in 0.061s
 
 OK
 test_commands (systems.IsolatedLab.test_commands) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 1.357s
+Ran 1 test in 0.741s
 
 OK

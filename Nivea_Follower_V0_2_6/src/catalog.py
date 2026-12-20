@@ -14,7 +14,7 @@ sys.path.insert(0, str(PREVIOUS))
 TABLE = ROOT / 'data/Nivea_Daily_01.tsv'
 BUILD = ROOT / 'build'
 REPORT = ROOT / 'qa'
-FULL = 'NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST_Full.zip'
+FULL = 'NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST_Full.zip'
 def sha(b):
     return hashlib.sha256(b).hexdigest()
 def require(value, reason):

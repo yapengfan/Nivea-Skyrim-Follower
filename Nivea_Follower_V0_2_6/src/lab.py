@@ -2,7 +2,7 @@
 from package_d1 import *
 from compile import compile_all, PexReader
 
-LAB='NiveaFollower_SE_0.2.6_QA_ONLY.zip'
+LAB='NiveaFollower_SE_0.2.6_R1_QA_ONLY.zip'
 LABFILE='NiveaD1Lab.esp'
 CTRL='Scripts/NivD1Controller.pex'
 def inject(s):

@@ -156,7 +156,7 @@
   ],
   "scripts": {
     "NivD1Controller": {
-      "sha256": "581835b0fe86a1d00ae0081f73ba16e1898af809b32754379a0b3fe4e455013c",
+      "sha256": "bf8b6a239b43873f0a340757aaedd11447e9b1285ec0fa16bfabcb39ff7e0134",
       "parent": "Quest",
       "functions": 152
     }

@@ -1,10 +1,19 @@
 {
   "status": "PASS",
   "profile": "Nivea01Test",
-  "active": "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST",
-  "disabled": "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST",
+  "active": "NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST",
+  "disabled": [
+    "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST"
+  ],
   "files_checked": 417,
+  "r1_files_checked": 417,
+  "original_files_checked": 417,
   "rollback_files_checked": 137,
+  "original_unchanged": 416,
+  "original_changed": [
+    "Scripts/NivD1Controller.pex"
+  ],
   "inherited_unchanged": 134,
   "winning_files": 417,
   "counts": {
@@ -20,6 +29,16 @@
   "qa_overlay_enabled": false,
   "pre_025_layers": 0,
   "esp_sha256": "4191997868f63e49bd4f7a76534e91916c263d0947e35da5cc91f4ee095eb8b8",
+  "controller_sha256": "bee08406c3bb8f4ad558fac44c5e26ed41749148c6bb509c9700100f68effab3",
   "rollback_round_trip_in_isolated_copy": true,
+  "rehearsal_route": [
+    "NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.5_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.6_D1_NFF_EN_ZH_TEST",
+    "NiveaFollower_SE_0.2.6_R1_D1_NFF_EN_ZH_TEST"
+  ],
   "scope": "Static loose files and profile, no gameplay or save compatibility claim."
 }

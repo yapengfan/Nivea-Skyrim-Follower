@@ -15,23 +15,49 @@ def battle(e,seconds=6):
 class Systems(unittest.TestCase):
     def test_normal_promotion(self):
         e=Engine();self.assertEqual(e.run('GetBondStage'),1)
+        def walk_to(seconds,stage,points):
+            # Replay every two-second movement sample, including both threshold crossings.
+            move(e,(seconds-e.s['b6Travel'])//2)
+            self.assertEqual(e.s['b6Travel'],seconds)
+            self.assertEqual((e.run('GetBondStage'),e.globals[0xc06]),(stage,stage))
+            self.assertEqual((e.run('GetBondPoints'),e.globals[0xc07]),(points,points))
         for i in range(4):
             e.facts['getcurrentlocation']=101+i
             move(e,61)
-        self.assertEqual(e.run('GetBondStage'),2)
-        self.assertEqual(e.globals[0xc06],2)
         self.assertEqual(e.s['b6Places'],4)
+        self.assertEqual((e.run('GetBondStage'),e.run('GetBondPoints')),(1,16))
+        walk_to(10798,1,187)
+        walk_to(10800,2,188)
         battle(e)
         e.facts['getcurrentgametime']+=1
         e.facts['getcurrentlocation']=112
-        move(e,80);battle(e);move(e,940)
-        self.assertEqual(e.run('GetBondStage'),3)
-        self.assertEqual(e.globals[0xc07],e.run('GetBondPoints'))
-        self.assertEqual(e.s['b6Battles'],2)
+        move(e,80);battle(e)
+        self.assertEqual((e.s['b6Battles'],e.s['b6Places']),(2,5))
+        walk_to(53998,2,915)
+        walk_to(54000,3,916)
         before=e.run('GetBondPoints')
         for _ in range(4):e.run('OnPlayerLoadGame',pex=A)
         e.facts['isplayerteammate']=False;tick(e,2);e.facts['isplayerteammate']=True;tick(e,2)
         self.assertEqual((e.run('GetBondStage'),e.run('GetBondPoints')),(3,before))
+    def test_bond_time_upgrade(self):
+        # An old save may already meet the previous time, score and experience gates.
+        for stage,seconds in ((1,180),(2,720),(3,960)):
+            with self.subTest(stage=stage):
+                e=Engine()
+                e.s.update(tuneFriendTime=180,tuneTrustTime=720,b6Level=stage,
+                           b6Travel=seconds,b6Paid=seconds,b6Points=60,b6Battles=2,b6BondChoices=2)
+                e.run('OnPlayerLoadGame',pex=A)
+                self.assertEqual((e.s['tuneFriendTime'],e.s['tuneTrustTime']),(10800,54000))
+                self.assertEqual((e.s['b6Travel'],e.s['b6Paid']),(seconds,seconds))
+                self.assertEqual((e.run('GetBondStage'),e.globals[0xc06],e.globals[0xc07]),(stage,stage,60))
+                self.assertEqual((e.s['b6Battles'],e.s['b6BondChoices']),(2,2))
+    def test_bond_experience_required(self):
+        for places,battles,answers,stage in ((1,0,0,1),(5,1,2,2),(4,2,1,2),(4,2,2,3)):
+            with self.subTest(places=places,battles=battles,answers=answers):
+                e=Engine()
+                e.s.update(b6Travel=54000,b6Points=900,b6Places=places,b6Battles=battles,b6BondChoices=answers)
+                e.run('BondSync')
+                self.assertEqual((e.run('GetBondStage'),e.globals[0xc06]),(stage,stage))
     def test_first_join(self):
         with patch.object(Engine,'external',lambda self,obj,fn,args:False if fn.lower()=='isplayerteammate' else orig(self,obj,fn,args)):
             e=Engine();tick(e,2);self.assertEqual(e.run('GetBondStage'),0)

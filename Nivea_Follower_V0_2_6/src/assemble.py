@@ -19,6 +19,7 @@ def assemble():
         methods.append('; '+key+'\n'+func.strip())
     tuning=json.loads((ROOT/'data/balance.json').read_text())
     require(0<tuning['tickStep']<=4 and 0<tuning['tuneCoolMin']<=tuning['tuneCoolMax'],'time settings')
+    require(0 < tuning['tuneFriendTime'] < tuning['tuneTrustTime'], 'bond stage timing')
     heads += ['Int '+k for k in tuning]
     methods.append('Function Configure()\n'+''.join(f'    {k} = {int(v)}\n' for k,v in tuning.items())+'EndFunction')
     methods += [mapping('ParentLine', OPEN.items()),mapping('FollowLine',[(v,[k]) for k,v in AFTER.items()])]
