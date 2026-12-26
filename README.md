@@ -2,6 +2,16 @@
 
 《上古卷轴 V：天际 特别版》独立随从 MOD。妮薇娅是一名擅长寒霜与恢复魔法的龙人法师。角色沿用银白色长发、弯角、膜翼、鳞尾与白紫长裙，使用独立的模型与贴图路径。
 
+## 当前测试版 0.3.0 R1 Lite · Art68
+
+[安装、回退与模型对照](Nivea_Follower_V0_3_0_R1_Art68/README.md) · [剧情《最后一个回来的人》](Nivea_Follower_V0_3_0_R1/README.md) · [整合记录](Nivea_Follower_V0_3_0_R1_Art68/reports/integrated.json) · [MO2 安装记录](Nivea_Follower_V0_3_0_R1_Art68/reports/installed.json)
+
+移植 V6.8 的口周凹痕、眉毛贴合、腿环残片及饰件修补。三角面从 344,265 降至 205,228。保留 R1 的剧情插件、575 个脚本和 733 个语音文件。MO2 已在 Nivea01Test 配置中切换到整合版，旧版目录保留。剧情目录记录的是整合前的状态。尚未进行游戏内测试。
+
+源码标签为 `v0.3.0-r1-art68-test`。含测试语音的完整包仅供维护者从发行草稿获取。默认公开发行版仍为 [0.1.7](https://github.com/yapengfan/Nivea-Skyrim-Follower/releases/tag/v0.1.7)。
+
+## 历史版本
+
 **[V0.2.8 测试版 · 日常对白第二辑与恋爱篇](Nivea_Follower_V0_2_8/README.md)** 在 V0.2.6 R1 基础上增加 220 句日常对白、44 组双选互动，以及恋爱篇的 96 句独立回应与 3 个原版婚礼和安家声部。保留角色外观、NFF 招募及原有的 3 小时和 15 小时同行门槛。原版安家尚未找到独立的暂缓发言轮次，该句仅供试听。409 项离线检查通过，游戏内语音、婚礼和存档升级仍待验证。
 
 [安装与回滚](Nivea_Follower_V0_2_8/docs/安装与回滚.md) · [第二辑条件](Nivea_Follower_V0_2_8/d2/integration.tsv) · [恋爱篇路线](Nivea_Follower_V0_2_8/qa/integration.tsv) · [原版婚姻](Nivea_Follower_V0_2_8/docs/原版婚姻.md) · [实机清单](Nivea_Follower_V0_2_8/docs/实机测试.md) · [安装核验](Nivea_Follower_V0_2_8/qa/deployed.json) · [上一版 R1](Nivea_Follower_V0_2_6/README.md) · [关系成长](Nivea_Follower_V0_2_6/docs/关系.md)

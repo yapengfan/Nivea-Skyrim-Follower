@@ -1,0 +1,35 @@
+{
+  "base": "8d63675551601c3babf9b8f318048ca4c305a548bdb5d48d9e4751c7e22fcfdd",
+  "patch": "20bcf1d9b5707d2d9fae59bc8e03479f3f32bd699d3a37388ce2c2b8c8a918cc",
+  "full": "f77c7b7a62f616dc4353c6253bbe21305882e03e9cbef2bc0bb250c33e18e810",
+  "files": 1339,
+  "types": {
+    ".dds": 28,
+    ".esp": 1,
+    ".fuz": 733,
+    ".nif": 1,
+    ".pex": 575,
+    ".seq": 1
+  },
+  "replaced": [
+    "meshes/Nivea01/Nivea.nif",
+    "textures/Nivea01/pumps.dds",
+    "textures/Nivea01/silk.dds"
+  ],
+  "added": [
+    "textures/Nivea01/glint68.dds",
+    "textures/Nivea01/glint68_n.dds",
+    "textures/Nivea01/ivory68.dds",
+    "textures/Nivea01/ivory68_n.dds",
+    "textures/Nivea01/rose68.dds",
+    "textures/Nivea01/rose68_n.dds",
+    "textures/Nivea01/tail68.dds",
+    "textures/Nivea01/tail68_n.dds",
+    "textures/Nivea01/tassel68.dds",
+    "textures/Nivea01/tassel68_n.dds",
+    "textures/Nivea01/wing68.dds",
+    "textures/Nivea01/wing68_n.dds"
+  ],
+  "unchanged": 1324,
+  "unchanged_plugin": "c97ae2d0d8a071da1114a64c34e62d094f3c813a690b603ad653b421c9a55aee"
+}

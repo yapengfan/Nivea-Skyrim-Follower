@@ -1,0 +1,30 @@
+{
+  "silk": {
+    "target_faces": 92,
+    "bc7_blocks_by_mip": [
+      1774,
+      476,
+      142,
+      46,
+      17,
+      10,
+      6
+    ],
+    "upper_bound_changed_bytes": 39536,
+    "total_bytes": 22369796
+  },
+  "pumps": {
+    "target_faces": 24,
+    "bc7_blocks_by_mip": [
+      824,
+      245,
+      79,
+      28,
+      15,
+      7,
+      4
+    ],
+    "upper_bound_changed_bytes": 19232,
+    "total_bytes": 22369796
+  }
+}

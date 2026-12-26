@@ -1,0 +1,8 @@
+/work/
+/Data/
+/dist/
+/renders/
+/deployment/
+*.log
+*.blend
+*.blend1

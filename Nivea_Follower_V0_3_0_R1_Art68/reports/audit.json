@@ -1,0 +1,1438 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": {},
+  "sha256": "ce34ad05f1becf774a33b72b0b34043b49b6b91cd3bd554016de0605b8c57383",
+  "shapes": 94,
+  "changed_shapes": 45,
+  "bones": 47,
+  "block_count": 614,
+  "blocks_changed": {
+    "NiSkinData": 43,
+    "NiSkinPartition": 45,
+    "BSShaderTextureSet": 14
+  },
+  "before": {
+    "vertices": 235853,
+    "triangles": 344265,
+    "area_zero": 1,
+    "uv_zero": 15920,
+    "open_edges": 18361,
+    "multi_edges": 256,
+    "winding_conflicts": 76,
+    "normal_disagreements": 484
+  },
+  "after": {
+    "vertices": 154184,
+    "triangles": 205228,
+    "area_zero": 0,
+    "uv_zero": 4591,
+    "open_edges": 12980,
+    "multi_edges": 256,
+    "winding_conflicts": 76,
+    "normal_disagreements": 452
+  },
+  "retained": 149973,
+  "retained_reversed": 0,
+  "new_zero_uv": 0,
+  "dds": 27,
+  "textures": {
+    "textures\\Nivea01\\bridal54.dds": {
+      "size": [
+        2048,
+        1024
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 2796388
+    },
+    "textures\\Nivea01\\bridal54_n.dds": {
+      "size": [
+        2048,
+        1024
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 2796388
+    },
+    "textures\\Nivea01\\face.dds": {
+      "size": [
+        4096,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 22369796
+    },
+    "textures\\Nivea01\\finery.dds": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 5592580
+    },
+    "textures\\Nivea01\\finery_n.dds": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 5592580
+    },
+    "textures\\Nivea01\\glint68.dds": {
+      "size": [
+        1024,
+        512
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 699236
+    },
+    "textures\\Nivea01\\glint68_n.dds": {
+      "size": [
+        32,
+        32
+      ],
+      "mips": 6,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 1540
+    },
+    "textures\\Nivea01\\iris54.dds": {
+      "size": [
+        4096,
+        1024
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 5592612
+    },
+    "textures\\Nivea01\\ivory68.dds": {
+      "size": [
+        512,
+        1024
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 699236
+    },
+    "textures\\Nivea01\\ivory68_n.dds": {
+      "size": [
+        512,
+        1024
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 699236
+    },
+    "textures\\Nivea01\\jewel.dds": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 5592580
+    },
+    "textures\\Nivea01\\lash54.dds": {
+      "size": [
+        1024,
+        256
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 349732
+    },
+    "textures\\Nivea01\\locks.dds": {
+      "size": [
+        4096,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 22369796
+    },
+    "textures\\Nivea01\\pearl54_n.dds": {
+      "size": [
+        32,
+        32
+      ],
+      "mips": 6,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 1540
+    },
+    "textures\\Nivea01\\pumps.dds": {
+      "size": [
+        4096,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 22369796
+    },
+    "textures\\Nivea01\\rose68.dds": {
+      "size": [
+        512,
+        512
+      ],
+      "mips": 10,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 349700
+    },
+    "textures\\Nivea01\\rose68_n.dds": {
+      "size": [
+        32,
+        32
+      ],
+      "mips": 6,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 1540
+    },
+    "textures\\Nivea01\\satin.dds": {
+      "size": [
+        512,
+        512
+      ],
+      "mips": 10,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 349700
+    },
+    "textures\\Nivea01\\satin_n.dds": {
+      "size": [
+        512,
+        512
+      ],
+      "mips": 10,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 349700
+    },
+    "textures\\Nivea01\\silk.dds": {
+      "size": [
+        4096,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 22369796
+    },
+    "textures\\Nivea01\\silk_n.dds": {
+      "size": [
+        4096,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": false,
+      "bytes": 22369796
+    },
+    "textures\\Nivea01\\tail68.dds": {
+      "size": [
+        2048,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 11184996
+    },
+    "textures\\Nivea01\\tail68_n.dds": {
+      "size": [
+        2048,
+        4096
+      ],
+      "mips": 13,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 11184996
+    },
+    "textures\\Nivea01\\tassel68.dds": {
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 1398276
+    },
+    "textures\\Nivea01\\tassel68_n.dds": {
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 1398276
+    },
+    "textures\\Nivea01\\wing68.dds": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 5592580
+    },
+    "textures\\Nivea01\\wing68_n.dds": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi": 98,
+      "overlay": true,
+      "bytes": 5592580
+    }
+  },
+  "changes": {
+    "Niv00_silk": {
+      "before": {
+        "vertices": 11780,
+        "triangles": 10670,
+        "area_zero": 0,
+        "uv_zero": 105,
+        "open_edges": 1075,
+        "multi_edges": 65,
+        "winding_conflicts": 35,
+        "normal_disagreements": 85
+      },
+      "after": {
+        "vertices": 11569,
+        "triangles": 10474,
+        "area_zero": 0,
+        "uv_zero": 100,
+        "open_edges": 959,
+        "multi_edges": 65,
+        "winding_conflicts": 35,
+        "normal_disagreements": 84
+      },
+      "new_uv": false,
+      "retained": 10474,
+      "reversed": 0
+    },
+    "Niv00_pumps": {
+      "before": {
+        "vertices": 1086,
+        "triangles": 1316,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 122,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1082,
+        "triangles": 1314,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 118,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 1314,
+      "reversed": 0
+    },
+    "Niv04_silk": {
+      "before": {
+        "vertices": 507,
+        "triangles": 506,
+        "area_zero": 0,
+        "uv_zero": 3,
+        "open_edges": 8,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 527,
+        "triangles": 506,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 8,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 506,
+      "reversed": 0
+    },
+    "Niv05_silk": {
+      "before": {
+        "vertices": 2518,
+        "triangles": 2978,
+        "area_zero": 0,
+        "uv_zero": 26,
+        "open_edges": 18,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 14
+      },
+      "after": {
+        "vertices": 3426,
+        "triangles": 2978,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 18,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 14
+      },
+      "new_uv": true,
+      "retained": 2978,
+      "reversed": 0
+    },
+    "Niv06_silk": {
+      "before": {
+        "vertices": 514,
+        "triangles": 508,
+        "area_zero": 0,
+        "uv_zero": 8,
+        "open_edges": 8,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 537,
+        "triangles": 508,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 8,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 508,
+      "reversed": 0
+    },
+    "Niv09_silk": {
+      "before": {
+        "vertices": 1043,
+        "triangles": 1176,
+        "area_zero": 0,
+        "uv_zero": 10,
+        "open_edges": 7,
+        "multi_edges": 5,
+        "winding_conflicts": 1,
+        "normal_disagreements": 13
+      },
+      "after": {
+        "vertices": 1083,
+        "triangles": 1176,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 7,
+        "multi_edges": 5,
+        "winding_conflicts": 1,
+        "normal_disagreements": 13
+      },
+      "new_uv": true,
+      "retained": 1176,
+      "reversed": 0
+    },
+    "Niv11_silk": {
+      "before": {
+        "vertices": 1031,
+        "triangles": 1176,
+        "area_zero": 0,
+        "uv_zero": 2,
+        "open_edges": 7,
+        "multi_edges": 5,
+        "winding_conflicts": 0,
+        "normal_disagreements": 14
+      },
+      "after": {
+        "vertices": 1078,
+        "triangles": 1176,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 7,
+        "multi_edges": 5,
+        "winding_conflicts": 0,
+        "normal_disagreements": 14
+      },
+      "new_uv": true,
+      "retained": 1176,
+      "reversed": 0
+    },
+    "Niv13_jewel": {
+      "before": {
+        "vertices": 9402,
+        "triangles": 15752,
+        "area_zero": 0,
+        "uv_zero": 774,
+        "open_edges": 36,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 6666,
+        "triangles": 10280,
+        "area_zero": 0,
+        "uv_zero": 774,
+        "open_edges": 36,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 5312,
+      "reversed": 0
+    },
+    "Niv14_jewel": {
+      "before": {
+        "vertices": 8382,
+        "triangles": 13888,
+        "area_zero": 0,
+        "uv_zero": 39,
+        "open_edges": 40,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 5751,
+        "triangles": 8626,
+        "area_zero": 0,
+        "uv_zero": 39,
+        "open_edges": 40,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 3776,
+      "reversed": 0
+    },
+    "Niv18_jewel": {
+      "before": {
+        "vertices": 2880,
+        "triangles": 4764,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1170,
+        "triangles": 1612,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 132,
+      "reversed": 0
+    },
+    "Niv34_jewel": {
+      "before": {
+        "vertices": 2043,
+        "triangles": 3616,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 603,
+        "triangles": 1056,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv35_jewel": {
+      "before": {
+        "vertices": 2070,
+        "triangles": 3664,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 594,
+        "triangles": 1040,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv37_face": {
+      "before": {
+        "vertices": 16526,
+        "triangles": 16797,
+        "area_zero": 0,
+        "uv_zero": 38,
+        "open_edges": 179,
+        "multi_edges": 150,
+        "winding_conflicts": 9,
+        "normal_disagreements": 215
+      },
+      "after": {
+        "vertices": 16526,
+        "triangles": 16797,
+        "area_zero": 0,
+        "uv_zero": 38,
+        "open_edges": 179,
+        "multi_edges": 150,
+        "winding_conflicts": 9,
+        "normal_disagreements": 212
+      },
+      "new_uv": false,
+      "retained": 16797,
+      "reversed": 0
+    },
+    "Niv38_face": {
+      "before": {
+        "vertices": 921,
+        "triangles": 1272,
+        "area_zero": 0,
+        "uv_zero": 1235,
+        "open_edges": 234,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 936,
+        "triangles": 1272,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 234,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 1272,
+      "reversed": 0
+    },
+    "Niv39_face": {
+      "before": {
+        "vertices": 560,
+        "triangles": 720,
+        "area_zero": 0,
+        "uv_zero": 451,
+        "open_edges": 144,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 10
+      },
+      "after": {
+        "vertices": 560,
+        "triangles": 720,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 144,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 10
+      },
+      "new_uv": true,
+      "retained": 720,
+      "reversed": 0
+    },
+    "Niv40_braid": {
+      "before": {
+        "vertices": 3227,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 117,
+      "reversed": 0
+    },
+    "Niv41_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 121,
+      "reversed": 0
+    },
+    "Niv42_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 115,
+      "reversed": 0
+    },
+    "Niv43_braid": {
+      "before": {
+        "vertices": 3229,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 4
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 108,
+      "reversed": 0
+    },
+    "Niv44_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 3
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 114,
+      "reversed": 0
+    },
+    "Niv45_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 108,
+      "reversed": 0
+    },
+    "Niv46_braid": {
+      "before": {
+        "vertices": 3228,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 112,
+      "reversed": 0
+    },
+    "Niv47_braid": {
+      "before": {
+        "vertices": 3231,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 121,
+      "reversed": 0
+    },
+    "Niv48_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 125,
+      "reversed": 0
+    },
+    "Niv49_braid": {
+      "before": {
+        "vertices": 3228,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 120,
+      "reversed": 0
+    },
+    "Niv50_braid": {
+      "before": {
+        "vertices": 3230,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 114,
+      "reversed": 0
+    },
+    "Niv51_braid": {
+      "before": {
+        "vertices": 3227,
+        "triangles": 5748,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 111,
+      "reversed": 0
+    },
+    "Niv52_braid": {
+      "before": {
+        "vertices": 3237,
+        "triangles": 5748,
+        "area_zero": 1,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 1
+      },
+      "after": {
+        "vertices": 954,
+        "triangles": 1488,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 117,
+      "reversed": 0
+    },
+    "Niv53_locks": {
+      "before": {
+        "vertices": 1523,
+        "triangles": 1680,
+        "area_zero": 0,
+        "uv_zero": 566,
+        "open_edges": 48,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 767,
+        "triangles": 840,
+        "area_zero": 0,
+        "uv_zero": 291,
+        "open_edges": 304,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 840,
+      "reversed": 0
+    },
+    "Niv54_locks": {
+      "before": {
+        "vertices": 2197,
+        "triangles": 2856,
+        "area_zero": 0,
+        "uv_zero": 755,
+        "open_edges": 72,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1114,
+        "triangles": 1428,
+        "area_zero": 0,
+        "uv_zero": 371,
+        "open_edges": 512,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 1428,
+      "reversed": 0
+    },
+    "Niv55_locks": {
+      "before": {
+        "vertices": 6322,
+        "triangles": 6384,
+        "area_zero": 0,
+        "uv_zero": 1069,
+        "open_edges": 144,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 3071,
+        "triangles": 3192,
+        "area_zero": 0,
+        "uv_zero": 515,
+        "open_edges": 1136,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 3192,
+      "reversed": 0
+    },
+    "Niv56_locks": {
+      "before": {
+        "vertices": 6575,
+        "triangles": 7680,
+        "area_zero": 0,
+        "uv_zero": 3370,
+        "open_edges": 160,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1470,
+        "triangles": 1920,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 1000,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv57_locks": {
+      "before": {
+        "vertices": 4380,
+        "triangles": 5184,
+        "area_zero": 0,
+        "uv_zero": 2630,
+        "open_edges": 96,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 990,
+        "triangles": 1296,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 672,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv58_locks": {
+      "before": {
+        "vertices": 2450,
+        "triangles": 3840,
+        "area_zero": 0,
+        "uv_zero": 2376,
+        "open_edges": 80,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 735,
+        "triangles": 960,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 500,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv77_Satin_R": {
+      "before": {
+        "vertices": 5059,
+        "triangles": 9424,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 360,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 2554,
+        "triangles": 4644,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 222,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 1228,
+      "reversed": 0
+    },
+    "Niv77_Satin_L": {
+      "before": {
+        "vertices": 5059,
+        "triangles": 9424,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 360,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 2554,
+        "triangles": 4644,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 222,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": false,
+      "retained": 1228,
+      "reversed": 0
+    },
+    "Niv81_bridal": {
+      "before": {
+        "vertices": 1683,
+        "triangles": 2976,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 16,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 7
+      },
+      "after": {
+        "vertices": 748,
+        "triangles": 1116,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 6,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv82_bridal": {
+      "before": {
+        "vertices": 2063,
+        "triangles": 3424,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 16,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 3
+      },
+      "after": {
+        "vertices": 876,
+        "triangles": 1284,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 6,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv83_bridal": {
+      "before": {
+        "vertices": 3367,
+        "triangles": 5856,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 16,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 1
+      },
+      "after": {
+        "vertices": 1476,
+        "triangles": 2196,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 6,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    },
+    "Niv84_bridal": {
+      "before": {
+        "vertices": 4347,
+        "triangles": 5392,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 2032,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 9
+      },
+      "after": {
+        "vertices": 1593,
+        "triangles": 1554,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 518,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 800,
+      "reversed": 0
+    },
+    "Niv85_bridal": {
+      "before": {
+        "vertices": 2171,
+        "triangles": 2696,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 1016,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 793,
+        "triangles": 777,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 259,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 400,
+      "reversed": 0
+    },
+    "Niv86_bridal": {
+      "before": {
+        "vertices": 13318,
+        "triangles": 16528,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 6288,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 4816,
+        "triangles": 4718,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 1594,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 2400,
+      "reversed": 0
+    },
+    "Niv87_bridal": {
+      "before": {
+        "vertices": 4344,
+        "triangles": 5392,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 2032,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1588,
+        "triangles": 1554,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 518,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 800,
+      "reversed": 0
+    },
+    "Niv90_bridal": {
+      "before": {
+        "vertices": 5736,
+        "triangles": 6024,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 4515,
+        "triangles": 2952,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 755,
+      "reversed": 0
+    },
+    "Niv91_bridal": {
+      "before": {
+        "vertices": 3360,
+        "triangles": 6720,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "after": {
+        "vertices": 1365,
+        "triangles": 2016,
+        "area_zero": 0,
+        "uv_zero": 0,
+        "open_edges": 0,
+        "multi_edges": 0,
+        "winding_conflicts": 0,
+        "normal_disagreements": 0
+      },
+      "new_uv": true,
+      "retained": 0,
+      "reversed": 0
+    }
+  }
+}

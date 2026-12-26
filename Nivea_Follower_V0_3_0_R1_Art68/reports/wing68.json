@@ -1,0 +1,56 @@
+{
+  "Wing_L": {
+    "faces": 1176,
+    "sse_shape": "Niv11_silk",
+    "matched_points": 591,
+    "old_uv_collapsed": 2,
+    "new_uv_collapsed": 0,
+    "per_face_texel_area_ratio": 11.211,
+    "min_abs_determinant": 2.4586915969848633e-07,
+    "half_sign_changes": 0
+  },
+  "Wing_R": {
+    "faces": 1176,
+    "sse_shape": "Niv09_silk",
+    "matched_points": 591,
+    "old_uv_collapsed": 10,
+    "new_uv_collapsed": 0,
+    "per_face_texel_area_ratio": 11.182,
+    "min_abs_determinant": 2.473592758178711e-06,
+    "half_sign_changes": 0
+  },
+  "wing68": {
+    "sha256": "c7d674adc4e978241cce69ab990330866e803df7ed1389e2e56be25a98785519",
+    "bytes": 5592580,
+    "mip_levels": 12,
+    "mean_spar": [
+      240.03,
+      232.04,
+      248.49,
+      254.9
+    ],
+    "mean_membrane": [
+      187.14,
+      166.86,
+      220.74,
+      254.96
+    ]
+  },
+  "wing68_n": {
+    "sha256": "5dd2880e7a14262de85660cb44642c92acdbaa750756ae253a4160932e650f71",
+    "bytes": 5592580,
+    "mip_levels": 12,
+    "mean_spar": [
+      127.48,
+      127.7,
+      254.92,
+      118.12
+    ],
+    "mean_membrane": [
+      128.31,
+      127.81,
+      254.78,
+      45.18
+    ]
+  }
+}

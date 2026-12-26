@@ -1,0 +1,362 @@
+{
+ "GPT_Body_Hair_Costume": [
+  "Niv00_silk",
+  11780,
+  11569,
+  10670,
+  10474,
+  null
+ ],
+ "Shoe | pumps and calves": [
+  "Niv00_pumps",
+  1086,
+  1082,
+  1316,
+  1314,
+  null
+ ],
+ "Horn.L": [
+  "Niv04_silk",
+  507,
+  527,
+  506,
+  506,
+  "ivory68"
+ ],
+ "Tail | scales": [
+  "Niv05_silk",
+  2518,
+  3426,
+  2978,
+  2978,
+  "tail68"
+ ],
+ "Horn.R": [
+  "Niv06_silk",
+  514,
+  537,
+  508,
+  508,
+  "ivory68"
+ ],
+ "Wing_R": [
+  "Niv09_silk",
+  1043,
+  1083,
+  1176,
+  1176,
+  "wing68"
+ ],
+ "Wing_L": [
+  "Niv11_silk",
+  1031,
+  1078,
+  1176,
+  1176,
+  "wing68"
+ ],
+ "Hand.R": [
+  "Niv13_jewel",
+  9402,
+  6666,
+  15752,
+  10280,
+  null
+ ],
+ "Hand.L": [
+  "Niv14_jewel",
+  8382,
+  5751,
+  13888,
+  8626,
+  null
+ ],
+ "Garter | fitted clasps.R": [
+  "Niv18_jewel",
+  2880,
+  1170,
+  4764,
+  1612,
+  null
+ ],
+ "Couture | rolled sleeve hem.L": [
+  "Niv34_jewel",
+  2043,
+  603,
+  3616,
+  1056,
+  null
+ ],
+ "Couture | rolled sleeve hem.R": [
+  "Niv35_jewel",
+  2070,
+  594,
+  3664,
+  1040,
+  null
+ ],
+ "Head and hair | connected shell": [
+  "Niv37_face",
+  16526,
+  16526,
+  16797,
+  16797,
+  null
+ ],
+ "Mouth | recess, tooth arc and tongue": [
+  "Niv38_face",
+  921,
+  936,
+  1272,
+  1272,
+  "rose68"
+ ],
+ "Mouth | vermilion border": [
+  "Niv39_face",
+  560,
+  560,
+  720,
+  720,
+  "rose68"
+ ],
+ "Blossom | Temple.L": [
+  "Niv40_braid",
+  3227,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Waist.L": [
+  "Niv41_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Waist.R": [
+  "Niv42_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Armlet.L": [
+  "Niv43_braid",
+  3229,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Armlet.R": [
+  "Niv44_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Pump.L": [
+  "Niv45_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Pump.R": [
+  "Niv46_braid",
+  3228,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Hem.L": [
+  "Niv47_braid",
+  3231,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Hem.R": [
+  "Niv48_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Apron": [
+  "Niv49_braid",
+  3228,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Side hem.R": [
+  "Niv50_braid",
+  3230,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Side hem.L": [
+  "Niv51_braid",
+  3227,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Blossom | Occipital": [
+  "Niv52_braid",
+  3237,
+  954,
+  5748,
+  1488,
+  null
+ ],
+ "Silver filaments | Fringe": [
+  "Niv53_locks",
+  1523,
+  767,
+  1680,
+  840,
+  null
+ ],
+ "Silver filaments | Temple": [
+  "Niv54_locks",
+  2197,
+  1114,
+  2856,
+  1428,
+  null
+ ],
+ "Silver filaments | Back": [
+  "Niv55_locks",
+  6322,
+  3071,
+  6384,
+  3192,
+  null
+ ],
+ "V48 | Crown fringe": [
+  "Niv56_locks",
+  6575,
+  1470,
+  7680,
+  1920,
+  "glint68"
+ ],
+ "V48 | Right framing locks": [
+  "Niv57_locks",
+  4380,
+  990,
+  5184,
+  1296,
+  "glint68"
+ ],
+ "V48 | Left framing locks": [
+  "Niv58_locks",
+  2450,
+  735,
+  3840,
+  960,
+  "glint68"
+ ],
+ "Shoe | Pearl satin.R": [
+  "Niv77_Satin_R",
+  5059,
+  2554,
+  9424,
+  4644,
+  null
+ ],
+ "Shoe | Pearl satin.L": [
+  "Niv77_Satin_L",
+  5059,
+  2554,
+  9424,
+  4644,
+  null
+ ],
+ "417 | Piping • cascade.L": [
+  "Niv81_bridal",
+  1683,
+  748,
+  2976,
+  1116,
+  null
+ ],
+ "417 | Piping • cascade.R": [
+  "Niv82_bridal",
+  2063,
+  876,
+  3424,
+  1284,
+  null
+ ],
+ "417 | Piping • train": [
+  "Niv83_bridal",
+  3367,
+  1476,
+  5856,
+  2196,
+  null
+ ],
+ "418 | Silk trim • Shoe | ankle jewelry.R": [
+  "Niv84_bridal",
+  4347,
+  1593,
+  5392,
+  1554,
+  "tassel68"
+ ],
+ "418 | Silk trim • Temple | knot and pendant.L": [
+  "Niv85_bridal",
+  2171,
+  793,
+  2696,
+  777,
+  "tassel68"
+ ],
+ "418 | Silk trim • Waist | left knot and lariat": [
+  "Niv86_bridal",
+  13318,
+  4816,
+  16528,
+  4718,
+  "tassel68"
+ ],
+ "418 | Silk trim • Waist | right knot and drops": [
+  "Niv87_bridal",
+  4344,
+  1588,
+  5392,
+  1554,
+  "tassel68"
+ ],
+ "418 | Waist • chased bezels and crystal drops": [
+  "Niv90_bridal",
+  5736,
+  4515,
+  6024,
+  2952,
+  null
+ ],
+ "418 | Waist • interlocked oval links": [
+  "Niv91_bridal",
+  3360,
+  1365,
+  6720,
+  2016,
+  null
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "mesh": "Niv05_silk",
+  "triangles": 2978,
+  "welded_points": 1499,
+  "smooth_faces": 387,
+  "patterned_faces": 2591,
+  "rasterized_centres": 2583,
+  "half_uv_fixes": 40,
+  "min_oriented_double_area": 2.98023223876953e-08,
+  "coverage": 0.7920893430709839,
+  "dds": {
+    "tail68": {
+      "bytes": 11184996,
+      "mips": 13,
+      "sha256": "0147c8e19e5d35321125a594813860dc4da9d6ee1f01db912d27b36b7d6147b7",
+      "mean": [
+        213.15,
+        206.21,
+        220.44,
+        254.95
+      ],
+      "percentiles": [
+        [
+          186.0,
+          176.0,
+          201.85,
+          254.0
+        ],
+        [
+          233.0,
+          230.0,
+          230.0,
+          255.0
+        ]
+      ]
+    },
+    "tail68_n": {
+      "bytes": 11184996,
+      "mips": 13,
+      "sha256": "aa77fc35482bfcef35e3305b70d712c76e059ccc7d9f5110c10433df5650facd",
+      "mean": [
+        128.17,
+        128.25,
+        254.33,
+        102.32
+      ],
+      "percentiles": [
+        [
+          120.0,
+          115.0,
+          252.0,
+          78.0
+        ],
+        [
+          137.0,
+          135.0,
+          255.0,
+          134.0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "profile": "Nivea01Test",
+  "active": "NiveaFollower_SE_0.3.0_R1_Lite_Art68_NFF_EN_ZH_TEST",
+  "disabled": "NiveaFollower_SE_0.3.0_R1_Lite_NFF_EN_ZH_TEST",
+  "files": 1339,
+  "protected_config_files": 20,
+  "plugin_order_unchanged": true,
+  "rollback_simulated": true,
+  "before": "9411567432b810445e6b767ed48550215a051329f246d312bbb59b06b7062dc8",
+  "after": "bc7dc6ca5fb52bc9a64fab5f51d4a40bf8aba31d57e2d377543b8cce33c9cddf",
+  "nif": "ce34ad05f1becf774a33b72b0b34043b49b6b91cd3bd554016de0605b8c57383",
+  "game_started": false
+}
