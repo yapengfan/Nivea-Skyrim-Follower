@@ -1,0 +1,26 @@
+{
+  "total": 436,
+  "tests": {
+    "qa/regression.py": 246,
+    "qa/check_d2.py": 11,
+    "tests/event_bus.py": 8,
+    "qa/scenes.py": 90,
+    "tests/story.py": 14,
+    "tests/s8scenes.py": 26,
+    "tests/n8native.py": 10,
+    "tests/journey.py": 4,
+    "tests/sites9.py": 16,
+    "tests/private9.py": 11
+  },
+  "controller": "892fb8203e42dcb015f374bd62081cf6f6957c4c1ede8b68a3094c666799f5dc",
+  "package": "80b7725bdca8bd2854af275540436c6de5e3f613c015f56e6bcdc1b6d6e61b1a",
+  "lab": "c14abc2c68e769eff9bd120f8ccc10a287ef265e35c7b0f0f244ebce297af926",
+  "esp": "6afdf435d7ffb0737c240d63449e392d56e99a85d3fc903b5358bfb67bcff3f4",
+  "preview": "391a2b016abb3b27673144777240e9c368a833a954b0e6ae68e3162ad039bbc4",
+  "normal_paths": 28,
+  "interrupted_paths": 28,
+  "unique_lines": 55,
+  "game": false,
+  "save": false,
+  "scope": "Offline PEX subset interpreter with controlled engine facts. D1 editorial tests and D1/D2 old QA overlays are part of regression only. Sound and browser reports checked against artifacts."
+}

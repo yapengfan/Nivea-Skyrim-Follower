@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "sha256": "8d63675551601c3babf9b8f318048ca4c305a548bdb5d48d9e4751c7e22fcfdd",
+  "esp": "c97ae2d0d8a071da1114a64c34e62d094f3c813a690b603ad653b421c9a55aee",
+  "controller": "fd620f153ec1988f4c53a3363de73ae98134ad6f803fd53ea30bbd33a93c46ef",
+  "files": 1327,
+  "types": {
+    ".esp": 1,
+    ".seq": 1,
+    ".pex": 575,
+    ".fuz": 733,
+    ".nif": 1,
+    ".dds": 16
+  },
+  "base_unchanged": 1198,
+  "identical_records": 1406,
+  "added_records": {
+    "QUST": 1,
+    "INFO": 356,
+    "MESG": 53,
+    "BOOK": 1,
+    "GLOB": 2,
+    "DLBR": 5,
+    "DIAL": 130
+  },
+  "records": 1954,
+  "base_sha": "80b7725bdca8bd2854af275540436c6de5e3f613c015f56e6bcdc1b6d6e61b1a",
+  "installed": 125,
+  "total_responses": 712,
+  "nodes": 51,
+  "stages": 42,
+  "routes": {
+    "P": 34,
+    "I": 36,
+    "F": 1
+  },
+  "base_variables": 583,
+  "current_variables": 616,
+  "sku": "0.3.0-r1-lite",
+  "caption_count": 11,
+  "pages": 18,
+  "unbound": [
+    "NV_R01_STILL"
+  ],
+  "qa_only": "f0b26381854cb82d8dbac8bf1653bc9de310927ba4741a005893a2916beec00c",
+  "game": false
+}

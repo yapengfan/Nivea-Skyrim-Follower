@@ -1,0 +1,1 @@
+Scriptname ResourceObjectSawMillScript extends ResourceObjectScript

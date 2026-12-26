@@ -1,0 +1,25 @@
+{
+  "control_sha256": "c97ae2d0d8a071da1114a64c34e62d094f3c813a690b603ad653b421c9a55aee",
+  "mutations": 19,
+  "expected_rejections": {
+    "legacy_record": "FAIL T9 0.2.9 record or parent changed 01004101",
+    "starts_on_load": "FAIL Q30 background journal isolation",
+    "no_completion": "FAIL Q30 unexpected stage side effect 210",
+    "bad_destination": "FAIL Q30 objective text 156",
+    "wrong_target_alias": "FAIL Q30 navigation target 14",
+    "wrong_inn_cell": "FAIL Q30 navigation inn condition 14",
+    "reserved_coast_alias": "FAIL Q30 navigation alias identity or flags 3",
+    "wrong_inn_reference": "FAIL Q30 navigation reference 0",
+    "unreadable_proof": "FAIL Q30 inventory proof",
+    "wrong_model": "FAIL Q30 inventory proof",
+    "one_caption_speaker": "FAIL Q30 message 6201 / Caption",
+    "notification_instead_of_prompt": "FAIL Q30 message 630A / Cue",
+    "wrong_archive_button": "FAIL Q30 message 6401 / Archive",
+    "wrong_subtitle": "FAIL Q30 dialogue 007001:NiveaFollower.esp subtitle",
+    "lost_continuation": "FAIL Q30 dialogue 007001:NiveaFollower.esp id/flags/prompt/PNAM",
+    "wrong_first_link": "FAIL Q30 dialogue 0070C9:NiveaFollower.esp continuation",
+    "wrong_gate": "FAIL T9 0070C9:NiveaFollower.esp CTDA[17] GetGlobalValue",
+    "wrong_shared_silence": "FAIL Q30 dialogue 0070C9:NiveaFollower.esp shared pause",
+    "wrong_fragment": "FAIL Q30 dialogue 007001:NiveaFollower.esp VMAD NivQ30Speech.Fragment_2"
+  }
+}

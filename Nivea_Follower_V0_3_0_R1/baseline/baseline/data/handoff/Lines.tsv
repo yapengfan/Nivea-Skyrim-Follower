@@ -1,0 +1,101 @@
+﻿LineID	GroupID	Chapter	Title	ResponseZH	VoiceEN	DeliveryZH	Repeat
+NV_R01_RETELL	NV_R01_PAGE	01 说出口	那个“一直”	嗯。我想好了，往后碰上什么好玩的，都先讲给你听。	Mm. I've decided you get to hear all the good stories first.	像是早就定好了	ONCE
+NV_R01_REREAD	NV_R01_PAGE	01 说出口	那个“一直”	我昨晚翻回去数了数，那一页写了七个“我们”。	I went back and counted last night. I wrote “we” seven times on one page.	边想边数，最后笑出来	ONCE
+NV_R01_WAIT	NV_R01_PAGE	01 说出口	那个“一直”	……你等一下，我得问清楚，免得我今晚一个人白高兴。	…Hang on. Let me make sure I've got this right before I spend all night grinning to myself.	先笑，停一下，当真了	ONCE
+NV_R01_SAY	NV_R01_PAGE	01 说出口	那个“一直”	我喜欢你。你说的那个一直，和我想的是一回事吗？	I like you. When you say “always”… do you mean it the way I hope you do?	平常音量。喜欢你说清楚，后半句才犹豫	ONCE
+NV_R01_FIRE	NV_R01_HEARTH	01 说出口	没写进游记的话	陪我坐会儿吧。有句话我在路上练了好几遍，一见你就忘。	Sit with me a minute? I practised this all the way here. Then I saw you and forgot the lot.	半开玩笑，心里紧张	ONCE
+NV_R01_PLAIN	NV_R01_HEARTH	01 说出口	没写进游记的话	我喜欢你。……哎，原来就这一句。路上我到底在练什么呀。	I like you. …Oh. That was it. What on earth was I practising all that way?	先说清楚，后半句笑自己	ONCE
+NV_R01_CLOSE	NV_R01_REPLY	01 说出口	往这边坐一点	……那你坐那么远干嘛？	…Then why are you sitting all the way over there?	忍不住笑，尾音上扬	ONCE
+NV_R01_GLAD	NV_R01_REPLY	01 说出口	往这边坐一点	真的啊？我刚想好要是你说不喜欢，我就去外头走两圈。现在也想去。跟你一起。	Really? I was going to take a walk if you said no. I still fancy a walk. With you.	松一口气，稍快	ONCE
+NV_R01_THINK	NV_R01_REPLY	01 说出口	往这边坐一点	好。等你想说了再来找我。今晚还坐这儿吗？	All right. Tell me when you're ready. Shall we stay here a little longer?	温和，给对方留时间	ONCE
+NV_R01_LATER	NV_R01_REPLY	01 说出口	往这边坐一点	嗯，我在听。你慢慢说。	Mm. I'm listening. Take your time.	声音放轻	ONCE
+NV_R01_FRIEND	NV_R01_REPLY	01 说出口	往这边坐一点	嗯。让我缓一小会儿。……明早咱们还一起出发，好吗？	All right. Give me a minute. …We're still setting off together in the morning, aren't we?	有一点失落，不求安慰	ONCE
+NV_R01_FRIENDDAY	NV_R01_REPLY	01 说出口	往这边坐一点	嗯，我明白了。咱俩还是朋友。对了，走之前提醒我装水。	I understand. We're still friends. Oh, remind me to fill my waterskin before we go.	平静，接回日常	ONCE
+NV_R01_YESLATE	NV_R01_REPLY	01 说出口	往这边坐一点	来之前我一直在想，千万别抢你的话。……好了，现在能抱抱你了吗？	I kept telling myself to let you finish. …There. Can I give you a hug now?	一口气讲完，笑	ONCE
+NV_R01_AM	NV_R01_FIRST	02 在一起	第二天早上	早。……你等一下啊，我有点不习惯。昨天想说的话，今天可以直接说了。	Morning. …Give me a moment. All those things I wanted to say yesterday, I can just say now.	刚睡醒，还有点不敢相信	ONCE
+NV_R01_AMASK	NV_R01_FIRST	02 在一起	第二天早上	我想你了。明明才睡醒。是不是有点傻？	I missed you. I've only just woken up. A bit silly, isn't it?	小声，有点想笑	ONCE
+NV_R01_AMFIRST	NV_R01_FIRST	02 在一起	第二天早上	哎呀，我想说的就是这句。你让我也说一遍。早啊，亲爱的。	Oh, that was my line. Let me have a go. Good morning, love.	装作遗憾，带笑	ONCE
+NV_R01_MISS	NV_R01_FIRST	02 在一起	第二天早上	我刚才一直在想，该跟你说点什么。算了。让我好好看看你。	I was trying to think of the perfect thing to say. Oh, forget it. Let me have a good look at you.	稍微有点喘	ONCE
+NV_R01_PLAN	NV_R01_DATE	02 在一起	空出一个下午	我想跟你单独出去一趟。东西都别卖，也别替人送信。就咱俩逛逛。	I'd like to go somewhere with you. No selling things, no delivering letters. Just the two of us.	有点认真，像有事要交代	ONCE
+NV_R01_RIVER	NV_R01_DATE	02 在一起	空出一个下午	好，我想找块扁石头。上回我扔出去，扑通一声，底下那条鱼都吓了一跳。	Good. I need a flat stone. The last one made such a splash I startled a fish.	说完自己乐	ON_REQUEST
+NV_R01_MARKET	NV_R01_DATE	02 在一起	空出一个下午	那你负责看路。我逛摊子老撞人。	You'll have to watch where we're going. I keep bumping into people at market stalls.	坦然	ON_REQUEST
+NV_R01_INN	NV_R01_DATE	02 在一起	空出一个下午	也好。你挑地方，找张不用跟人拼的桌子。	That sounds nice. You pick the inn. Let's find a table we can have to ourselves.	随意	ON_REQUEST
+NV_R01_SWAP	NV_R01_DATE	02 在一起	空出一个下午	行啊。难得有空，咱俩商量着来。	Of course. We've got time. Let's pick somewhere else.	好商量	ON_REQUEST
+NV_R01_AT_RIVER	NV_R01_SKIP	02 在一起	鱼不算	你说，要是石头弹两下，鱼吓得跳了一下，能算三下吗？	If the stone skips twice and a fish jumps, do I get to count that as three?	一本正经地讨价还价	ON_REQUEST
+NV_R01_RIVER_A	NV_R01_SKIP	02 在一起	鱼不算	好。它要是赢了，你请它吃什么？	Right. If the fish wins, what are you buying it for supper?	顺着说	ONCE
+NV_R01_RIVER_B	NV_R01_SKIP	02 在一起	鱼不算	那倒也是。省得还得给鱼分一半的赏钱。	Fair enough. Saves me splitting the prize money with a fish.	装作大方	ONCE
+NV_R01_AT_MARKET	NV_R01_STALL	02 在一起	只逛不买	刚说好什么来着？我看见苹果就给忘了。	What did we just agree to? I saw those apples and it went straight out of my head.	假装回忆	ON_REQUEST
+NV_R01_MARKET_A	NV_R01_STALL	02 在一起	只逛不买	行。那你走慢点儿。我再闻一会儿。	All right. Walk a little slower, then. Let me enjoy the smell.	不死心	ONCE
+NV_R01_MARKET_B	NV_R01_STALL	02 在一起	只逛不买	我就知道带你来有用。小一点的那个更红，我要那个。	I knew I was right to bring you. That little one's redder. That's mine.	开心，像已经挑好了	ONCE
+NV_R01_AT_INN	NV_R01_TABLE	02 在一起	那只空杯子	帮我个忙。你跟我说说话，我一紧张就老转这个杯子。	Talk to me, will you? I keep turning this cup round and round when I'm nervous.	请人救场	ON_REQUEST
+NV_R01_INN_A	NV_R01_TABLE	02 在一起	那只空杯子	我头一回这么费心思挑衣服，挑完穿的还是平常那身。你说呢？	I spent ages deciding what to wear and still ended up in my usual things. What do you think?	无奈里带着笑	ONCE
+NV_R01_INN_B	NV_R01_TABLE	02 在一起	那只空杯子	好。一会儿人家问起来，你可得帮我想个说法。	Here. If anyone asks what we're doing, you're explaining.	顿时松口气	ONCE
+NV_R01_WALK	NV_R01_LOVE	02 在一起	回去那段路	你知道我最喜欢这趟约会的哪一段吗？玩够了，还能跟你一块儿回去。	Know what I liked best about our day out? When it was over, I still got to walk back with you.	走得很慢，很满足	ONCE
+NV_R01_LOVEYOU	NV_R01_LOVE	02 在一起	回去那段路	我也爱你。……好喜欢听你这么说。	I love you too. …I do love hearing you say that.	直接回答，后面轻一点	ONCE
+NV_R01_LOVEFIRST	NV_R01_LOVE	02 在一起	回去那段路	那咱们慢慢走。还有，趁我现在还敢说……我爱你。	Let's take our time, then. And before I lose my nerve… I love you.	前面很轻松，最后停下来	ONCE
+NV_R01_PROPOSE	NV_R01_ASK	03 要不要结婚	练好的那一大段	我本来打算先说一大段的。……算了。你愿意跟我结婚吗？	I had a whole speech ready. …Oh, never mind. Will you marry me?	放慢一点，问得很认真	ONCE
+NV_R01_PROYES	NV_R01_ASK	03 要不要结婚	练好的那一大段	嗯？……嗯！你先别走，我得把你刚才答应我的样子记住。	Oh. …Oh! Stay right there. I want to remember just how you looked when you said yes.	听懂后笑出声	ONCE
+NV_R01_MYASK	NV_R01_ASK	03 要不要结婚	练好的那一大段	我愿意。哎，等一下。我也要问你一遍。你愿意跟我结婚吗？	Yes. Hang on, I want to ask you too. Will you marry me?	脱口而出，再很认真地问	ONCE
+NV_R01_SAME	NV_R01_ASK	03 要不要结婚	练好的那一大段	好啦，这回谁也不用羡慕谁了。咱俩都被喜欢的人求过婚了。	There. No one's missing out. We both got asked by the person we love.	悄悄得意	ONCE
+NV_R01_NOTYET	NV_R01_ASK	03 要不要结婚	练好的那一大段	那就再等等。下次想聊这事的时候，你先开口，好不好？	Let's wait, then. When you're ready to talk about it, will you bring it up?	轻声商量	ONCE
+NV_R01_ASIS	NV_R01_ASK	03 要不要结婚	练好的那一大段	好啊。我喜欢咱俩现在这样。明天有空吗？还想约你出去。	All right. I like what we have. Are you free tomorrow? I'd love another day out with you.	接回日常，不追问	ONCE
+NV_R01_REASK	NV_R01_ASK	03 要不要结婚	练好的那一大段	愿意。……哎，让我从头再听一遍，刚才光顾着高兴了。	Yes! …Can I hear the question again? I was too busy being happy.	立刻答应	ON_REQUEST
+NV_R01_PLANW	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	那咱们去裂谷城吧。得先去玛拉神殿问问。我还真不知道该从哪儿忙起。	Let's go to Riften, then. We'll ask at the Temple of Mara. I haven't a clue where to start.	已经开始盘算	ON_REQUEST
+NV_R01_BREAK	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	好。那就先把婚事放一放。咱俩的事，咱俩慢慢商量。	All right. We'll put the wedding on hold. We have time to talk it through.	平静	ON_REQUEST
+NV_R01_LATE	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	我等了挺久的。下次要是赶不上，咱们就早点改日子，好吗？	I waited quite a while. Next time, if we can't make it, let's change the date early. All right?	有一点委屈，语速正常	ON_REQUEST
+NV_R01_CANCEL	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	我有点难过。先别急着再定日子，咱们找个地方坐坐吧。	I'm a bit hurt. Let's sit down somewhere before we talk about another date.	直说，不讥讽	ON_REQUEST
+NV_R01_TRY	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	嗯，这回咱们一块儿去问。	All right. Let's go and ask together this time.	安静，已经商量好	ON_REQUEST
+NV_R01_CHECK	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	你是想把婚事先放一放吗？	Would you like to put the wedding on hold?	确认，不抢话	ON_REQUEST
+NV_R01_KEEP	NV_R01_TEMPLE	03 要不要结婚	去裂谷城	好，听你的。有什么不放心的，记得跟我说。	All right. If anything's worrying you, tell me, won't you?	轻声	ON_REQUEST
+NV_R01_VOW	NV_R01_VOW	04 婚礼以后	礼成以后	婚礼上有那么多人，我有句话没好意思说。你把耳朵凑过来一点。	There was something I couldn't say with all those people there. Come a little closer.	压低声音，像说秘密	ONCE
+NV_R01_WIFE	NV_R01_VOW	04 婚礼以后	礼成以后	我是你妻子了。……我就是想听听，自己说出来是什么样。	I'm your wife. …I just wanted to hear what it sounded like when I said it.	前半句郑重，后半句笑	ONCE
+NV_R01_MARRY	NV_R01_VOW	04 婚礼以后	礼成以后	我愿意。你要是还想听，回去这一路我都能说给你听。	I do. If you'd like to hear it again, I can keep saying it all the way back.	很认真地配合	ONCE
+NV_R01_PROMISE	NV_R01_VOW	04 婚礼以后	礼成以后	我想跟你约好一件事。以后就算吵架，谁要是想和好了，能不能直接开口？	Can we promise each other something? If we quarrel, can we just say when we're ready to make up?	想了很久，稍稍认真	ONCE
+NV_R01_SORRY	NV_R01_VOW	04 婚礼以后	礼成以后	好。那我要是只顾着嘴硬，你就问我一句，想不想抱一下。	All right. If I'm being stubborn, ask me if I'd like a hug.	说到嘴硬时有点不好意思	ONCE
+NV_R01_SOUP	NV_R01_VOW	04 婚礼以后	礼成以后	那就说“汤快凉了”。……不行，我是真会把汤放凉的。还是直说吧。	We could say, “The soup's getting cold.” …No, I do let soup go cold. Let's just say it.	琢磨一下，被自己的主意逗笑	ONCE
+NV_R01_ENDB	NV_R01_END	04 婚礼以后	翻到新的一页	今天就写了一行。“我们结婚了。”……你说以后一直写“我们”的，我记着呢。	Just one line today. “We got married.” …You said to keep writing “we.” I remembered.	把那行字读得很慢，轻笑	ONCE
+NV_R01_ENDA	NV_R01_END	04 婚礼以后	翻到新的一页	今天写的是咱俩结婚的事。你明明从头到尾都在，我还是想从头给你讲一遍。	I wrote about our wedding. You were there for the whole thing, and I still want to tell you all about it.	很自然，低声笑	ONCE
+NV_R01_ENDN	NV_R01_END	04 婚礼以后	翻到新的一页	写到咱们结婚那天了。你先别看。我想听你讲一遍，咱俩记的是不是同一件事。	I'm up to our wedding day. Don't look yet. Tell me your version. I wonder if we remember the same bits.	坦白一个小秘密	ONCE
+NV_R01_BOOKEDLINE	NV_R01_BOOKEDLINE	03 要不要结婚	只看你	我刚想问你，等会儿我该看哪儿。想了想，看你就行了。	I was about to ask where I'm supposed to look. Then I thought, I'll just look at you.	明明紧张，故作轻松	ON_REQUEST
+NV_R01_NAME	NV_R01_NAME	05 恋人的小事	试着叫一声	我有时候想换个叫法，又怕你一听就笑。要不要试一下？	Sometimes I want to call you something else, but I'm sure you'd laugh. Can I try it?	压不住笑	ONCE
+NV_R01_NAME_A	NV_R01_NAME	05 恋人的小事	试着叫一声	亲爱的。……哎，你答应得倒挺快。	Love. …Oh, you're quick to answer to that.	温柔地试一下	ONCE
+NV_R01_NAME_B	NV_R01_NAME	05 恋人的小事	试着叫一声	欸。……对，就是这么叫的。你一听就回头。	Hey. …Yes, just like that. You always turn round.	逗一下，正常称呼	ONCE
+NV_R01_NAMEON	NV_R01_NAMEON	05 恋人的小事	以后就这么叫	好啊，亲爱的。这回可不许笑我了。	All right, love. No laughing at me this time.	故作严肃	ON_REQUEST
+NV_R01_NAMEOFF	NV_R01_NAMEOFF	05 恋人的小事	照平常叫	好，那就照以前那么叫你。	Of course. I'll go back to the way I used to say it.	轻松答应	ON_REQUEST
+NV_R01_ILOVE	NV_R01_ILOVE	05 恋人的小事	顺口一说	我也爱你。	I love you too.	直接回答，不拖长	ON_REQUEST
+NV_R01_KISS	NV_R01_KISS	05 恋人的小事	等一下再走	我想亲你一下。可以吗？	I'd like to kiss you. May I?	很自然地问	ONCE
+NV_R01_KISS_A	NV_R01_KISS	05 恋人的小事	等一下再走	那你低一点儿。小心我的角。	Lean in a little, then. Mind my horns.	先笑，后半句很轻	ONCE
+NV_R01_KISS_B	NV_R01_KISS	05 恋人的小事	等一下再走	嗯。把手给我，咱们走。	Mm. Give me your hand. Let's go.	轻松接住	ONCE
+NV_R01_RIDE	NV_R01_RIDE	05 恋人的小事	谁带路	咱俩下回出门，能不能让我带一次路？	Can I lead the way next time we go out?	认真争取	ONCE
+NV_R01_RIDE_A	NV_R01_RIDE	05 恋人的小事	谁带路	不知道啊。我又没说去哪儿。	No. I haven't picked a destination yet.	理直气壮	ONCE
+NV_R01_RIDE_B	NV_R01_RIDE	05 恋人的小事	谁带路	想找个咱俩都没去过的小地方。要是不好玩，回来只许怪我一半。	Somewhere neither of us has been. If it's dull, I only take half the blame.	兴致很高	ONCE
+NV_R01_READ	NV_R01_READ	05 恋人的小事	刚才读到哪儿了	刚刚有一页我看了三遍，还是不知道讲了什么。	I just read the same page three times. I still have no idea what it said.	向玩家坦白	ONCE
+NV_R01_READ_A	NV_R01_READ	05 恋人的小事	刚才读到哪儿了	就是因为光顾着看你了呀。	That's the trouble. I've been looking at you.	大方承认	ONCE
+NV_R01_READ_B	NV_R01_READ	05 恋人的小事	刚才读到哪儿了	从这儿开始。念慢点啊，我喜欢听你说话。	Start here. Take your time. I like the sound of your voice.	舒服地靠好	ONCE
+NV_R01_RIVERBACK	NV_R01_RIVERBACK	05 恋人的小事	三下	刚才水面上跳了一下。算我的啊，我们一队的。	Something just jumped. That counts for me. Same team, remember?	抓住机会耍赖	ONCE
+NV_R01_APPLE	NV_R01_APPLE	05 恋人的小事	闻一会儿	我今天带钱了。你要是还想陪我站这儿闻，也行。	I've brought some coin today. We can still stand here and sniff if you like.	揶揄	ONCE
+NV_R01_CUP	NV_R01_CUP	05 恋人的小事	手忙脚乱	这回咱俩能不能至少留一只杯子喝水用？	Could we leave at least one cup for drinking out of this time?	低声打趣	ONCE
+NV_R01_RAIN	NV_R01_RAIN	05 恋人的小事	比上回暖和	手还凉吗？……我知道不凉。我就是想牵一会儿。	Are your hands still cold? …I know they're not. I just wanted to hold one.	承认得很快	ONCE
+NV_R01_STEP	NV_R01_STEP	05 恋人的小事	故意走乱了	我先乱的，我请。……对，我故意的。想跟你单独吃顿饭。	I broke step first. Supper's on me. …Yes, on purpose. I wanted a meal with just you.	故作坦白	ONCE
+NV_R01_MEET	NV_R01_MEET	06 婚后的日常	假装头一回见面	咱俩装作不认识好不好？我想试试能不能跟你搭上话。	Shall we pretend we've never met? I want to see if I can get you talking to me.	突然有个好主意	ONCE
+NV_R01_MEET_A	NV_R01_MEET	06 婚后的日常	假装头一回见面	有人，我在等我爱人。……哎呀，我怎么顺嘴就说出来了。	Yes, I'm saving it for my sweetheart. …Oh, that just slipped out.	脱口而出，自己先笑	ONCE
+NV_R01_MEET_B	NV_R01_MEET	06 婚后的日常	假装头一回见面	晚上好，你……唉，你别这么笑。我一看你就想起咱俩结婚那天了。	Good evening. I… Oh, don't smile like that. All I can think of is our wedding day.	故作生疏，笑场	ONCE
+NV_R01_BORROW	NV_R01_BORROW	06 婚后的日常	能借我一会儿吗	你忙完了？能借我一会儿吗？	All done? Can I borrow you for a minute?	像有正事要商量	ONCE
+NV_R01_BORROW_A	NV_R01_BORROW	06 婚后的日常	能借我一会儿吗	没东西要修。我想亲你一下，刚才怕你手一抖。	Nothing. I wanted to give you a kiss. I was afraid I'd make your hand slip.	一本正经	ONCE
+NV_R01_BORROW_B	NV_R01_BORROW	06 婚后的日常	能借我一会儿吗	那借到吃晚饭吧。吃完我再问你一回。	Until supper, then. I'll ask again afterwards.	想了一下	ONCE
+NV_R01_LETTER	NV_R01_LETTER	06 婚后的日常	家信里怎么写	我在给家里写信。成亲的事儿写第一行，还是留到最后吓他们一跳？	I'm writing home. Should I put the wedding on the first line, or save the surprise for the end?	兴致勃勃	ONCE
+NV_R01_LETTER_A	NV_R01_LETTER	06 婚后的日常	家信里怎么写	嗯。要不我娘看完最后一行，又得从头读一遍。	Mm. Otherwise Mum will get to the end and have to read the whole thing again.	笑	ONCE
+NV_R01_LETTER_B	NV_R01_LETTER	06 婚后的日常	家信里怎么写	那我先写你问好。最后落款，咱俩的名字就写一块儿。	I'll give them your love first. Then I'll sign both our names together at the end.	认真谋划	ONCE
+NV_R01_SHELF	NV_R01_SHELF	06 婚后的日常	给我留一层	这层能全留给我吗？我想把半路上捡的那些书搁一块儿。	Could I have this whole shelf? I want to keep the books I found on the road together.	在心里比量位置	ONCE
+NV_R01_SHELF_A	NV_R01_SHELF	06 婚后的日常	给我留一层	你这么一问……旁边那层你有用吗？	Now that you mention it… are you using the next one?	犹豫了一小下	ONCE
+NV_R01_SHELF_B	NV_R01_SHELF	06 婚后的日常	给我留一层	搁我这层吧。还回来之前给我看看，我想知道你最近在读什么。	On my shelf. Show me before you put it back, though. I like seeing what you've been reading.	有点好奇	ONCE
+NV_R01_BLANKET	NV_R01_BLANKET	06 婚后的日常	被子	我昨晚弄明白了。被子是我卷走的。可你干嘛连我一块儿往回拽啊？	I worked it out last night. I do steal the blankets. Did you have to drag me back with them?	像弄明白了一桩案子	ONCE
+NV_R01_POT	NV_R01_POT	06 婚后的日常	汤快凉了	汤快凉了。……哎，今天真的是汤快凉了。咱俩又没吵架。	The soup's getting cold. …No, I mean the soup. We haven't even had a row.	先招呼，想起了暗号	ONCE
+NV_R01_HUG	NV_R01_HUG	06 婚后的日常	今天也想要	咱俩说好的那个抱抱，没吵架的时候也能要吧？	That hug we talked about… can I ask for one even when we haven't quarrelled?	像在商量一件划算的事	ONCE
+NV_R01_INK	NV_R01_INK	06 婚后的日常	抄错了	我昨天抄书，抄到一半想起你了。再一看，给人家多抄了个“亲爱的”。	I was copying a book yesterday and started thinking about you. Somehow I slipped a “darling” in there.	先笑起来	ONCE
+NV_R01_RING	NV_R01_RING	06 婚后的日常	再戴一遍	头一回摘戒指洗手，洗完戴上，又摘了又戴。就想多看一眼。	After I washed my hands, I put my ring back on. Then I took it off and did it again, just to see.	悄悄告诉你	ONCE
+NV_R01_LOVEWALK	NV_R01_LOVEWALK	06 婚后的日常	想起来就说	哎，亲爱的。我爱你。……嗯，接着走吧，我就想说这个。	Hey, love. I love you. …Go on, then. That's all I wanted to say.	自然随口，不等回答	RARE
+NV_R01_IDO	NV_R01_RITE	03 要不要结婚	当着大家的面	我愿意。往后不管日子好过还是难过，我都想跟你一起过。	I do. I want to share the easy days with you, and the hard ones too.	当众答得清楚坚定，不喊	NATIVE
+NV_R01_WHERE	NV_R01_HOUSE	04 婚礼以后	家安在哪儿	你说，咱们把家安在哪儿？我想听听你的主意。	Where shall we make our home? I'd like to hear what you have in mind.	像是真的在跟玩家商量	NATIVE
+NV_R01_MOVE	NV_R01_HOUSE	04 婚礼以后	家安在哪儿	好，咱们就住那儿。真想快点儿过去看看。	All right, that sounds lovely. I can hardly wait to move in.	期待回家	NATIVE
+NV_R01_STILL	NV_R01_HOUSE	04 婚礼以后	家安在哪儿	那咱们再想想。也不急着今天就定。	Let's think it over, then. We don't have to decide today.	轻松	NATIVE

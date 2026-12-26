@@ -1,0 +1,30 @@
+{
+  "reference": "V0.2.9",
+  "legacyResponses": [
+    39,
+    174,
+    220,
+    99,
+    55
+  ],
+  "regression": 436,
+  "baselineFilesMatched": 1200,
+  "inputsMatched": true,
+  "priorDist": {
+    "NiveaFollower_SE_0.2.9_Talks_NFF_EN_ZH_TEST_Full.zip": "80b7725bdca8bd2854af275540436c6de5e3f613c015f56e6bcdc1b6d6e61b1a",
+    "Nivea_Talks_029_Audition.html": "391a2b016abb3b27673144777240e9c368a833a954b0e6ae68e3162ad039bbc4",
+    "NiveaFollower_SE_0.2.9_Talks_QA_ONLY.zip": "c14abc2c68e769eff9bd120f8ccc10a287ef265e35c7b0f0f244ebce297af926",
+    "NiveaFollower_SE_0.2.9_Talks_Source.zip": "d8562be97cbc2c3b9db44d02f4321f7dfd7cbfb8f2c610e6a230a0fcd3774ff8"
+  },
+  "profile": "Nivea01Test",
+  "active": [
+    "NiveaFollower_SE_0.2.9_Talks_NFF_EN_ZH_TEST"
+  ],
+  "unchangedSince029": {
+    "modlist.txt": "de802e0073dc4e242bf05e110928e2bf9607a31162eb63bb7864d536f9e675bc",
+    "plugins.txt": "d6439c5e5c80ced1ade32f67c6a5a515dcefc97b796b0bd165233a730d3d5605",
+    "loadorder.txt": "4346ff1ac5284a1d29b0e0c594056a201aef321c57d4efadbbce9d7f624dd029"
+  },
+  "installed030": false,
+  "saveAccess": false
+}

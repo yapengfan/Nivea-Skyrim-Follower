@@ -1,0 +1,22 @@
+# Keep the original CRLF exports byte-identical to the voice library ZIP.
+voice/*.tsv -text whitespace=cr-at-eol
+# Retain the bytes hashed in contracts.json.
+interfaces/*.psc -text whitespace=cr-at-eol
+docs/*.csv -text whitespace=cr-at-eol
+files.sha256 -text
+r1.sha256 -text
+data/handoff/* -text whitespace=cr-at-eol
+data/review/* -text whitespace=cr-at-eol
+data/qa/* -text whitespace=cr-at-eol
+r1/interfaces/*.psc -text whitespace=cr-at-eol
+# Preserve exported empty TSV cells, intentional Markdown line breaks and pinned input bytes.
+data/**/*.tsv -text whitespace=cr-at-eol,-blank-at-eol
+data/review/*.md -text whitespace=cr-at-eol,-blank-at-eol
+r1/voice/*.tsv -text whitespace=cr-at-eol,-blank-at-eol
+d2/*.psc -text whitespace=cr-at-eol,-blank-at-eof
+# Historical files are input to hash checks and retain the original exported bytes.
+baseline/** -text whitespace=cr-at-eol
+baseline/**/*.tsv -text whitespace=cr-at-eol,-blank-at-eol
+baseline/data/review/*.md -text whitespace=cr-at-eol,-blank-at-eol
+r1/scripts/** -text whitespace=cr-at-eol
+qa/mutagen.txt -text whitespace=cr-at-eol,-blank-at-eol

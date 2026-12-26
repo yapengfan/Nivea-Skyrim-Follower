@@ -1,0 +1,1 @@
+Scriptname defaultDweGearScript extends objectReference

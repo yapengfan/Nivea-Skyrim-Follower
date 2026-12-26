@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "source": "17f577fa725c8a57cf433ed66bb254d17aea04b975f122982c421d29c6226835",
+  "files": 1019,
+  "independent": {
+    "NiveaFollower_SE_0.3.0_R1_Lite_NFF_EN_ZH_TEST_Full.zip": "8d63675551601c3babf9b8f318048ca4c305a548bdb5d48d9e4751c7e22fcfdd",
+    "NiveaFollower_SE_0.3.0_R1_Lite_QA_ONLY.zip": "f0b26381854cb82d8dbac8bf1653bc9de310927ba4741a005893a2916beec00c",
+    "Nivea_Quest_030_Audition.html": "b8d7cdbb2c13305ff72ebb6af423ee1ee4a5696048f61cf318e3f0b15b3c5317"
+  },
+  "tests": 471,
+  "compiler": "389fef19a803c36342fa7f733c96b6e27ef10fcd0b171af10427e29cbe153ec6",
+  "mo2": false,
+  "saves": false,
+  "game": false,
+  "scope": "Extracted Source.zip, retained masters, PEX signatures and prior decoded audio/web evidence; rebuilt and tested from sources, compared outputs byte-for-byte."
+}

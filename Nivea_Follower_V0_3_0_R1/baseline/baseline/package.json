@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "sha256": "38ecc76d3fda5b126c4c7015a9af030d2df48b72f48a1a36bc0d342677f27b75",
+  "esp": "0b7e5f16a502dfe7cb3e79c953aba00109654123cdba44f4292e1431582fed25",
+  "controller": "849ec28b6dac8f2baa1b2d9738b12716d36a67b7b563c9d78fa1a9a5049c5f27",
+  "files": 1087,
+  "types": {
+    ".esp": 1,
+    ".seq": 1,
+    ".pex": 516,
+    ".fuz": 552,
+    ".nif": 1,
+    ".dds": 16
+  },
+  "base_unchanged": 857,
+  "identical_records": 773,
+  "records": 1204,
+  "installed_unique_lines": 99,
+  "private": 96,
+  "unbound": [
+    "NV_R01_STILL"
+  ],
+  "normal_info": 109,
+  "native_paths": 10,
+  "idle": 15,
+  "event_prompts": 11,
+  "player_edges": 83,
+  "unique_options": 68,
+  "scope": "Package, references and bytecode. No game, native quest execution or saves."
+}

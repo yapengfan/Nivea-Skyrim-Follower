@@ -1,0 +1,136 @@
+{
+  "profile": "Nivea01Test",
+  "enabled": 628,
+  "book_source": "Skyrim.esm only; the quest never edits DB07Journal",
+  "references": {
+    "0937A2": [
+      {
+        "plugin": "Skyrim.esm",
+        "type": "KYWD",
+        "deleted": false,
+        "edid": "VendorItemBook",
+        "mesh": "",
+        "art": null
+      }
+    ],
+    "019514": [
+      {
+        "plugin": "Skyrim.esm",
+        "type": "BOOK",
+        "deleted": false,
+        "edid": "DB07Journal",
+        "mesh": "Clutter\\Books\\JournalLowPoly01.nif",
+        "art": 753213
+      },
+      {
+        "plugin": "Unofficial Skyrim Special Edition Patch.esp",
+        "type": "BOOK",
+        "deleted": false,
+        "edid": "DB07Journal",
+        "mesh": "Clutter\\Books\\JournalLowPoly01.nif",
+        "art": 753213
+      },
+      {
+        "plugin": "LegacyoftheDragonborn.esm",
+        "type": "BOOK",
+        "deleted": false,
+        "edid": "DB07Journal",
+        "mesh": "clutter\\books\\BCSSEJournal.nif",
+        "art": 101008954
+      }
+    ],
+    "0B7E3D": [
+      {
+        "plugin": "Skyrim.esm",
+        "type": "STAT",
+        "deleted": false,
+        "edid": "HighPolyJournal",
+        "mesh": "Clutter\\Books\\Book01\\Character Assets\\JournalBasic.nif",
+        "art": null
+      }
+    ]
+  },
+  "models": {
+    "meshes\\clutter\\books\\journallowpoly01.nif": {
+      "archive": "Skyrim - Meshes0.bsa",
+      "size": 18765,
+      "offset": 307535683,
+      "loose": []
+    },
+    "meshes\\clutter\\books\\book01\\character assets\\journalbasic.nif": {
+      "archive": "Skyrim - Meshes0.bsa",
+      "size": 58539,
+      "offset": 1079329630,
+      "loose": []
+    }
+  },
+  "examples": {
+    "book_data": {
+      "count": 221,
+      "records": [
+        "10F786",
+        "10F785"
+      ]
+    },
+    "journal_model": {
+      "count": 37,
+      "records": [
+        "10B2CD",
+        "0FF207"
+      ]
+    },
+    "unmarked_objectives": {
+      "count": 15,
+      "records": [
+        "0E7814",
+        "0DBA41"
+      ]
+    },
+    "no_alias_objectives": {
+      "count": 5,
+      "records": [
+        "0DBA41",
+        "087E24"
+      ]
+    },
+    "sidequest_completion": {
+      "count": 10,
+      "records": [
+        "018601",
+        "08ADFA"
+      ]
+    },
+    "journal_flags": {
+      "count": 2,
+      "records": [
+        "04B2A1",
+        "03ED82"
+      ]
+    },
+    "buttons_2": {
+      "count": 18,
+      "records": [
+        "016869",
+        "016868"
+      ]
+    },
+    "buttons_3": {
+      "count": 3,
+      "records": [
+        "047A2D",
+        "047A2C"
+      ]
+    }
+  },
+  "vanilla_invisible_DNAM_TCLT_fragment": 73,
+  "vanilla_shared_TIF_0002E11A": [
+    "02E11A",
+    "0CD60C",
+    "0CD60D",
+    "0CD60E",
+    "0CD60F",
+    "0CD610",
+    "0CD611"
+  ],
+  "game": false
+}

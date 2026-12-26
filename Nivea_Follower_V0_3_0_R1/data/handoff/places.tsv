@@ -1,0 +1,8 @@
+﻿id	name	whereEN	primary	fallback
+WH	白漫城	Whiterun	城内或龙临堡的安全处。她随身携带摹本。	同城已核实的安全街区，不强进宫殿。
+WPOST	白漫城 · 母马横幅	The Bannered Mare, Whiterun	在旅店向她交谈，寄收用同一逻辑邮点。	室内因改造或剧情不可达，可在旅店附近核实的城内安全处向她办理，沿用同一收据。
+TRIP	寄信后 · 安全同行中	Together after posting	首次寄出后随时续谈。优先留在白漫城。	同行在其他安全处可续，不跳过尚未回答的问题。
+DPOST	晨星城 · 风峰客栈	The Windpeak Inn, Dawnstar	现有旅店，所有转交经妮薇娅完成。	若受改造或其他事件阻塞，在客栈外已核实的安全处使用同一寄收记录。
+BEACH	晨星城外 · 岸边石滩	The shingle outside Dawnstar	在城外可步行海岸和她对照字条。不下水。	同一海岸另一段经实测能走到的干地。不要求对准某块石头。
+RUIN	迎风遗址 · 陆侧外沿	Outside Windward Ruins	原有遗址外，在她身边查看拓印。避开原版基座和祭台。	同一遗址已核实的外缘近处安全区。不要求攻克遗址。
+ROCK	晨星城外 · 双岩海岸	The twin rocks outside Dawnstar	沿用晨星城外可走海岸的一处眺望地，双岩是叙事称呼。	可复用寻袋海岸安全范围，按节点分流。海岩与古龙可在视线之外。

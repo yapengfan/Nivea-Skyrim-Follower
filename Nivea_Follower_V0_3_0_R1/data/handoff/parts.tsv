@@ -1,0 +1,154 @@
+﻿key	seq	type	ref	guard
+A10	1	line	NV_PQ_A10_01	
+A10	2	line	NV_PQ_A10_02	
+A11	1	line	NV_PQ_A11_01	curious=book
+A11	2	line	NV_PQ_A11_02	curious=dragon
+A11	3	line	NV_PQ_A11_03	
+A12	1	line	NV_PQ_A12_01	joke=bell
+A12	2	line	NV_PQ_A12_02	joke=wing
+A12	3	line	NV_PQ_A12_03	
+A12	4	line	NV_PQ_A12_04	
+A12	5	page	RUMOUR	
+A14	1	line	NV_PQ_A14_01	ink=last
+A14	2	line	NV_PQ_A14_02	ink=first
+A14	3	line	NV_PQ_A14_03	
+A14	4	line	NV_PQ_A14_04	
+A15	1	line	NV_PQ_A15_01	
+A15	2	line	NV_PQ_A15_02	
+A15	3	line	NV_PQ_A15_05	
+A15	4	line	NV_PQ_A15_06	
+A15	5	line	NV_PQ_A15_03	
+A15	6	line	NV_PQ_A15_04	
+A20	1	line	NV_PQ_A20_01	
+A21	1	page	NOTICE	
+A21	2	line	NV_PQ_A21_02	
+A21	3	line	NV_PQ_A21_03	
+A21	4	line	NV_PQ_A21_04	
+A23	1	line	NV_PQ_A23_01	
+A23	2	line	NV_PQ_A23_02	
+A23	3	line	NV_PQ_A23_03	
+A22	1	line	NV_PQ_A22_01	letter=plain
+A22	2	line	NV_PQ_A22_02	letter=open
+A22	3	page	PLAIN	letter=plain
+A22	4	page	OPEN	letter=open
+A22	5	line	NV_PQ_A22_05	
+A24	1	line	NV_PQ_A24_01	
+A25	1	line	NV_PQ_A25_01	
+A25	2	line	NV_PQ_A25_02	
+A25	3	line	NV_PQ_A25_03	
+A26	1	line	NV_PQ_A26_01	window=fix
+A26	2	line	NV_PQ_A26_02	window=home
+A26	3	line	NV_PQ_A26_03	
+A26	4	line	NV_PQ_A26_04	
+B11	1	page	DOGNOTE	
+B11	2	line	NV_PQ_B11_02	
+B11	3	line	NV_PQ_B11_03	
+B11	4	line	NV_PQ_B11_04	
+B12	1	line	NV_PQ_B12_01	
+B13	1	line	NV_PQ_B13_01	
+B13	2	line	NV_PQ_B13_02	
+B14	1	line	NV_PQ_B14_01	
+B14	2	line	NV_PQ_B14_02	
+B15	1	line	NV_PQ_B15_01	
+B16	1	page	RECEIPT	
+B16	2	line	NV_PQ_B16_01	find=paws
+B16	3	line	NV_PQ_B16_02	find=bag
+B16	4	page	REPLY	
+B16	5	line	NV_PQ_B16_04	letter=plain
+B16	6	line	NV_PQ_B16_05	letter=open
+B17	1	page	CORRECT	
+B17	2	line	NV_PQ_B17_02	
+B17	3	page	TEACHER	
+B17	4	line	NV_PQ_B17_04	
+B18	1	line	NV_PQ_B18_01	
+B18	2	line	NV_PQ_B18_05	
+B18	3	line	NV_PQ_B18_02	
+B18	4	line	NV_PQ_B18_03	
+B18	5	line	NV_PQ_B18_04	
+C10	1	line	NV_PQ_C10_01	
+C11	1	line	NV_PQ_C11_01	
+C12	1	line	NV_PQ_C12_01	
+C12F	1	line	NV_PQ_C12F_01	
+C13	1	line	NV_PQ_C13_01	
+C13F	1	line	NV_PQ_C13F_01	
+C14	1	line	NV_PQ_C14_01	method=lamp
+C14	2	line	NV_PQ_C14_02	method=frost
+C14	3	page	RUB	
+C14F	1	line	NV_PQ_C14F_01	
+C15	1	page	JOIN	
+C15	2	line	NV_PQ_C15_02	
+C15	3	line	NV_PQ_C15_03	
+C15	4	line	NV_PQ_C15_04	
+C16	1	line	NV_PQ_C16_01	guess=answer
+C16	2	line	NV_PQ_C16_02	guess=claw
+C16	3	line	NV_PQ_C16_03	
+C16	4	line	NV_PQ_C16_04	
+C16	5	line	NV_PQ_C16_05	
+D10	1	line	NV_PQ_D10_01	
+D11	1	line	NV_PQ_D11_01	
+D12	1	line	NV_PQ_D12_01	support=stay
+D12	2	line	NV_PQ_D12_02	support=show
+D12	3	line	NV_PQ_D12_03	
+D12	4	caption	NV_PQ_D12_04	
+D12	5	line	NV_PQ_D12_05	
+D13	1	line	NV_PQ_D13_00	
+D13	2	caption	NV_PQ_D13_01	
+D13	3	line	NV_PQ_D13_02	
+D13	4	line	NV_PQ_D13_03	
+D13	5	caption	NV_PQ_D13_04	
+D13	6	caption	NV_PQ_D13_05	
+D14	1	line	NV_PQ_D14_01	topic=keeper
+D14	2	line	NV_PQ_D14_02	topic=mark
+D14	3	caption	NV_PQ_D14_03	
+D14	4	caption	NV_PQ_D14_04	
+D14	5	caption	NV_PQ_D14_05	
+D14	6	caption	NV_PQ_D14_06	
+D14	7	line	NV_PQ_D14_07	
+D14	8	caption	NV_PQ_D14_08	
+D15	1	line	NV_PQ_D15_01	tale=dog
+D15	2	line	NV_PQ_D15_02	tale=taya
+D15	3	caption	NV_PQ_D15_03	
+D15	4	line	NV_PQ_D15_04	
+D15	5	caption	NV_PQ_D15_05	
+D15	6	line	NV_PQ_D15_06	
+D16	1	line	NV_PQ_D16_01	guess=answer
+D16	2	line	NV_PQ_D16_02	guess=claw
+D16	3	line	NV_PQ_D16_03	
+D16	4	line	NV_PQ_D16_04	
+E10	1	line	NV_PQ_E10_01	
+E10	2	line	NV_PQ_E10_04	lights=listen
+E10	3	line	NV_PQ_E10_05	lights=pass
+E10	4	line	NV_PQ_E10_02	
+E10	5	line	NV_PQ_E10_03	
+E10L	1	line	NV_PQ_E10L_01	
+E10L	2	page	MOTHER	
+E10L	3	line	NV_PQ_E10L_03	
+E11	1	line	NV_PQ_E11_01	
+E11	2	line	NV_PQ_E11_02	
+E12	1	line	NV_PQ_E12_01	
+E12	2	page	BOOKDESK	
+E12	3	page	CORRECT	
+E13	1	line	NV_PQ_E13_01	
+E13	2	page	BOOKROAD	
+E13	3	page	CORRECT	
+E14	1	line	NV_PQ_E14_01	
+E14	2	line	NV_PQ_E14_02	
+E14	3	line	NV_PQ_E14_03	method=lamp
+E14	4	line	NV_PQ_E14_04	method=frost
+E14	5	line	NV_PQ_E14_05	
+E14	6	line	NV_PQ_E14_06	
+E16	1	page	DESKNOTE	edition=desk
+E16	2	page	ROADNOTE	edition=road
+E16	3	line	NV_PQ_E16_03	edition=desk
+E16	4	line	NV_PQ_E16_04	edition=road
+E16	5	page	HORSE	
+E16	6	line	NV_PQ_E16_06	
+E16	7	line	NV_PQ_E16_07	
+E16A	1	line	NV_PQ_E16A_01	edition=desk
+E16A	2	line	NV_PQ_E16A_02	edition=road
+E17	1	line	NV_PQ_E17_01	
+E17	2	line	NV_PQ_E17_02	
+E17	3	line	NV_PQ_E17_03	
+E18	1	line	NV_PQ_E18_01	future=walk
+E18	2	line	NV_PQ_E18_02	future=write
+E18	3	page	PROOF	

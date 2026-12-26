@@ -1,0 +1,66 @@
+﻿route	src	dst	kind	zh	en	write
+PQ_XWOOD_1	XWOOD	XWOODA	P	那怎么让人发现的？	How did you get caught?	
+PQ_XWOODA_1	XWOODA	XWOODC	F	接下去	Continue	
+PQ_XWOOD_2	XWOOD	XWOODB	P	底下好削吗？	Was it easy to carve underneath?	
+PQ_XWOODB_1	XWOODB	XWOODC	F	接下去	Continue	
+PQ_XWOODC_1	XWOODC	SIDE_END	F	结束私聊	End conversation	
+PQ_XTEA_1	XTEA	XTEAA	P	寒霜？	Frost spells?	
+PQ_XTEAA_1	XTEAA	XTEAC	F	接下去	Continue	
+PQ_XTEA_2	XTEA	XTEAB	P	恢复术吧，听着就难。	Restoration, surely. Sounds tricky.	
+PQ_XTEAB_1	XTEAB	XTEAC	F	接下去	Continue	
+PQ_XTEAC_1	XTEAC	SIDE_END	F	结束私聊	End conversation	
+PQ_XCLOAK_1	XCLOAK	XCLOAKA	P	你长得这么快？	Did you grow that fast?	
+PQ_XCLOAKA_1	XCLOAKA	XCLOAKC	F	接下去	Continue	
+PQ_XCLOAK_2	XCLOAK	XCLOAKB	P	她一眼就能看出哪儿紧了吧？	Could she tell at a glance where it pinched?	
+PQ_XCLOAKB_1	XCLOAKB	XCLOAKC	F	接下去	Continue	
+PQ_XCLOAKC_1	XCLOAKC	SIDE_END	F	结束私聊	End conversation	
+PQ_XLISTEN_1	XLISTEN	XLISTENA	P	你怎么没过来问我？	Why didn't you come over and ask me?	
+PQ_XLISTENA_1	XLISTENA	XLISTENC	F	接下去	Continue	
+PQ_XLISTEN_2	XLISTEN	XLISTENB	P	我还以为你看书看得入了迷。	I thought you were lost in that book.	
+PQ_XLISTENB_1	XLISTENB	XLISTENC	F	接下去	Continue	
+PQ_XLISTENC_1	XLISTENC	SIDE_END	F	结束私聊	End conversation	
+PQ_XSTAIR_1	XSTAIR	XSTAIRA	P	没吵醒你娘吧？	Did you wake your mum?	
+PQ_XSTAIRA_1	XSTAIRA	XSTAIRC	F	接下去	Continue	
+PQ_XSTAIR_2	XSTAIR	XSTAIRB	P	进门就松了口气吧？	Bet you were relieved to get inside.	
+PQ_XSTAIRB_1	XSTAIRB	XSTAIRC	F	接下去	Continue	
+PQ_XSTAIRC_1	XSTAIRC	SIDE_END	F	结束私聊	End conversation	
+PQ_XLETTER_1	XLETTER	XLETTERA	P	你跟她说了？	You told her?	
+PQ_XLETTERA_1	XLETTERA	XLETTERC	F	接下去	Continue	
+PQ_XLETTER_2	XLETTER	XLETTERB	P	我在信里干什么了？	What did I do in this letter of yours?	
+PQ_XLETTERB_1	XLETTERB	XLETTERC	F	接下去	Continue	
+PQ_XLETTERC_1	XLETTERC	SIDE_END	F	结束私聊	End conversation	
+PQ_XTWOSTEP_1	XTWOSTEP	XTWOSTEPA	P	不怕吵醒你娘？	Won't you wake your mum?	
+PQ_XTWOSTEPA_1	XTWOSTEPA	XTWOSTEPC	F	接下去	Continue	
+PQ_XTWOSTEP_2	XTWOSTEP	XTWOSTEPB	P	我得准备点什么？	What should I bring?	
+PQ_XTWOSTEPB_1	XTWOSTEPB	XTWOSTEPC	F	接下去	Continue	
+PQ_XTWOSTEPC_1	XTWOSTEPC	SIDE_END	F	结束私聊	End conversation	
+PQ_XAGE_1	XAGE	XAGEA	P	你们也年年过生日吗？	Do you celebrate birthdays every year too?	
+PQ_XAGEA_1	XAGEA	XAGEC	F	接下去	Continue	
+PQ_XAGE_2	XAGE	XAGEB	P	家里还拿你当小孩吗？	Do they still treat you like a child at home?	
+PQ_XAGEB_1	XAGEB	XAGEC	F	接下去	Continue	
+PQ_XAGEC_1	XAGEC	SIDE_END	F	结束私聊	End conversation	
+PQ_XFARE_1	XFARE	XFAREA	P	那天没吃上饭？	Did you go hungry?	
+PQ_XFAREA_1	XFAREA	XFAREC	F	接下去	Continue	
+PQ_XFARE_2	XFARE	XFAREB	P	你跟人吵架了？	Did you have a row with someone?	
+PQ_XFAREB_1	XFAREB	XFAREC	F	接下去	Continue	
+PQ_XFAREC_1	XFAREC	SIDE_END	F	结束私聊	End conversation	
+PQ_XOWN_1	XOWN	XOWNA	P	是想找什么东西吗？	Looking for something?	
+PQ_XOWNA_1	XOWNA	XOWNC	F	接下去	Continue	
+PQ_XOWN_2	XOWN	XOWNB	P	不怕晕船？	What if you get seasick?	
+PQ_XOWNB_1	XOWNB	XOWNC	F	接下去	Continue	
+PQ_XOWNC_1	XOWNC	SIDE_END	F	结束私聊	End conversation	
+PQ_XSOCKS_1	XSOCKS	XSOCKSA	P	你欠她钱了？	Do you owe her money?	
+PQ_XSOCKSA_1	XSOCKSA	XSOCKSC	F	接下去	Continue	
+PQ_XSOCKS_2	XSOCKS	XSOCKSB	P	你先说争的是什么。	What’s the dispute?	
+PQ_XSOCKSB_1	XSOCKSB	XSOCKSC	F	接下去	Continue	
+PQ_XSOCKSC_1	XSOCKSC	SIDE_END	F	结束私聊	End conversation	
+PQ_M10_1	M10	M11	P	恐怕我的时间不太够。	I’m afraid I might not have enough time.	time=short
+PQ_M10_2	M10	M12	P	慢慢走。我也不知道自己能活多久。	Let’s take our time. I don’t know how long I’ve got.	time=unknown
+PQ_M10_3	M10	M12	P	我能活很久。咱们一处一处去。	I’ve got a long life ahead of me. One place at a time.	time=long
+PQ_M11_1	M11	M13	P	以后也去更远的地方吧。替我多看看。	Keep travelling after I’m gone. See a bit more for me.	wish=see
+PQ_M11_2	M11	M13	P	我最想知道的是，你自己想去哪儿。	What I really want to know is where you’d like to go.	wish=where
+PQ_M13_1	M13	M14	P	怎么了？	Why do you ask?	
+PQ_M14_1	M14	SIDE_END	I	在地图上留下第一个圈	Mark the first place on the map.	map=marked
+PQ_M12_1	M12	M15	P	我想先去看海。	I’d like to see the sea first.	map=sea
+PQ_M12_2	M12	M15	P	先把你最想去的地方圈起来。	Circle your favourite place first.	map=hers
+PQ_M15_1	M15	SIDE_END	I	收好地图	Fold up the map.	

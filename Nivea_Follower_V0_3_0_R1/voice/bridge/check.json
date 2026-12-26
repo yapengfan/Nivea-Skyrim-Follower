@@ -1,0 +1,16 @@
+{
+  "sha256": "cf62f526eb5592d2ff7b92d5ec307f5778a35fcd465133e5b683c5d4d31136e9",
+  "size": 2300,
+  "lip_bytes": 0,
+  "decoded_nonzero": 0,
+  "seconds": 0.27864,
+  "native": {
+    "LineID": "Silence",
+    "ExpectedSamples": "12288",
+    "PeakObservedBeforeStreamEnd": "12288",
+    "BuffersQueued": "0",
+    "StreamEnd": "1",
+    "Error": "00000000"
+  },
+  "scope": "Audio only. No in-game dialogue test."
+}

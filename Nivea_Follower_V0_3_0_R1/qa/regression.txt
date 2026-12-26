@@ -1,0 +1,281 @@
+test_books (core.Actions.test_books) ... ok
+test_enchant_stat_fallback (core.Actions.test_enchant_stat_fallback) ... ok
+test_flower_pie (core.Actions.test_flower_pie) ... ok
+test_give_and_rent (core.Actions.test_give_and_rent) ... ok
+test_lockpick (core.Actions.test_lockpick) ... ok
+test_music_seat (core.Actions.test_music_seat) ... ok
+test_overloaded (core.Actions.test_overloaded) ... ok
+test_overnight (core.Actions.test_overnight) ... ok
+test_swim_sneak (core.Actions.test_swim_sneak) ... ok
+test_work (core.Actions.test_work) ... ok
+test_all_manual (core.Daily.test_all_manual) ... ok
+test_bread_revisit (core.Daily.test_bread_revisit) ... ok
+test_fork_revisit (core.Daily.test_fork_revisit) ... ok
+test_missed_and_resumed (core.Daily.test_missed_and_resumed) ... ok
+test_quiet_revisit (core.Daily.test_quiet_revisit) ... ok
+test_rain_revisit (core.Daily.test_rain_revisit) ... ok
+test_read_revisit (core.Daily.test_read_revisit) ... ok
+test_running_pause_and_walk (core.Daily.test_running_pause_and_walk) ... ok
+test_snow_and_evening (core.Daily.test_snow_and_evening) ... ok
+test_wake_revisit (core.Daily.test_wake_revisit) ... ok
+test_window_shop (core.Daily.test_window_shop) ... ok
+test_workspace (core.Daily.test_workspace) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.080s
+
+OK
+test_altar_requires_players_own_effect (world.WorldIntegration.test_altar_requires_players_own_effect) ... ok
+test_bridge_can_finish_on_far_bank_only (world.WorldIntegration.test_bridge_can_finish_on_far_bank_only) ... ok
+test_scene_142 (world.WorldIntegration.test_scene_142) ... ok
+test_scene_143 (world.WorldIntegration.test_scene_143) ... ok
+test_scene_144 (world.WorldIntegration.test_scene_144) ... ok
+test_scene_145 (world.WorldIntegration.test_scene_145) ... ok
+test_scene_146 (world.WorldIntegration.test_scene_146) ... ok
+test_scene_147 (world.WorldIntegration.test_scene_147) ... ok
+test_scene_148 (world.WorldIntegration.test_scene_148) ... ok
+test_scene_149 (world.WorldIntegration.test_scene_149) ... ok
+test_scene_150 (world.WorldIntegration.test_scene_150) ... ok
+test_scene_151 (world.WorldIntegration.test_scene_151) ... ok
+test_scene_152 (world.WorldIntegration.test_scene_152) ... ok
+test_scene_153 (world.WorldIntegration.test_scene_153) ... ok
+test_scene_157 (world.WorldIntegration.test_scene_157) ... ok
+test_scene_158 (world.WorldIntegration.test_scene_158) ... ok
+test_scene_161 (world.WorldIntegration.test_scene_161) ... ok
+test_scene_162 (world.WorldIntegration.test_scene_162) ... ok
+test_scene_166 (world.WorldIntegration.test_scene_166) ... ok
+test_scene_167 (world.WorldIntegration.test_scene_167) ... ok
+test_scene_168 (world.WorldIntegration.test_scene_168) ... ok
+test_scene_169 (world.WorldIntegration.test_scene_169) ... ok
+test_scene_170 (world.WorldIntegration.test_scene_170) ... ok
+test_scene_171 (world.WorldIntegration.test_scene_171) ... ok
+test_scene_172 (world.WorldIntegration.test_scene_172) ... ok
+test_scene_173 (world.WorldIntegration.test_scene_173) ... ok
+test_scene_174 (world.WorldIntegration.test_scene_174) ... ok
+test_bridge_169 (world.WorldTests.test_bridge_169) ... ok
+test_camp_and_sign_170_174 (world.WorldTests.test_camp_and_sign_170_174) ... ok
+test_dawn_152_and_breaks (world.WorldTests.test_dawn_152_and_breaks) ... ok
+test_epitaph_gear_drips_166_168 (world.WorldTests.test_epitaph_gear_drips_166_168) ... ok
+test_fire_and_wine_157_158 (world.WorldTests.test_fire_and_wine_157_158) ... ok
+test_first_flake_and_mask_142 (world.WorldTests.test_first_flake_and_mask_142) ... ok
+test_home_door_and_nonempty_shelf_161_162 (world.WorldTests.test_home_door_and_nonempty_shelf_161_162) ... ok
+test_matching_blessing_then_departure_173 (world.WorldTests.test_matching_blessing_then_departure_173) ... ok
+test_no_candidates_in_combat_or_after_dismissal (world.WorldTests.test_no_candidates_in_combat_or_after_dismissal) ... ok
+test_plains_directions_and_noon_147_150 (world.WorldTests.test_plains_directions_and_noon_147_150) ... ok
+test_pool_and_steam_172 (world.WorldTests.test_pool_and_steam_172) ... ok
+test_powder_and_blizzard_143_144 (world.WorldTests.test_powder_and_blizzard_143_144) ... ok
+test_private_night_151 (world.WorldTests.test_private_night_151) ... ok
+test_soaked_and_clearing_145_146 (world.WorldTests.test_soaked_and_clearing_145_146) ... ok
+test_sun_after_tomb_171 (world.WorldTests.test_sun_after_tomb_171) ... ok
+test_warm_rock_153 (world.WorldTests.test_warm_rock_153) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 1.273s
+
+OK
+test_city_103_allow (cities.CityTests.test_city_103_allow) ... ok
+test_city_103_block (cities.CityTests.test_city_103_block) ... ok
+test_city_104_allow (cities.CityTests.test_city_104_allow) ... ok
+test_city_104_block (cities.CityTests.test_city_104_block) ... ok
+test_city_105_allow (cities.CityTests.test_city_105_allow) ... ok
+test_city_105_block (cities.CityTests.test_city_105_block) ... ok
+test_city_106_allow (cities.CityTests.test_city_106_allow) ... ok
+test_city_106_block (cities.CityTests.test_city_106_block) ... ok
+test_city_107_allow (cities.CityTests.test_city_107_allow) ... ok
+test_city_107_block (cities.CityTests.test_city_107_block) ... ok
+test_city_108_allow (cities.CityTests.test_city_108_allow) ... ok
+test_city_108_block (cities.CityTests.test_city_108_block) ... ok
+test_city_109_allow (cities.CityTests.test_city_109_allow) ... ok
+test_city_109_block (cities.CityTests.test_city_109_block) ... ok
+test_city_110_allow (cities.CityTests.test_city_110_allow) ... ok
+test_city_110_block (cities.CityTests.test_city_110_block) ... ok
+test_city_111_allow (cities.CityTests.test_city_111_allow) ... ok
+test_city_111_block (cities.CityTests.test_city_111_block) ... ok
+test_city_112_allow (cities.CityTests.test_city_112_allow) ... ok
+test_city_112_block (cities.CityTests.test_city_112_block) ... ok
+test_city_113_allow (cities.CityTests.test_city_113_allow) ... ok
+test_city_113_block (cities.CityTests.test_city_113_block) ... ok
+test_city_114_allow (cities.CityTests.test_city_114_allow) ... ok
+test_city_114_block (cities.CityTests.test_city_114_block) ... ok
+test_city_115_allow (cities.CityTests.test_city_115_allow) ... ok
+test_city_115_block (cities.CityTests.test_city_115_block) ... ok
+test_city_116_allow (cities.CityTests.test_city_116_allow) ... ok
+test_city_116_block (cities.CityTests.test_city_116_block) ... ok
+test_city_117_allow (cities.CityTests.test_city_117_allow) ... ok
+test_city_117_block (cities.CityTests.test_city_117_block) ... ok
+test_city_118_allow (cities.CityTests.test_city_118_allow) ... ok
+test_city_118_block (cities.CityTests.test_city_118_block) ... ok
+test_city_119_allow (cities.CityTests.test_city_119_allow) ... ok
+test_city_119_block (cities.CityTests.test_city_119_block) ... ok
+test_city_120_allow (cities.CityTests.test_city_120_allow) ... ok
+test_city_120_block (cities.CityTests.test_city_120_block) ... ok
+test_city_121_allow (cities.CityTests.test_city_121_allow) ... ok
+test_city_121_block (cities.CityTests.test_city_121_block) ... ok
+test_city_122_allow (cities.CityTests.test_city_122_allow) ... ok
+test_city_122_block (cities.CityTests.test_city_122_block) ... ok
+test_city_123_allow (cities.CityTests.test_city_123_allow) ... ok
+test_city_123_block (cities.CityTests.test_city_123_block) ... ok
+test_city_124_allow (cities.CityTests.test_city_124_allow) ... ok
+test_city_124_block (cities.CityTests.test_city_124_block) ... ok
+test_city_125_allow (cities.CityTests.test_city_125_allow) ... ok
+test_city_125_block (cities.CityTests.test_city_125_block) ... ok
+test_city_126_allow (cities.CityTests.test_city_126_allow) ... ok
+test_city_126_block (cities.CityTests.test_city_126_block) ... ok
+test_city_127_allow (cities.CityTests.test_city_127_allow) ... ok
+test_city_127_block (cities.CityTests.test_city_127_block) ... ok
+test_city_128_allow (cities.CityTests.test_city_128_allow) ... ok
+test_city_128_block (cities.CityTests.test_city_128_block) ... ok
+test_city_129_allow (cities.CityTests.test_city_129_allow) ... ok
+test_city_129_block (cities.CityTests.test_city_129_block) ... ok
+test_late_antecedent_and_reload (cities.CityTests.test_late_antecedent_and_reload) ... ok
+test_lost_party_and_stale_evidence (cities.CityTests.test_lost_party_and_stale_evidence) ... ok
+test_nine_no_first_line_on_second_trip (cities.CityTests.test_nine_no_first_line_on_second_trip) ... ok
+test_nine_no_overnight_in_town (cities.CityTests.test_nine_no_overnight_in_town) ... ok
+test_nine_no_same_day_return (cities.CityTests.test_nine_no_same_day_return) ... ok
+test_skipped_is_not_heard (cities.CityTests.test_skipped_is_not_heard) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 0.394s
+
+OK
+test_alternate_scenes (people.PeopleTests.test_alternate_scenes) ... ok
+test_condition_invalidated_while_pending (people.PeopleTests.test_condition_invalidated_while_pending) ... ok
+test_faction_changes_after_opening (people.PeopleTests.test_faction_changes_after_opening) ... ok
+test_late_tour_start (people.PeopleTests.test_late_tour_start) ... ok
+test_missing_dawnguard_does_not_match (people.PeopleTests.test_missing_dawnguard_does_not_match) ... ok
+test_no_stale_topic_after_load_or_day_change (people.PeopleTests.test_no_stale_topic_after_load_or_day_change) ... ok
+test_observed_greeting_without_menu (people.PeopleTests.test_observed_greeting_without_menu) ... ok
+test_person_043_reject (people.PeopleTests.test_person_043_reject) ... ok
+test_person_043_side_1 (people.PeopleTests.test_person_043_side_1) ... ok
+test_person_043_side_2 (people.PeopleTests.test_person_043_side_2) ... ok
+test_person_046_reject (people.PeopleTests.test_person_046_reject) ... ok
+test_person_046_side_1 (people.PeopleTests.test_person_046_side_1) ... ok
+test_person_046_side_2 (people.PeopleTests.test_person_046_side_2) ... ok
+test_person_049_reject (people.PeopleTests.test_person_049_reject) ... ok
+test_person_049_side_1 (people.PeopleTests.test_person_049_side_1) ... ok
+test_person_049_side_2 (people.PeopleTests.test_person_049_side_2) ... ok
+test_person_052_reject (people.PeopleTests.test_person_052_reject) ... ok
+test_person_052_side_1 (people.PeopleTests.test_person_052_side_1) ... ok
+test_person_052_side_2 (people.PeopleTests.test_person_052_side_2) ... ok
+test_person_055_reject (people.PeopleTests.test_person_055_reject) ... ok
+test_person_055_side_1 (people.PeopleTests.test_person_055_side_1) ... ok
+test_person_055_side_2 (people.PeopleTests.test_person_055_side_2) ... ok
+test_person_058_reject (people.PeopleTests.test_person_058_reject) ... ok
+test_person_058_side_1 (people.PeopleTests.test_person_058_side_1) ... ok
+test_person_058_side_2 (people.PeopleTests.test_person_058_side_2) ... ok
+test_person_061_reject (people.PeopleTests.test_person_061_reject) ... ok
+test_person_061_side_1 (people.PeopleTests.test_person_061_side_1) ... ok
+test_person_061_side_2 (people.PeopleTests.test_person_061_side_2) ... ok
+test_person_064_reject (people.PeopleTests.test_person_064_reject) ... ok
+test_person_064_side_1 (people.PeopleTests.test_person_064_side_1) ... ok
+test_person_064_side_2 (people.PeopleTests.test_person_064_side_2) ... ok
+test_person_067_reject (people.PeopleTests.test_person_067_reject) ... ok
+test_person_067_side_1 (people.PeopleTests.test_person_067_side_1) ... ok
+test_person_067_side_2 (people.PeopleTests.test_person_067_side_2) ... ok
+test_person_070_reject (people.PeopleTests.test_person_070_reject) ... ok
+test_person_070_side_1 (people.PeopleTests.test_person_070_side_1) ... ok
+test_person_070_side_2 (people.PeopleTests.test_person_070_side_2) ... ok
+test_person_073_reject (people.PeopleTests.test_person_073_reject) ... ok
+test_person_073_side_1 (people.PeopleTests.test_person_073_side_1) ... ok
+test_person_073_side_2 (people.PeopleTests.test_person_073_side_2) ... ok
+test_person_076_reject (people.PeopleTests.test_person_076_reject) ... ok
+test_person_076_side_1 (people.PeopleTests.test_person_076_side_1) ... ok
+test_person_076_side_2 (people.PeopleTests.test_person_076_side_2) ... ok
+test_person_079_reject (people.PeopleTests.test_person_079_reject) ... ok
+test_person_079_side_1 (people.PeopleTests.test_person_079_side_1) ... ok
+test_person_079_side_2 (people.PeopleTests.test_person_079_side_2) ... ok
+test_person_082_reject (people.PeopleTests.test_person_082_reject) ... ok
+test_person_082_side_1 (people.PeopleTests.test_person_082_side_1) ... ok
+test_person_082_side_2 (people.PeopleTests.test_person_082_side_2) ... ok
+test_person_085_reject (people.PeopleTests.test_person_085_reject) ... ok
+test_person_085_side_1 (people.PeopleTests.test_person_085_side_1) ... ok
+test_person_085_side_2 (people.PeopleTests.test_person_085_side_2) ... ok
+test_person_088_reject (people.PeopleTests.test_person_088_reject) ... ok
+test_person_088_side_1 (people.PeopleTests.test_person_088_side_1) ... ok
+test_person_088_side_2 (people.PeopleTests.test_person_088_side_2) ... ok
+test_person_091_reject (people.PeopleTests.test_person_091_reject) ... ok
+test_person_091_side_1 (people.PeopleTests.test_person_091_side_1) ... ok
+test_person_091_side_2 (people.PeopleTests.test_person_091_side_2) ... ok
+test_person_094_reject (people.PeopleTests.test_person_094_reject) ... ok
+test_person_094_side_1 (people.PeopleTests.test_person_094_side_1) ... ok
+test_person_094_side_2 (people.PeopleTests.test_person_094_side_2) ... ok
+test_person_097_reject (people.PeopleTests.test_person_097_reject) ... ok
+test_person_097_side_1 (people.PeopleTests.test_person_097_side_1) ... ok
+test_person_097_side_2 (people.PeopleTests.test_person_097_side_2) ... ok
+test_person_100_reject (people.PeopleTests.test_person_100_reject) ... ok
+test_person_100_side_1 (people.PeopleTests.test_person_100_side_1) ... ok
+test_person_100_side_2 (people.PeopleTests.test_person_100_side_2) ... ok
+test_skip_is_not_an_answer (people.PeopleTests.test_skip_is_not_an_answer) ... ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 1.520s
+
+OK
+test_commands (systems.IsolatedLab.test_commands) ... ok
+test_all_branches (systems.Systems.test_all_branches) ... ok
+test_battle_cooldown (systems.Systems.test_battle_cooldown) ... ok
+test_bond_experience_required (systems.Systems.test_bond_experience_required) ... ok
+test_bond_time_upgrade (systems.Systems.test_bond_time_upgrade) ... ok
+test_fail_closed_actions (systems.Systems.test_fail_closed_actions) ... ok
+test_first_join (systems.Systems.test_first_join) ... ok
+test_friend_lock (systems.Systems.test_friend_lock) ... ok
+test_menu_and_interrupt (systems.Systems.test_menu_and_interrupt) ... ok
+test_migration (systems.Systems.test_migration) ... ok
+test_milestones (systems.Systems.test_milestones) ... ok
+test_no_time_farming (systems.Systems.test_no_time_farming) ... ok
+test_normal_promotion (systems.Systems.test_normal_promotion) ... ok
+test_place_caps_and_talk (systems.Systems.test_place_caps_and_talk) ... ok
+test_priority (systems.Systems.test_priority) ... ok
+test_registrations (systems.Systems.test_registrations) ... ok
+test_timing (systems.Systems.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.617s
+
+OK
+test_blockers (runtime.Tests.test_blockers) ... ok
+test_cooldown_preserves_only_timely_lines (runtime.Tests.test_cooldown_preserves_only_timely_lines) ... ok
+test_far_invalidated (runtime.Tests.test_far_invalidated) ... ok
+test_farewell (runtime.Tests.test_farewell) ... ok
+test_heard_before_follow (runtime.Tests.test_heard_before_follow) ... ok
+test_location_cancels_unanswered (runtime.Tests.test_location_cancels_unanswered) ... ok
+test_manual_topics (runtime.Tests.test_manual_topics) ... ok
+test_more_events (runtime.Tests.test_more_events) ... ok
+test_morning (runtime.Tests.test_morning) ... ok
+test_night (runtime.Tests.test_night) ... ok
+test_no_false_completion (runtime.Tests.test_no_false_completion) ... ok
+test_no_house_inn_confusion (runtime.Tests.test_no_house_inn_confusion) ... ok
+test_old_cooldown (runtime.Tests.test_old_cooldown) ... ok
+test_page_A_or_B (runtime.Tests.test_page_A_or_B) ... ok
+test_rain (runtime.Tests.test_rain) ... ok
+test_rare_interval (runtime.Tests.test_rare_interval) ... ok
+test_refuse_invalid_book (runtime.Tests.test_refuse_invalid_book) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.417s
+
+OK
+test_all_57_singles_require_their_facts (test_daily.Tests.test_all_57_singles_require_their_facts) ... ok
+test_all_nine_cities_and_four_heard_gates (test_daily.Tests.test_all_nine_cities_and_four_heard_gates) ... ok
+test_all_six_callback_pairs_after_save_dismiss_and_rehire (test_daily.Tests.test_all_six_callback_pairs_after_save_dismiss_and_rehire) ... ok
+test_blocks_and_fresh_proof (test_daily.Tests.test_blocks_and_fresh_proof) ... ok
+test_every_city_first_arrival_and_landmark (test_daily.Tests.test_every_city_first_arrival_and_landmark) ... ok
+test_farengar_after_leaving_only_until_day_end (test_daily.Tests.test_farengar_after_leaving_only_until_day_end) ... ok
+test_full_catalog_and_mutually_exclusive_26_pairs (test_daily.Tests.test_full_catalog_and_mutually_exclusive_26_pairs) ... ok
+test_interruption_is_not_a_completed_once (test_daily.Tests.test_interruption_is_not_a_completed_once) ... ok
+test_legacy_dedup_and_explicit_talk (test_daily.Tests.test_legacy_dedup_and_explicit_talk) ... ok
+test_missed_morning_and_expired_fork (test_daily.Tests.test_missed_morning_and_expired_fork) ... ok
+test_no_completion_no_memory (test_daily.Tests.test_no_completion_no_memory) ... ok
+test_page_and_pie_priority (test_daily.Tests.test_page_and_pie_priority) ... ok
+test_player_conversations_time_out_or_end_when_leaving (test_daily.Tests.test_player_conversations_time_out_or_end_when_leaving) ... ok
+test_priority_and_reject_unrelated_legacy_trigger (test_daily.Tests.test_priority_and_reject_unrelated_legacy_trigger) ... ok
+test_rare_three_days_and_no_consecutive_repeat (test_daily.Tests.test_rare_three_days_and_no_consecutive_repeat) ... ok
+test_realtime_cooldown_recheck_and_stay (test_daily.Tests.test_realtime_cooldown_recheck_and_stay) ... ok
+test_serana_meeko_lydia (test_daily.Tests.test_serana_meeko_lydia) ... ok
+test_unknown_facts_and_interrupted_saves (test_daily.Tests.test_unknown_facts_and_interrupted_saves) ... ok
+test_visit_alone_does_not_unlock_a_story (test_daily.Tests.test_visit_alone_does_not_unlock_a_story) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.061s
+
+OK

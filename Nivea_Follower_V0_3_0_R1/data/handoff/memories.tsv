@@ -1,0 +1,4 @@
+﻿flag	base	variant	needsAll	onMissing	snapshot
+step	NV_PQ_A15_02	NV_PQ_A15_MEM	XSTAIRC	base	A15
+bubble	NV_PQ_C11_01	NV_PQ_C11_MEM	XTEAA+XTEAC	base	C11
+cheese	NV_PQ_E18_01	NV_PQ_E18_MEM	XSOCKSC	base	E18

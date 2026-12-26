@@ -32,3 +32,8 @@ Desktop.ini
 
 # Local MO2 snapshots, installation receipts and profile-specific restore scripts.
 /Nivea_Follower_V0_2_0/deployment/
+
+# Public R1 sources omit archived handoffs, personal instructions and binary QA inputs.
+/Nivea_Follower_V0_3_0_R1/**/data/给Codex.md
+/Nivea_Follower_V0_3_0_R1/**/data/先读我.md
+/Nivea_Follower_V0_3_0_R1/qa/v030/*.bin

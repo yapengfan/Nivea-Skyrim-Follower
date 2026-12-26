@@ -1,0 +1,13 @@
+﻿topic	label	root	unlockAfter	minimum	requires	openZH	openEN	when
+NV_PQ_T_WOOD	窗台上的松木	XWOOD		FRIEND		小时候你最爱玩什么？	What did you play with as a child?	伐木场或家中闲聊，避开第一辑松木短评。
+NV_PQ_T_TEA	老师的茶	XTEA		FRIEND		你老师是怎么教你魔法的？	How did your teacher teach you magic?	安全休息时，避开第一辑老师短评。
+NV_PQ_T_CLOAK	多留两寸	XCLOAK		FRIEND		你小时候的斗篷都是怎么做的？	How did they make your cloaks when you were small?	衣铺外或家中，避开第一辑服装店短评。
+NV_PQ_T_LISTEN	还差一句开场白	XLISTEN		FRIEND		在龙临堡碰见我那天，你在忙什么？	What were you doing the day we met in Dragonsreach?	初遇后两人共同重游白漫城，私下再聊。避开第二辑龙临堡回忆。
+NV_PQ_T_STAIR	补踩一脚	XSTAIR		FRIEND		你小时候回家晚了怎么办？	What if you got home late as a child?	夜间在旅店或家中安静休息。听完结尾才记日期。
+NV_PQ_T_AGE	二十六岁	XAGE		FRIEND		你多大了？你们族人一般能活多久？	How old are you? How long do your people usually live?	两人独处时主动问起，不推断玩家的年龄和寿命。
+NV_PQ_T_FARE	旅费从哪儿来	XFARE		FRIEND		你刚离开家，路费是怎么挣的？	How did you pay your way when you first left home?	旅店或路边停下歇脚时。
+NV_PQ_T_OWN	她想去的地方	XOWN		FRIEND		你自己还想去哪儿？	Where else would you like to go?	在安全的户外一起散步，不设置旅行目的地。
+NV_PQ_T_SOCKS	半块奶酪	XSOCKS		FRIEND		你是不是想买块奶酪？	Were you thinking of buying some cheese?	经过确认有奶酪出售的摊位，交易前私下聊。避开恋爱篇的集市约会。
+NV_PQ_T_LETTER	三页家信	XLETTER		LOVER_OR_SPOUSE		你什么时候开始喜欢我的？	When did you start to fall for me?	确认恋爱或与妮薇娅结婚后独处，不要求特定家信选项。
+NV_PQ_T_TWOSTEP	两个人的脚步	XTWOSTEP		SPOUSE	XSTAIRC	你想过带我回家吗？	Have you thought about taking me home with you?	与妮薇娅结婚，听完「补踩一脚」收尾后的另一个游戏日，独处时再问。
+NV_PQ_T_MAP	地图与以后的日子	M10		SPOUSE		一起看看这张地图吧。	Shall we look at this map together?	与妮薇娅结婚后，另一次在炉边安静独处。玩家自行决定是否讨论寿命。

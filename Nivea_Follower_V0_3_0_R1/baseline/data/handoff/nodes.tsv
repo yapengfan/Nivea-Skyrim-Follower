@@ -1,0 +1,51 @@
+﻿key	chapter	stage	title	where	objective	objectiveEN	check
+XWOOD	X	-	窗台上的松木	私聊	小时候你最爱玩什么？	What did you play with as a child?	伐木场或家中闲聊，避开第一辑松木短评。
+XWOODA	X	-	窗台上的松木	私聊			只接本段选中的回答，恢复时复核原入口。
+XWOODB	X	-	窗台上的松木	私聊			只接本段选中的回答，恢复时复核原入口。
+XWOODC	X	-	窗台上的松木	私聊			当场，接任一答复
+XTEA	X	-	老师的茶	私聊	你老师是怎么教你魔法的？	How did your teacher teach you magic?	安全休息时，避开第一辑老师短评。
+XTEAA	X	-	老师的茶	私聊			只接本段选中的回答，恢复时复核原入口。
+XTEAB	X	-	老师的茶	私聊			只接本段选中的回答，恢复时复核原入口。
+XTEAC	X	-	老师的茶	私聊			当场，接任一答复
+XCLOAK	X	-	多留两寸	私聊	你小时候的斗篷都是怎么做的？	How did they make your cloaks when you were small?	衣铺外或家中，避开第一辑服装店短评。
+XCLOAKA	X	-	多留两寸	私聊			只接本段选中的回答，恢复时复核原入口。
+XCLOAKB	X	-	多留两寸	私聊			只接本段选中的回答，恢复时复核原入口。
+XCLOAKC	X	-	多留两寸	私聊			当场，接任一答复
+XLISTEN	X	-	还差一句开场白	私聊	在龙临堡碰见我那天，你在忙什么？	What were you doing the day we met in Dragonsreach?	初遇后两人共同重游白漫城，私下再聊。避开第二辑龙临堡回忆。
+XLISTENA	X	-	还差一句开场白	私聊			只接本段选中的回答，恢复时复核原入口。
+XLISTENB	X	-	还差一句开场白	私聊			只接本段选中的回答，恢复时复核原入口。
+XLISTENC	X	-	还差一句开场白	私聊			当场，接任一答复
+XSTAIR	X	-	补踩一脚	私聊	你小时候回家晚了怎么办？	What if you got home late as a child?	夜间在旅店或家中安静休息。听完结尾才记日期。
+XSTAIRA	X	-	补踩一脚	私聊			只接本段选中的回答，恢复时复核原入口。
+XSTAIRB	X	-	补踩一脚	私聊			只接本段选中的回答，恢复时复核原入口。
+XSTAIRC	X	-	补踩一脚	私聊			当场，接任一答复
+XLETTER	X	-	三页家信	私聊	你什么时候开始喜欢我的？	When did you start to fall for me?	确认恋爱或与妮薇娅结婚后独处，不要求特定家信选项。
+XLETTERA	X	-	三页家信	私聊			只接本段选中的回答，恢复时复核原入口。
+XLETTERB	X	-	三页家信	私聊			只接本段选中的回答，恢复时复核原入口。
+XLETTERC	X	-	三页家信	私聊			当场，接任一答复
+XTWOSTEP	X	-	两个人的脚步	私聊	你想过带我回家吗？	Have you thought about taking me home with you?	与妮薇娅结婚，听完「补踩一脚」收尾后的另一个游戏日，独处时再问。
+XTWOSTEPA	X	-	两个人的脚步	私聊			只接本段选中的回答，恢复时复核原入口。
+XTWOSTEPB	X	-	两个人的脚步	私聊			只接本段选中的回答，恢复时复核原入口。
+XTWOSTEPC	X	-	两个人的脚步	私聊			当场，接任一答复
+XAGE	X	-	二十六岁	私聊	你多大了？你们族人一般能活多久？	How old are you? How long do your people usually live?	两人独处时主动问起，不推断玩家的年龄和寿命。
+XAGEA	X	-	二十六岁	私聊			只接本段选中的回答，恢复时复核原入口。
+XAGEB	X	-	二十六岁	私聊			只接本段选中的回答，恢复时复核原入口。
+XAGEC	X	-	二十六岁	私聊			当场，接任一答复
+XFARE	X	-	旅费从哪儿来	私聊	你刚离开家，路费是怎么挣的？	How did you pay your way when you first left home?	旅店或路边停下歇脚时。
+XFAREA	X	-	旅费从哪儿来	私聊			只接本段选中的回答，恢复时复核原入口。
+XFAREB	X	-	旅费从哪儿来	私聊			只接本段选中的回答，恢复时复核原入口。
+XFAREC	X	-	旅费从哪儿来	私聊			当场，接任一答复
+XOWN	X	-	她想去的地方	私聊	你自己还想去哪儿？	Where else would you like to go?	在安全的户外一起散步，不设置旅行目的地。
+XOWNA	X	-	她想去的地方	私聊			只接本段选中的回答，恢复时复核原入口。
+XOWNB	X	-	她想去的地方	私聊			只接本段选中的回答，恢复时复核原入口。
+XOWNC	X	-	她想去的地方	私聊			当场，接任一答复
+XSOCKS	X	-	半块奶酪	私聊	你是不是想买块奶酪？	Were you thinking of buying some cheese?	经过确认有奶酪出售的摊位，交易前私下聊。避开恋爱篇的集市约会。
+XSOCKSA	X	-	半块奶酪	私聊			只接本段选中的回答，恢复时复核原入口。
+XSOCKSB	X	-	半块奶酪	私聊			只接本段选中的回答，恢复时复核原入口。
+XSOCKSC	X	-	半块奶酪	私聊			当场，接任一答复
+M10	M	0	一张摊开的地图	婚后 · 炉火边	和她聊聊以后想去的地方。	Talk about all the places you want to go.	与妮薇娅结婚后，另一次在炉边安静独处。玩家自行决定是否讨论寿命。
+M11	M	0	还想看的风景	婚后 · 炉火边	由玩家选择要说的话。	Choose what to tell her.	只有玩家主动谈到寿命较短才可进入，退出可暂停。
+M13	M	0	先圈出来	婚后 · 炉火边	告诉她你最想去哪儿。	Tell her where you most want to go.	她接受玩家的祝愿，也保留自己的旅行愿望。
+M14	M	0	先去	婚后 · 炉火边	听完她的打算。	Listen to her plan.	私人场景一次性结束，无寿命模拟或死亡事件。
+M12	M	0	慢慢挑	婚后 · 炉火边	一起决定先往哪个方向看。	Decide which way to look first.	不把寿命未知或长寿玩家写成将要先离世，允许继续普通日常。
+M15	M	0	蓝的那一片	婚后 · 炉火边	收好地图。	Fold up the map.	只记谈话意向，不自动设定目的地。

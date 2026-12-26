@@ -1,0 +1,157 @@
+Node	Cursor	Type	Ref	Guard	Value	Alternate	Record	Game
+A10	1	line	NV_PQ_A10_01		1		007001	未实测
+A10	2	line	NV_PQ_A10_02		2		007002	未实测
+A11	1	line	NV_PQ_A11_01	curious=book	3		007003	未实测
+A11	2	line	NV_PQ_A11_02	curious=dragon	4		007004	未实测
+A11	3	line	NV_PQ_A11_03		5		007005	未实测
+A12	1	line	NV_PQ_A12_01	joke=bell	6		007006	未实测
+A12	2	line	NV_PQ_A12_02	joke=wing	7		007007	未实测
+A12	3	line	NV_PQ_A12_03		8		007008	未实测
+A12	4	line	NV_PQ_A12_04		9		007009	未实测
+A12	5	page	RUMOUR		201		006101	未实测
+A14	1	line	NV_PQ_A14_01	ink=last	10		00700A	未实测
+A14	2	line	NV_PQ_A14_02	ink=first	11		00700B	未实测
+A14	3	line	NV_PQ_A14_03		12		00700C	未实测
+A14	4	line	NV_PQ_A14_04		13		00700D	未实测
+A15	1	line	NV_PQ_A15_01		14		00700E	未实测
+A15	2	line	NV_PQ_A15_02		15	16	00700F	未实测
+A15	3	line	NV_PQ_A15_05		17		007011	未实测
+A15	4	line	NV_PQ_A15_06		18		007012	未实测
+A15	5	line	NV_PQ_A15_03		19		007013	未实测
+A15	6	line	NV_PQ_A15_04		20		007014	未实测
+A20	1	line	NV_PQ_A20_01		21		007015	未实测
+A21	1	page	NOTICE		202		006102	未实测
+A21	2	line	NV_PQ_A21_02		22		007016	未实测
+A21	3	line	NV_PQ_A21_03		23		007017	未实测
+A21	4	line	NV_PQ_A21_04		24		007018	未实测
+A23	1	line	NV_PQ_A23_01		25		007019	未实测
+A23	2	line	NV_PQ_A23_02		26		00701A	未实测
+A23	3	line	NV_PQ_A23_03		27		00701B	未实测
+A22	1	line	NV_PQ_A22_01	letter=plain	28		00701C	未实测
+A22	2	line	NV_PQ_A22_02	letter=open	29		00701D	未实测
+A22	3	page	PLAIN	letter=plain	203		006103	未实测
+A22	4	page	OPEN	letter=open	204		006104	未实测
+A22	5	line	NV_PQ_A22_05		30		00701E	未实测
+A24	1	line	NV_PQ_A24_01		31		00701F	未实测
+A25	1	line	NV_PQ_A25_01		32		007020	未实测
+A25	2	line	NV_PQ_A25_02		33		007021	未实测
+A25	3	line	NV_PQ_A25_03		34		007022	未实测
+A26	1	line	NV_PQ_A26_01	window=fix	35		007023	未实测
+A26	2	line	NV_PQ_A26_02	window=home	36		007024	未实测
+A26	3	line	NV_PQ_A26_03		37		007025	未实测
+A26	4	line	NV_PQ_A26_04		38		007026	未实测
+B11	1	page	DOGNOTE		205		006105	未实测
+B11	2	line	NV_PQ_B11_02		39		007027	未实测
+B11	3	line	NV_PQ_B11_03		40		007028	未实测
+B11	4	line	NV_PQ_B11_04		41		007029	未实测
+B12	1	line	NV_PQ_B12_01		42		00702A	未实测
+B13	1	line	NV_PQ_B13_01		43		00702B	未实测
+B13	2	line	NV_PQ_B13_02		44		00702C	未实测
+B14	1	line	NV_PQ_B14_01		45		00702D	未实测
+B14	2	line	NV_PQ_B14_02		46		00702E	未实测
+B15	1	line	NV_PQ_B15_01		47		00702F	未实测
+B16	1	page	RECEIPT		206		006106	未实测
+B16	2	line	NV_PQ_B16_01	find=paws	48		007030	未实测
+B16	3	line	NV_PQ_B16_02	find=bag	49		007031	未实测
+B16	4	page	REPLY		207		006107	未实测
+B16	5	line	NV_PQ_B16_04	letter=plain	50		007032	未实测
+B16	6	line	NV_PQ_B16_05	letter=open	51		007033	未实测
+B17	1	page	CORRECT		208		006108	未实测
+B17	2	line	NV_PQ_B17_02		52		007034	未实测
+B17	3	page	TEACHER		209		006109	未实测
+B17	4	line	NV_PQ_B17_04		53		007035	未实测
+B18	1	line	NV_PQ_B18_01		54		007036	未实测
+B18	2	line	NV_PQ_B18_05		55		007037	未实测
+B18	3	line	NV_PQ_B18_02		56		007038	未实测
+B18	4	line	NV_PQ_B18_03		57		007039	未实测
+B18	5	line	NV_PQ_B18_04		58		00703A	未实测
+C10	1	line	NV_PQ_C10_01		59		00703B	未实测
+C11	1	line	NV_PQ_C11_01		60	61	00703C	未实测
+C12	1	line	NV_PQ_C12_01		62		00703E	未实测
+C12F	1	line	NV_PQ_C12F_01		63		00703F	未实测
+C13	1	line	NV_PQ_C13_01		64		007040	未实测
+C13F	1	line	NV_PQ_C13F_01		65		007041	未实测
+C14	1	line	NV_PQ_C14_01	method=lamp	66		007042	未实测
+C14	2	line	NV_PQ_C14_02	method=frost	67		007043	未实测
+C14	3	page	RUB		210		00610A	未实测
+C14F	1	line	NV_PQ_C14F_01		68		007044	未实测
+C15	1	page	JOIN		211		00610B	未实测
+C15	2	line	NV_PQ_C15_02		69		007045	未实测
+C15	3	line	NV_PQ_C15_03		70		007046	未实测
+C15	4	line	NV_PQ_C15_04		71		007047	未实测
+C16	1	line	NV_PQ_C16_01	guess=answer	72		007048	未实测
+C16	2	line	NV_PQ_C16_02	guess=claw	73		007049	未实测
+C16	3	line	NV_PQ_C16_03		74		00704A	未实测
+C16	4	line	NV_PQ_C16_04		75		00704B	未实测
+C16	5	line	NV_PQ_C16_05		76		00704C	未实测
+D10	1	line	NV_PQ_D10_01		77		00704D	未实测
+D11	1	cue	breath		410		00630A	未实测
+D11	2	line	NV_PQ_D11_01		78		00704E	未实测
+D12	1	line	NV_PQ_D12_01	support=stay	79		00704F	未实测
+D12	2	line	NV_PQ_D12_02	support=show	80		007050	未实测
+D12	3	line	NV_PQ_D12_03		81		007051	未实测
+D12	4	caption	NV_PQ_D12_04		301		006201	未实测
+D12	5	line	NV_PQ_D12_05		82		007052	未实测
+D13	1	line	NV_PQ_D13_00		83		007053	未实测
+D13	2	caption	NV_PQ_D13_01		302		006202	未实测
+D13	3	line	NV_PQ_D13_02		84		007054	未实测
+D13	4	line	NV_PQ_D13_03		85		007055	未实测
+D13	5	caption	NV_PQ_D13_04		303		006203	未实测
+D13	6	caption	NV_PQ_D13_05		304		006204	未实测
+D14	1	line	NV_PQ_D14_01	topic=keeper	86		007056	未实测
+D14	2	line	NV_PQ_D14_02	topic=mark	87		007057	未实测
+D14	3	caption	NV_PQ_D14_03		305		006205	未实测
+D14	4	caption	NV_PQ_D14_04		306		006206	未实测
+D14	5	caption	NV_PQ_D14_05		307		006207	未实测
+D14	6	caption	NV_PQ_D14_06		308		006208	未实测
+D14	7	line	NV_PQ_D14_07		88		007058	未实测
+D14	8	caption	NV_PQ_D14_08		309		006209	未实测
+D15	1	line	NV_PQ_D15_01	tale=dog	89		007059	未实测
+D15	2	line	NV_PQ_D15_02	tale=taya	90		00705A	未实测
+D15	3	caption	NV_PQ_D15_03		310		00620A	未实测
+D15	4	line	NV_PQ_D15_04		91		00705B	未实测
+D15	5	caption	NV_PQ_D15_05		311		00620B	未实测
+D15	6	line	NV_PQ_D15_06		92		00705C	未实测
+D16	1	cue	echo		411		00630B	未实测
+D16	2	line	NV_PQ_D16_01	guess=answer	93		00705D	未实测
+D16	3	line	NV_PQ_D16_02	guess=claw	94		00705E	未实测
+D16	4	line	NV_PQ_D16_03		95		00705F	未实测
+D16	5	line	NV_PQ_D16_04		96		007060	未实测
+E10	1	line	NV_PQ_E10_01		97		007061	未实测
+E10	2	line	NV_PQ_E10_04	lights=listen	98		007062	未实测
+E10	3	line	NV_PQ_E10_05	lights=pass	99		007063	未实测
+E10	4	line	NV_PQ_E10_02		100		007064	未实测
+E10	5	line	NV_PQ_E10_03		101		007065	未实测
+E10L	1	line	NV_PQ_E10L_01		102		007066	未实测
+E10L	2	page	MOTHER		212		00610C	未实测
+E10L	3	line	NV_PQ_E10L_03		103		007067	未实测
+E11	1	line	NV_PQ_E11_01		104		007068	未实测
+E11	2	line	NV_PQ_E11_02		105		007069	未实测
+E12	1	line	NV_PQ_E12_01		106		00706A	未实测
+E12	2	page	BOOKDESK		213		00610D	未实测
+E12	3	page	CORRECT		208		006108	未实测
+E13	1	line	NV_PQ_E13_01		107		00706B	未实测
+E13	2	page	BOOKROAD		214		00610E	未实测
+E13	3	page	CORRECT		208		006108	未实测
+E14	1	line	NV_PQ_E14_01		108		00706C	未实测
+E14	2	line	NV_PQ_E14_02		109		00706D	未实测
+E14	3	line	NV_PQ_E14_03	method=lamp	110		00706E	未实测
+E14	4	line	NV_PQ_E14_04	method=frost	111		00706F	未实测
+E14	5	line	NV_PQ_E14_05		112		007070	未实测
+E14	6	line	NV_PQ_E14_06		113		007071	未实测
+E16	1	page	DESKNOTE	edition=desk	215		00610F	未实测
+E16	2	page	ROADNOTE	edition=road	216		006110	未实测
+E16	3	line	NV_PQ_E16_03	edition=desk	114		007072	未实测
+E16	4	line	NV_PQ_E16_04	edition=road	115		007073	未实测
+E16	5	page	HORSE		217		006111	未实测
+E16	6	line	NV_PQ_E16_06		116		007074	未实测
+E16	7	line	NV_PQ_E16_07		117		007075	未实测
+E16A	1	line	NV_PQ_E16A_01	edition=desk	118		007076	未实测
+E16A	2	line	NV_PQ_E16A_02	edition=road	119		007077	未实测
+E16B	1	cue	errata		412		00630C	未实测
+E17	1	line	NV_PQ_E17_01		120		007078	未实测
+E17	2	line	NV_PQ_E17_02		121		007079	未实测
+E17	3	line	NV_PQ_E17_03		122		00707A	未实测
+E18	1	line	NV_PQ_E18_01	future=walk	123	124	00707B	未实测
+E18	2	line	NV_PQ_E18_02	future=write	125		00707D	未实测
+E18	3	page	PROOF		218		006112	未实测

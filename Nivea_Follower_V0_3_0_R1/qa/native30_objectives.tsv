@@ -1,0 +1,56 @@
+﻿Index	NodeOrRoute	Site	GameZH	SourceEN	ReferenceEN	SourceZH	Game
+1	A10	WH	白漫城 · 问问妮薇娅在看什么。	Ask Nivea what she’s reading.	Whiterun · Ask Nivea what she’s reading.	问问妮薇娅在看什么。	未实测
+2	A11	WH	白漫城 · 听她讲完。	Hear her out.	Whiterun · Hear her out.	听她讲完。	未实测
+3	A12	WH	白漫城 · 查看龙临堡旧页的摹本。	Examine the facsimile from Dragonsreach.	Whiterun · Examine the facsimile from Dragonsreach.	查看龙临堡旧页的摹本。	未实测
+4	A13	WH	白漫城 · 弄清那三声钟的意思。	Find out what the three strokes meant.	Whiterun · Find out what the three strokes meant.	弄清那三声钟的意思。	未实测
+5	A14	WH	白漫城 · 听她还原雪坡上的经历。	Listen to her account of the slope.	Whiterun · Listen to her account of the slope.	听她还原雪坡上的经历。	未实测
+6	A15	WH	白漫城 · 商量如何拦下错误的说法。	Work out how to stop the bad advice spreading.	Whiterun · Work out how to stop the bad advice spreading.	商量如何拦下错误的说法。	未实测
+7	A20	WPOST	与妮薇娅一同更正北行传阅本。	Correct the caravan copy. Warn readers not to rely on bells.	Review the northbound copy with Nivea.	更正北行传阅本，注明不可依赖钟声驱龙。	未实测
+8	A21	WPOST	白漫城·战旗母马旅店 · 看她准备寄出的信。	Look at the letter she plans to send.	The Bannered Mare, Whiterun · Look at the letter she plans to send.	看她准备寄出的信。	未实测
+9	A23	WPOST	白漫城·战旗母马旅店 · 等她把这件事说完。	Let her finish the story.	The Bannered Mare, Whiterun · Let her finish the story.	等她把这件事说完。	未实测
+10	A22	WPOST	白漫城·战旗母马旅店 · 核对她选的那封信，把信和改稿一起寄出。	Check her chosen letter and post it with the correction.	The Bannered Mare, Whiterun · Check her chosen letter and post it with the correction.	核对她选的那封信，把信和改稿一起寄出。	未实测
+11	A24	TRIP	同行途中 · 看看她笔尖留下的小记号。	Ask about the little mark on the envelope.	Together after posting · Ask about the little mark on the envelope.	看看她笔尖留下的小记号。	未实测
+12	A25	TRIP	同行途中 · 听妮薇娅讲家乡亮灯的傍晚。	Hear about the lamps at dusk.	Together after posting · Hear about the lamps at dusk.	听妮薇娅讲家乡亮灯的傍晚。	未实测
+13	A26	TRIP	同行途中 · 听听窗子里是谁。	Find out who was at the window.	Together after posting · Find out who was at the window.	听听窗子里是谁。	未实测
+14	B10	TRIP	寄出满两日，到晨星城的风岳旅店向妮薇娅问信。	Ask Nivea about the post at the Windpeak Inn in Dawnstar two days after posting.	Two days after posting, ask Nivea about the mail at the Windpeak Inn in Dawnstar.	寄出满两日，到晨星城风峰客栈向妮薇娅问信。	未实测
+15	B11	DPOST	和妮薇娅读送信人留下的字条。	Read the carrier’s note and look for the mailbag on the shore.	Read the courier’s note with Nivea.	读完送信人的字条，去城外岸边找邮袋。	未实测
+16	B12	BEACH	晨星城西北岸石滩 · 和妮薇娅在岸边选一条痕迹。	Choose a trail with Nivea on the shore.	The shingle outside Dawnstar · Choose a trail with Nivea on the shore.	和妮薇娅在岸边选一条痕迹。	未实测
+17	B13	BEACH	晨星城西北岸石滩 · 看清松果在什么地方停了下来。	Find where Pinecone stopped.	The shingle outside Dawnstar · Find where Pinecone stopped.	看清松果在什么地方停了下来。	未实测
+18	B14	BEACH	晨星城西北岸石滩 · 顺着断带看看石缝下边。	Trace the strap into the gap in the rocks.	The shingle outside Dawnstar · Trace the strap into the gap in the rocks.	顺着断带看看石缝下边。	未实测
+19	B15	BEACH	与妮薇娅商量如何送回整袋信。	Return the whole mailbag to the Windpeak Inn.	Talk to Nivea about returning the entire mailbag.	带着完整邮袋回风峰客栈。	未实测
+20	B16	DPOST	晨星城·风岳旅店 · 读塔娅的回信。	Read Taya's reply.	The Windpeak Inn, Dawnstar · Read Taya's reply.	读塔娅的回信。	未实测
+21	B17	DPOST	晨星城·风岳旅店 · 翻开包布，查看伊尔莎的便笺。	Unwrap the parcel and read Ilsa's note.	The Windpeak Inn, Dawnstar · Unwrap the parcel and read Ilsa's note.	翻开包布，查看伊尔莎的便笺。	未实测
+22	B18	DPOST	晨星城·风岳旅店 · 听听妮薇娅小时候问过老师的问题。	Listen to the question Nivea asked her teacher as a child.	The Windpeak Inn, Dawnstar · Listen to the question Nivea asked her teacher as a child.	听听妮薇娅小时候问过老师的问题。	未实测
+23	C10	RUIN	在迎风遗址标记西南或西侧外沿和妮薇娅核对拓印，无需靠近基座。	Find the stone matching Ilsa's rubbing outside Windward Ruins.	Compare the rubbing with Nivea west or southwest of the Windward Ruins marker. Stay clear of the pedestal.	在遗址外墙脚寻找旧拓印对应的石头。	未实测
+24	C11	RUIN	迎风遗址西南或西侧 · 选一种办法显出冰下的刻线。	Find a way to uncover the marks under the ice.	Outside Windward Ruins · Find a way to uncover the marks under the ice.	选一种办法显出冰下的刻线。	未实测
+25	C12	RUIN	迎风遗址西南或西侧 · 调整灯光角度。	Adjust the angle of the lantern.	Outside Windward Ruins · Adjust the angle of the lantern.	调整灯光角度。	未实测
+26	C12F	RUIN	迎风遗址西南或西侧 · 把灯靠近石头下沿。	Hold the light near the lower edge.	Outside Windward Ruins · Hold the light near the lower edge.	把灯靠近石头下沿。	未实测
+27	C13	RUIN	迎风遗址西南或西侧 · 决定先按住纸的哪一端。	Choose where to hold the paper first.	Outside Windward Ruins · Choose where to hold the paper first.	决定先按住纸的哪一端。	未实测
+28	C13F	RUIN	迎风遗址西南或西侧 · 松开下沿，从上向下按。	Free the lower edge and press down from the top.	Outside Windward Ruins · Free the lower edge and press down from the top.	松开下沿，从上向下按。	未实测
+29	C14	RUIN	迎风遗址西南或西侧 · 把旧钟舌的刻痕和拓印合在一起。	Match the marks on the clapper to the rubbing.	Outside Windward Ruins · Match the marks on the clapper to the rubbing.	把旧钟舌的刻痕和拓印合在一起。	未实测
+30	C14F	RUIN	迎风遗址西南或西侧 · 翻转钟舌，拼合两半。	Turn the clapper over and match the halves.	Outside Windward Ruins · Turn the clapper over and match the halves.	翻转钟舌，拼合两半。	未实测
+31	C15	RUIN	迎风遗址西南或西侧 · 分辨谁走向屋子，谁往岸边去。	Work out which tracks head home and which lead to the shore.	Outside Windward Ruins · Work out which tracks head home and which lead to the shore.	分辨谁走向屋子，谁往岸边去。	未实测
+32	C16	RUIN	迎风遗址西南或西侧 · 从拓片背面找出两块海岩。	Find the twin rocks on the back of the rubbing.	Outside Windward Ruins · Find the twin rocks on the back of the rubbing.	从拓片背面找出两块海岩。	未实测
+33	D10	ROCK	从晨星城西矿场绕过山脊，回西北岸的干地和妮薇娅核对拓片。	Compare the rubbing with Nivea on dry ground by the twin rocks.	Go around the ridge by Dawnstar’s western mine. Check the rubbing with Nivea on dry land on the northwest shore.	沿海岸走到双岩附近，在陆地上和她核对拓片。	未实测
+34	D11	ROCK	晨星城西北岸 · 让妮薇娅决定如何开口。	Give Nivea time to choose her words.	The twin rocks outside Dawnstar · Give Nivea time to choose her words.	让妮薇娅决定如何开口。	未实测
+35	D12	ROCK	晨星城西北岸 · 听古龙回答她的问题。	Listen to the old dragon's answer.	The twin rocks outside Dawnstar · Listen to the old dragon's answer.	听古龙回答她的问题。	未实测
+36	D13	ROCK	晨星城西北岸 · 听守风者讲起霜鳞族。	Hear what the Windkeeper remembers of the Frostscales.	The twin rocks outside Dawnstar · Hear what the Windkeeper remembers of the Frostscales.	听守风者讲起霜鳞族。	未实测
+37	D14	ROCK	晨星城西北岸 · 弄明白最后一道痕的来历。	Learn who left the final mark.	The twin rocks outside Dawnstar · Learn who left the final mark.	弄明白最后一道痕的来历。	未实测
+38	D15	ROCK	晨星城西北岸 · 在道别前把她的回答留在石上。	Leave her reply on the stone before saying goodbye.	The twin rocks outside Dawnstar · Leave her reply on the stone before saying goodbye.	在道别前把她的回答留在石上。	未实测
+39	D16	ROCK	晨星城西北岸 · 和妮薇娅一起离开海岸。	Leave the shore together.	The twin rocks outside Dawnstar · Leave the shore together.	和妮薇娅一起离开海岸。	未实测
+40	E10	DPOST	晨星城·风岳旅店 · 问妮薇娅接下来打算怎么做。	Ask Nivea what she plans to do next.	The Windpeak Inn, Dawnstar · Ask Nivea what she plans to do next.	问妮薇娅接下来打算怎么做。	未实测
+41	E10L	DPOST	晨星城·风岳旅店 · 读一页她愿意给你看的家信。	Read the page she offers you.	The Windpeak Inn, Dawnstar · Read the page she offers you.	读一页她愿意给你看的家信。	未实测
+42	E11	DPOST	晨星城·风岳旅店 · 和她选择第一册路书的去处。	Choose where to leave the first copy of the road book with her.	The Windpeak Inn, Dawnstar · Choose where to leave the first copy of the road book with her.	和她选择第一册路书的去处。	未实测
+43	E12	DPOST	晨星城·风岳旅店 · 把第一册托给客栈传阅。	Leave the first copy at the inn for travellers.	The Windpeak Inn, Dawnstar · Leave the first copy at the inn for travellers.	把第一册托给客栈传阅。	未实测
+44	E13	DPOST	晨星城·风岳旅店 · 把第一册托给下一趟送信人。	Leave the first copy for the next carrier.	The Windpeak Inn, Dawnstar · Leave the first copy for the next carrier.	把第一册托给下一趟送信人。	未实测
+45	E14	DPOST	晨星城·风岳旅店 · 交寄家书、拓片、给塔娅的公开路标和旧钟舌。	Send the family letter, the rubbing, the public landmarks and the old clapper.	The Windpeak Inn, Dawnstar · Send the family letter, the rubbing, the public landmarks and the old clapper.	交寄家书、拓片、给塔娅的公开路标和旧钟舌。	未实测
+46	E15	TRIP	第二次寄出满两日，到白漫城的战旗母马旅店和妮薇娅取信。	Collect Taya's next letter at the Bannered Mare after two days.	Two days after the second post, collect the mail with Nivea at the Bannered Mare in Whiterun.	两日后，在母马横幅签收最后一封信。	未实测
+47	E16	WPOST	白漫城·战旗母马旅店 · 先看读者批注，再读塔娅的账单。	Read the new note, then Taya's bill.	The Bannered Mare, Whiterun · Read the new note, then Taya's bill.	先看读者批注，再读塔娅的账单。	未实测
+48	E16A	WPOST	白漫城·战旗母马旅店 · 确认勘误要送回第一册所在的地方。	Check where the correction should go.	The Bannered Mare, Whiterun · Check where the correction should go.	确认勘误要送回第一册所在的地方。	未实测
+49	E16B	WPOST	白漫城·战旗母马旅店 · 问问她会怎样写下那段往事。	Ask how she’ll tell the story.	The Bannered Mare, Whiterun · Ask how she’ll tell the story.	问问她会怎样写下那段往事。	未实测
+50	E17	WPOST	白漫城·战旗母马旅店 · 翻开妮薇娅亲手装订的校样。	Look through the proof copy Nivea bound for you.	The Bannered Mare, Whiterun · Look through the proof copy Nivea bound for you.	翻开妮薇娅亲手装订的校样。	未实测
+51	E18	WPOST	白漫城·战旗母马旅店 · 听完她的回答，收好校样。	Hear her answer and keep the proof copy.	The Bannered Mare, Whiterun · Hear her answer and keep the proof copy.	听完她的回答，收好校样。	未实测
+109	PQ_A15_1	WPOST	到白漫城的战旗母马旅店，和妮薇娅翻开传阅本。	Find the northbound caravan's copy at the Bannered Mare.	Open the circulating copy with Nivea at the Bannered Mare in Whiterun.	在母马横幅找到北行商队的传阅本	未实测
+123	PQ_B11_1	BEACH	从晨星城西矿场绕过山脊，到西北岸石滩和妮薇娅查看邮袋痕迹。	Inspect the trails with Nivea on the shore outside town.	Go around the ridge by Dawnstar’s western mine. Check the northwest shingle for signs of the mailbag with Nivea.	到城外的石滩，和妮薇娅一起查看痕迹	未实测
+128	PQ_B15_1	DPOST	回晨星城的风岳旅店，和妮薇娅交还整袋信。	At the inn, return the whole bag and collect your parcel.	Take the whole mailbag back to the Windpeak Inn in Dawnstar with Nivea.	回到风峰客栈，交回整袋，领取自己的包裹	未实测
+156	PQ_D16_1	DPOST	回晨星城的风岳旅店，陪妮薇娅整理书稿。	Go back to the Windpeak Inn and go through her notes together.	Help Nivea sort her papers back at the Windpeak Inn in Dawnstar.	回风峰客栈，陪她整理书稿	未实测

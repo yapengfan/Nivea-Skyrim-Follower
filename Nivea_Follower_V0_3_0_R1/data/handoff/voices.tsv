@@ -1,0 +1,126 @@
+﻿LineID	Speaker	ResponseZH	VoiceEN	DeliveryZH	Node	Guard
+NV_PQ_A10_01	妮薇娅	过来一下。你读过那种书吗？翻着翻着，突然发现里面有你。	Come here a moment. Ever been halfway through a book and found yourself in it?	悄悄招呼	A10	
+NV_PQ_A10_02	妮薇娅	我来白漫城那会儿，查到过一条白龙。	When I came to Whiterun, I found an account of a white dragon.	忍着笑	A10	
+NV_PQ_A11_01	妮薇娅	别急。先听听他们怎么说这条龙的。	Hang on. Listen to what they said about the dragon first.	卖个关子	A11	curious=book
+NV_PQ_A11_02	妮薇娅	北边。一条旧商道上。	Up north, on an old trade road.	像在指地图	A11	curious=dragon
+NV_PQ_A11_03	妮薇娅	说是大雪天，一条白龙堵住了七个人。有人敲了三下钟，它就跑了。	Seven people cornered by a white dragon in a blizzard. Someone rang a bell three times. Off it went.	当作吓人故事讲	A11	
+NV_PQ_A12_01	妮薇娅	对那一条有用。	It worked on that one.	认真点头	A12	joke=bell
+NV_PQ_A12_02	妮薇娅	挺熟的。今早还替她梳了头。	Quite well. I brushed her hair this morning.	轻轻吸气	A12	joke=wing
+NV_PQ_A12_03	妮薇娅	……那一条是我。	…That one was me.	停半拍	A12	
+NV_PQ_A12_04	妮薇娅	看最后一行。我连字迹一起描下来了。你看出哪儿不对了没？	Look at that last line. I copied the handwriting too. Notice anything odd?	邀请玩家凑近	A12	
+NV_PQ_A14_01	妮薇娅	那句是别人添的。我写的在上头。麻烦也出在上头。	Someone added that. I wrote the bit above it. That's where the trouble started.	忙着摇头	A14	ink=last
+NV_PQ_A14_02	妮薇娅	对。那个“退”字我认得。我写到那儿，笔尖还劈了。	Yes. I know that word, “withdrew.” The nib split as I wrote it.	安静下来	A14	ink=first
+NV_PQ_A14_03	妮薇娅	商队有七个人。最后一个伤了腿，雪又大，他老往岔路上走。	There were seven in the caravan. The last man hurt his leg. In all that snow he kept taking the wrong fork.	回忆	A14	
+NV_PQ_A14_04	妮薇娅	我就爬到块黑石头上，把翅膀张开。他回头还能看见我，就知道没走偏。	So I climbed onto a black rock and spread my wings. If he could still see me, he was on the right path.	用手比高度	A14	
+NV_PQ_A15_01	妮薇娅	塔娅。我从小的朋友。第七个人进了驿舍，她就慢慢敲了三下。	Taya. We grew up together. When the seventh man got inside, she rang the bell three times, nice and slow.	说到名字时放松	A15	
+NV_PQ_A15_02	妮薇娅	“人齐啦。你也回来吧。”就这个意思。	“Everyone's in. You can come back now.” That's all it meant.	短促地模仿老朋友	A15	
+NV_PQ_A15_MEM	妮薇娅	“人齐啦，你也回来吧。”跟我娘叫我回去补踩那一脚，一个意思。	“Everyone’s in. Come on home.” Same as Mum asking me to go back and make that step creak.	前半句学塔娅，后半句笑着对玩家说	A15	
+NV_PQ_A15_05	妮薇娅	我们那儿，传讯水晶能把话从一座塔送到另一座。可我站在半山腰呀。	Back home, crystals carry messages from tower to tower. I was halfway up a mountain.	笑自己站错地方	A15	
+NV_PQ_A15_06	妮薇娅	塔娅只要一敲钟，整条坡上的人都能听见。	All Taya had to do was ring the bell. Everyone on that slope could hear it.	把话接回纸上	A15	
+NV_PQ_A15_03	妮薇娅	我把叫我回去那句给省了。下一个读到的人，兴许真会拎口钟去见龙。	I left out the part about calling me back. Now someone might actually go out to face a dragon with a bell.	收起笑意	A15	
+NV_PQ_A15_04	妮薇娅	母马横幅那儿有一册正要往北送。走，先把那一行划掉。	There's a copy at the Bannered Mare about to go north. Come on. Let's strike that line out first.	自己拿主意	A15	
+NV_PQ_A20_01	妮薇娅	在这儿。一模一样，连那个墨点都照着描了。	Here it is. They even copied the blot.	急着确认	A20	
+NV_PQ_A21_02	妮薇娅	底下我留了一行。想写上敲钟的人，可上回就是我替她拿了主意。	I left a line for the bell ringer. Trouble is, last time I decided for her.	发愁	A21	
+NV_PQ_A21_03	妮薇娅	我怕有人去找她，顺着就能摸到我家。她说，问不问是人家的事，答不答她自己知道。	I was afraid they'd trace her back to my home. She said people could ask. She could decide what to tell them.	有点难为情	A21	
+NV_PQ_A21_04	妮薇娅	我给她写了两封信。你帮我挑个开头吧？	I've written her two letters. Help me pick an opening?	放低声音	A21	
+NV_PQ_A23_01	妮薇娅	我躲在驿舍后门，听见有人说那条龙一张翅膀，比整座驿舍都大。	I was outside the back door. Someone said the dragon's wings were wider than the whole inn.	憋了半天	A23	
+NV_PQ_A23_02	妮薇娅	我还伸手比了一下。……有那么一会儿，我可得意了。	I even stretched my arms out to check. …For a moment there, I was very pleased with myself.	小声承认	A23	
+NV_PQ_A23_03	妮薇娅	屋里那个伤了腿的人一直在说我给他指路。我倒把他的话忘了写。	The man with the hurt leg kept saying I'd shown him the way. I left his words out, too.	慢一点	A23	
+NV_PQ_A22_01	妮薇娅	好。第一句就写对不起。后面那半页解释我先撕了。	Right. “I'm sorry.” First line. I'll tear out the half page of excuses.	下决心	A22	letter=plain
+NV_PQ_A22_02	妮薇娅	“塔娅，你猜后来传成了什么？”嗯。她会接着往下看的。	“Taya, guess what people are saying now.” Yes. She'll read on.	念给自己听	A22	letter=open
+NV_PQ_A22_05	妮薇娅	塔娅这阵子在海峡这边的驿站值班。我让她把回信捎到晨星城。	Taya's on duty at the post on this side of the strait. I've asked her to send word to Dawnstar.	交代去处	A22	
+NV_PQ_A24_01	妮薇娅	哎，你刚看见信封上那盏小灯了吧？写信给家里人，我总爱画一个。	Did you see the little lamp I drew on the envelope? I put one on every letter home.	收起笔才想起来	A24	
+NV_PQ_A25_01	妮薇娅	小时候一到傍晚，我就往街口跑。卖面包的还以为我每天都饿得那么早。	Every evening I'd run to the corner. The baker thought I was hungry for supper awfully early.	先逗一句	A25	
+NV_PQ_A25_02	妮薇娅	我在等天黑。山脚下的水晶灯一盏接一盏亮起来，一直亮到观星塔顶。	I was waiting for dusk. The crystal lamps came on one by one, all the way up to the observatory.	视线慢慢抬高	A25	
+NV_PQ_A25_03	妮薇娅	有一盏最有意思。亮一下，灭一下，再亮一下。天天都这样。	One was funny. On, off, then on again. Every single evening.	轻声数着	A25	
+NV_PQ_A26_01	妮薇娅	修过。人家爬了三层楼，站在窗边等了半天，灯好好的。	They tried. A man climbed three flights of stairs and stood by the window for ages. The lamp was fine.	学修灯人无可奈何	A26	window=fix
+NV_PQ_A26_02	妮薇娅	这么好猜啊？我可是盯着那扇窗看了好几天才弄明白。	That easy to guess? I watched that window for days before I worked it out.	故意有点不服气	A26	window=home
+NV_PQ_A26_03	妮薇娅	是我娘。她看见我站在街口，就拿手里的布把灯遮一下，再掀开。	It was Mum. When she saw me on the corner, she'd hold her sewing over the lamp, then lift it away.	说到娘时笑起来	A26	
+NV_PQ_A26_04	妮薇娅	我就把左边翅膀举一下。……隔着那么多扇窗，她一眼就能找着我。	I'd lift my left wing. …All those windows, and she could always pick me out.	停一下，轻轻说完	A26	
+NV_PQ_B11_02	妮薇娅	谢天谢地，它自己回来了。……你还不知道松果是谁吧？	Thank goodness he got back on his own. …I haven't told you about Pinecone, have I?	读到袖口就放心了	B11	
+NV_PQ_B11_03	妮薇娅	塔娅养的狗。小时候一犯困，就得找个人，把鼻子往人家袖子里一塞。	He's Taya's dog. As a pup, whenever he got sleepy he'd find a sleeve to poke his nose into.	想笑又有点心疼	B11	
+NV_PQ_B11_04	妮薇娅	走，咱俩去找那袋信。你看，还有别人在等呢。	Come on. Let's find that bag. We're not the only ones waiting.	招呼玩家	B11	
+NV_PQ_B12_01	妮薇娅	这边是爪子印。另一边像是有个重东西，一路拖到石头后头去了。	Paw prints this way. Something heavy dragged along the ground there, round that rock.	蹲下辨认	B12	
+NV_PQ_B13_01	妮薇娅	你看这儿，它围着同一块石头转了三圈。底下是不是露着一小截蓝布？	Look, he went round this rock three times. Is that a bit of blue cloth sticking out underneath?	顺着痕迹辨认	B13	
+NV_PQ_B13_02	妮薇娅	是信袋上的结。我教塔娅系的。她每次都把两头留得一长一短。	That's the knot on the bag. I taught Taya how to tie it. She always leaves one end longer.	认出熟悉的手艺	B13	
+NV_PQ_B14_01	妮薇娅	先别拽。带子卡住了。哎，你看上边这一排小坑。	Wait, the strap's caught. See that row of little dents along the top?	提醒玩家	B14	
+NV_PQ_B14_02	妮薇娅	它拿牙咬住袋口，硬是往回拖了这么远。来，帮我把这头抬一下。	He dragged it all this way by the flap, with his teeth. Here, help me lift this end.	轻声心疼	B14	
+NV_PQ_B15_01	妮薇娅	我的信就在最上头。……算啦，先把整袋送回去。还得问问松果的脚。	Mine's right on top. …It can wait. Let's take the whole bag back and ask about his paw.	忍住没拆	B15	
+NV_PQ_B16_01	妮薇娅	三圈。我就说它不肯丢下那袋信吧。回去得叫塔娅把结再系大点。	Three times round that rock. He wouldn't leave it. I'll tell Taya to tie an even bigger knot next time.	读完收条才笑	B16	find=paws
+NV_PQ_B16_02	妮薇娅	这排牙印透过袋口，正好咬在我名字上。收得可严实了。	His teeth went right through the flap. Look, there's a bite mark on my name. Very secure delivery.	发现牙印	B16	find=bag
+NV_PQ_B16_04	妮薇娅	我那封信念了三遍，才敢把“对不起”留下。你看，她第一句就说，写吧。	I read my apology three times before I let it stand. And here she is, telling me to put her name in.	长舒口气	B16	letter=plain
+NV_PQ_B16_05	妮薇娅	她肯定读到那条龙就骂了我一句。然后坐下来，替我把漏的那句话补上了。	I bet she called me an idiot when she got to the dragon. Then she sat down and filled in what I'd missed.	看信头	B16	letter=open
+NV_PQ_B17_02	妮薇娅	好沉。她把驿舍那口钟的钟舌给我寄来了。……等一下，布里还有张纸。	That's heavy. She sent me the clapper from the old bell. …Wait, there's a note in the wrapping.	掂了一掂	B17	
+NV_PQ_B17_04	妮薇娅	我老师。你看她这个问号，连下面那个点都快戳穿纸了。	My teacher. Look at that question mark. She's nearly poked the dot right through the paper.	念到末尾笑了	B17	
+NV_PQ_B18_01	妮薇娅	我们家那边，外人管我们叫霜鳞族。你看我这对角，大概也能猜到一点。	People from outside call us Frostscales. Looking at these horns, you can probably guess why.	很平常地说	B18	
+NV_PQ_B18_05	妮薇娅	我家在海峡北边。城里的藏书楼有六层，专放航海图的那层，我从小逛到大。	Home's across the strait. Our library has six floors. I grew up wandering the one full of sea charts.	没忍住说起自己最喜欢的地方	B18	
+NV_PQ_B18_02	妮薇娅	我们的祖先和龙一起生活过。龙血倒是传下来了。老祖宗那些本事，丢了大半。	My ancestors lived alongside dragons. We still have dragon blood. Most of the old gifts are gone.	认真	B18	
+NV_PQ_B18_03	妮薇娅	家里的书上画过这两排印子。旁边一排小脚印，一排大得像能把房顶踩穿。	I've seen these marks in a book at home. Little footprints beside prints big enough to go through a roof.	摸着刻痕	B18	
+NV_PQ_B18_04	妮薇娅	我问老师，要是今天还能见到一头老龙，它还认得我们吗？	I asked my teacher, if we met one of those old dragons today, would it remember us?	坦白	B18	
+NV_PQ_C10_01	妮薇娅	就是这块。老师连旁边那道裂缝都拓下来了。你瞧，底下还是一整层冰。	This is it. She even got the crack along the edge. Look, the bottom's still under ice.	对照两处缺角	C10	
+NV_PQ_C11_01	妮薇娅	线比头发还细。你帮我举一下灯，或者咱们试试我那个冻气泡的笨办法？	Those lines are finer than a hair. Hold the lamp for me? Or shall we try my old trick with frozen bubbles?	担心刮坏	C11	
+NV_PQ_C11_MEM	妮薇娅	还记得我非要冻住的气泡吗？好像真能派上用场了。或者你帮我举一下灯？	Remember that bubble I was so keen to freeze? Might come in handy after all. Or shall we try the lantern?	有点心虚，两种方法都愿意试	C11	
+NV_PQ_C12_01	妮薇娅	这么正对着照，我就只能看见自己的鼻子。你往低处试试？	Straight on, all I can see is my nose. Try a little lower?	请玩家帮忙	C12	
+NV_PQ_C12F_01	妮薇娅	好，这回我的两只角都看清了。灯口靠着底下那道缝，再试一次。	Good, now I can see both horns. Put the lamp by that crack at the bottom and try again.	忍笑	C12F	
+NV_PQ_C13_01	妮薇娅	下面有道口子，得给气泡留条路。咱们从哪头开始按？	There's a gap at the bottom. We need to let the bubbles out. Which end shall we start at?	说得很慢	C13	
+NV_PQ_C13F_01	妮薇娅	瞧，泡倒是冻住了，字也挡住了。掀开底下那头，咱们从上往下按。	Look, the bubbles froze beautifully. Right over the marks. Lift the bottom and press from the top.	有点得意又泄气	C13F	
+NV_PQ_C14_01	妮薇娅	别动。你把冰底下每一道划痕都照出来了。	Hold it there. You've lit up every little scratch under the ice.	欣赏玩家的操作	C14	method=lamp
+NV_PQ_C14_02	妮薇娅	纸揭下来了，霜还在！我要把这张寄给老师看。	The paper's off and the frost is still there! I've got to send my teacher a copy.	惊喜	C14	method=frost
+NV_PQ_C14F_01	妮薇娅	两头各剩半个圆。要是把这头翻过来呢？	We've got half a circle at either end. What if we turn this one over?	在找没接上的地方	C14F	
+NV_PQ_C15_02	妮薇娅	我多描了两份。给老师一份，咱俩留一份。	I traced two extra copies. One for my teacher and one for us.	收好纸笔	C15	
+NV_PQ_C15_03	妮薇娅	这儿是屋子，三道短痕在屋子边上。小脚印全进去了。	Here's a house. Three short cuts beside it. All the little tracks go inside.	看懂了第一排	C15	
+NV_PQ_C15_04	妮薇娅	大的这排还在往海边走。最后一划那么深，石头都崩了。	The big tracks keep going towards the sea. That last stroke took a chip out of the stone.	迟疑	C15	
+NV_PQ_C16_01	妮薇娅	三下叫人回来。一下告诉他们……我也到了？	Three strokes to call someone home. One to say… I'm home too?	慢慢试着说	C16	guess=answer
+NV_PQ_C16_02	妮薇娅	我把手摊开都没那道痕宽。真想看看这只爪子。	That groove's wider than my hand. I'd love a look at the claw that made it.	用指腹比	C16	guess=claw
+NV_PQ_C16_03	妮薇娅	我娘讲过一头龙，叫它“守风的”。下雪天，它会沿着海岸找掉队的人。	Mum used to tell me about a dragon she called the Windkeeper. It searched the coast for stragglers in the snow.	像想起了睡前故事	C16	
+NV_PQ_C16_04	妮薇娅	我小时候问它白天睡哪儿。娘说它把下巴搁在海边两块石头中间，刚好卡住。	I asked where it slept. Mum said it tucked its chin between two rocks by the sea. Just the right fit.	想起好笑的一句	C16	
+NV_PQ_C16_05	妮薇娅	你看拓片背面这两块石头，中间还真有个下巴印。	Look at the rocks on the back of the rubbing. There's even a dent for a chin.	让玩家也翻过来看	C16	
+NV_PQ_D10_01	妮薇娅	就是这道凹口。等一下……浪都退了，你听，石头那头还在喘气。	That's the hollow. Wait… the wave's gone out. Something's still breathing behind those rocks.	说到一半停下来	D10	
+NV_PQ_D11_01	妮薇娅	我写了两页问题，还排了个先后。现在就记得头一句了。	I wrote two pages of questions. Put them in order and everything. Now I can only remember the first.	很轻，原先准备的话全乱了	D11	
+NV_PQ_D12_01	妮薇娅	嗯。你别再往后退啦。我一伸手得够得着你。	All right. Don't step any farther back. I want to be able to reach you.	对玩家	D12	support=stay
+NV_PQ_D12_02	妮薇娅	好。你按住那一头。……哎，纸拿反了。给我吧，我也拿反过。	All right. Hold that end. …Oh, it's upside down. Here. I did that too.	忍住笑，缓过劲来	D12	support=show
+NV_PQ_D12_03	妮薇娅	我叫妮薇娅。海峡北边，山里那些长角、有翅膀的人……你还记得我们吗？	I'm Nivea. The people in the mountains across the strait, with horns and wings… do you remember us?	隔着海岩，努力说清楚	D12	
+NV_PQ_D12_05	妮薇娅	……我得给我娘写封信。	…I need to write to Mum.	半晌才对玩家说	D12	
+NV_PQ_D13_00	妮薇娅	我手上有张拓片。上头有两排脚印，一排跟我的差不多，另一排……好大。	I've got a rubbing here. Two sets of tracks. One about my size. The other… much bigger.	按住纸角，重新鼓起勇气	D13	
+NV_PQ_D13_02	妮薇娅	痒得睡不着。我娘拿粗布给我缠床柱。	They itch so much you can't sleep. Mum wrapped my bedpost in rough cloth.	立刻摸了摸自己的角	D13	
+NV_PQ_D13_03	妮薇娅	我们身上流着龙的血。可最早那一代，究竟是怎么来的？	We have dragon blood. But how did it begin, with the very first of us?	终于敢问	D13	
+NV_PQ_D14_01	妮薇娅	房子边上三道短痕。钟响了三下，人都进屋了。那会儿还在外面的是你吗？	Three marks by the house. Three strokes of the bell. Everyone was inside. Were you still out there?	一边看图一边问	D14	topic=keeper
+NV_PQ_D14_02	妮薇娅	大脚印旁边还有一道深痕，石头都崩了。你认得吗？	There's a deep mark beside the big tracks. It chipped the stone. Do you remember it?	说清刻痕在哪里	D14	topic=mark
+NV_PQ_D14_07	妮薇娅	我一直以为那三下是故事的最后一句。	I always thought those three strokes were the end of the story.	这才听明白	D14	
+NV_PQ_D15_01	妮薇娅	送信的那位一直在等。等到一只小狗瘸着腿跑回来，把鼻子塞进他袖口。	A carrier waited for a little dog with a sore paw. Then he felt a cold nose slip up his sleeve.	忍不住笑	D15	tale=dog
+NV_PQ_D15_02	妮薇娅	有一年，我就是最后一个。朋友等得烦了，开门差点把我拍进雪里。	One winter, I was the last one. My friend got tired of waiting and nearly knocked me into a snowdrift with the door.	认真	D15	tale=taya
+NV_PQ_D15_04	妮薇娅	讲。说你睡觉老把下巴卡在两块石头中间。	They do. They say you get your chin stuck between two rocks when you sleep.	笑着答	D15	
+NV_PQ_D15_06	妮薇娅	咱们也该回去啦。你拿着这块小石头，借我敲一下。	Time we were heading back. Hold this little stone for me. I'd like to give it a tap.	忍着笑，回头	D15	
+NV_PQ_D16_01	妮薇娅	你猜对了。真有人等那一声。	You were right. Someone really was waiting for an answer.	服气	D16	guess=answer
+NV_PQ_D16_02	妮薇娅	得，爪印也认对了。刚才没问它，爪子有没有敲疼。	You were right about the claw. I forgot to ask if that hurt.	看拓片	D16	guess=claw
+NV_PQ_D16_03	妮薇娅	我娘肯定先问，见着它怎么不多聊一会儿。……我倒是想啊。	Mum's going to ask why I didn't stay and talk longer. …Believe me, I wanted to.	一半高兴一半发愁	D16	
+NV_PQ_D16_04	妮薇娅	回去先给我娘写信。还得问问塔娅，肯不肯再帮我一个忙。	I'll write to Mum when we get back. And I need to ask Taya one more favour.	总算放松下来	D16	
+NV_PQ_E10_01	妮薇娅	给我娘写了整整一页“它回我话了”。写到第二页才想起来，我还没说它是谁。	I filled a page telling Mum, “It answered me!” It took me till page two to say who I meant.	自己先笑出声	E10	
+NV_PQ_E10_04	妮薇娅	信封上那盏灯，我这次添了半边翅膀。我娘一眼就能认出来。	I drew a wing beside the lamp on the envelope this time. Mum will know just what it means.	两人都知道窗边发生过什么	E10	lights=listen
+NV_PQ_E10_05	妮薇娅	写完才想起来，她收到这封信还得等下一班船。真想看看她读到这儿的样子。	Then I remembered it has to wait for the next ship. I wish I could see her face when she reads it.	想起母亲	E10	lights=pass
+NV_PQ_E10_02	妮薇娅	剩下这些，我想编成一本路书。哪段不好走，哪家驿舍有干袜子，谁告诉我的。	I want to make a road book out of the rest. Bad stretches, places to get dry socks, who told me what.	指着摊开的纸	E10	
+NV_PQ_E10_03	妮薇娅	有一栏我打算一直空着。等后来走过的人说，这里写错了。	I'm leaving a column blank, so the next person down that road can tell me what I got wrong.	想了一下	E10	
+NV_PQ_E10L_01	妮薇娅	喏，这页可以。下一页写的是你，先别翻。	Here. You can read this page. The next one's about you. No peeking.	假装按住下一页	E10L	
+NV_PQ_E10L_03	妮薇娅	谁小时候还没干过点傻事啊。把那叠纸递给我吧，咱们给路书挑个去处。	Oh, you did silly things too. Pass me those pages. We ought to decide where the book's going.	有点不好意思	E10L	
+NV_PQ_E11_01	妮薇娅	回家的航线，还有它睡觉的地方，我只写给家里。塔娅那栏，就写她的名字。	Only my family gets the route home or the spot where it sleeps. Just Taya's name in her column.	先划清公开本的范围	E11	
+NV_PQ_E11_02	妮薇娅	我手上够订一本。放旅店里，谁来都能添一笔。给跑信的人，也许能带得更远。	I've enough to bind one copy. Anyone could add a note at the inn. A carrier could take it much farther.	商量	E11	
+NV_PQ_E12_01	妮薇娅	那我把笔也拴上。你说拴几支，才够用到下个星期？	I'll tie a pen to it, then. How many pens do you reckon it'll take to get us through the week?	兴致上来	E12	
+NV_PQ_E13_01	妮薇娅	我给封皮包层油布。这回让送信的自己背。松果休假。	I'll wrap the cover in oilcloth. The carrier can carry it this time. Pinecone's on holiday.	仔细打结	E13	
+NV_PQ_E14_01	妮薇娅	我小时候翻到过一段，说有条沟连人带马都能陷进去。我在旁边写了句“那你后来怎么出来的？”	As a child I read about a ditch that swallowed a horse and rider. I wrote, “How did you get out?” in the margin.	提起童年	E14	
+NV_PQ_E14_02	妮薇娅	我等了一冬天。塔娅说那人现在就住她值班的驿站旁边。可算逮着他了。	I waited all winter. Taya says he lives next door to her post now. At last, I've got him.	等了许多年的小问题	E14	
+NV_PQ_E14_03	妮薇娅	还有你的法子。灯要放低。我给老师画个图，免得她再拿刀去刮。	And your trick with the lamp. Keep it low. I'll draw it for my teacher before she goes at the ice with a knife again.	对着拓印	E14	method=lamp
+NV_PQ_E14_04	妮薇娅	底下我写了句，“冻气泡还是有用的。”老师一看就懂。	I added a note. “Freezing bubbles came in handy after all.” My teacher will know what I mean.	有点得意	E14	method=frost
+NV_PQ_E14_05	妮薇娅	给娘的信，给老师的拓片，给塔娅的路标和问题。还有这个，钟舌也得还人家。	Mum's letter, the rubbing for my teacher, the map and question for Taya. Oh, and the clapper goes back too.	打包，一样一样数	E14	
+NV_PQ_E14_06	妮薇娅	“替我收好啊。等我回去，还想再听它响一回。”	“Keep it safe for me. I'd like to hear it ring again when I come home.”	念添在纸上的话	E14	
+NV_PQ_E16_03	妮薇娅	谁呀？画了张桌子，底下还画了一条狗。……你看它这只耳朵，是松果。	Who drew this? A table with a dog underneath. …Look at that ear. That's Pinecone.	抬头笑	E16	edition=desk
+NV_PQ_E16_04	妮薇娅	有人在咱们的路书里添了条新路。你看，来回两趟，还把走错的那一趟也画上了。	Someone's added a path. Look. Two trips, and they drew in the one where they got lost, too.	读第二遍	E16	edition=road
+NV_PQ_E16_06	妮薇娅	你看。还是有人回我的。	See? Someone did write back.	足足停一拍，笑了	E16	
+NV_PQ_E16_07	妮薇娅	树倒了，路标就得换。来，咱们现在就改，别等到开春。	The tree's gone. We'll need a new landmark. Let's fix it now, not next spring.	翻到要改的那一页	E16	
+NV_PQ_E16A_01	妮薇娅	寄到风峰客栈，请他们把这张夹在那幅地图前头。	To the Windpeak Inn. Please tuck this slip in ahead of the map.	对着地址读	E16A	edition=desk
+NV_PQ_E16A_02	妮薇娅	交给下一趟跑北边的人。那本书绕了多远，咱们这张纸就追多远。	Give it to the next carrier going north. However far our book's gone, this slip will catch up.	边叠纸边说	E16A	edition=road
+NV_PQ_E17_01	妮薇娅	写呀。“别走那条沟。真掉进去了，先问问你的马。”名字我就不写了。	Of course. “Avoid the ditch. If you do fall in, consult your horse.” I'll leave his name out.	边写边说	E17	
+NV_PQ_E17_02	妮薇娅	这本是咱们路上用的那份，纸边都快翻烂了。你别嫌弃，我给它换了根结实的线。	This is the copy we used on the road. The edges are a bit worn. I've stitched it up with stronger thread.	递给玩家	E17	
+NV_PQ_E17_03	妮薇娅	下一册我要自己去走一遍。还有好多地方，我光是听人讲就快背下来了。	For the next one I want to walk the roads myself. There are places I know by heart and still haven't seen.	开始计划明天	E17	
+NV_PQ_E18_01	妮薇娅	先去买块奶酪。我答应过塔娅要问价钱。都走这么远了，我一次都没问。	First, let's buy some cheese. I promised Taya I'd ask the price. All those miles and I never asked once.	早就有主意了	E18	future=walk
+NV_PQ_E18_MEM	妮薇娅	先去买块奶酪。咱俩连那半块的运费都聊过了，我怎么就忘了替塔娅问个价呢？	Let's buy some cheese. We talked about what it cost to carry half of one, and I forgot to ask the price for Taya!	忽然记起，小声埋怨自己	E18	future=walk
+NV_PQ_E18_02	妮薇娅	给你留了整整一页。你写吧。……我得坐多远才不算偷看？	I left you a whole page. Go on. …How far away do I have to sit for it not to count as peeking?	顺手把笔递过去	E18	future=write

@@ -1,0 +1,72 @@
+﻿route	src	dst	kind	zh	en	write	at	afterHours	once
+PQ_A10_1	A10	A11	P	写你什么了？	What did it say about you?	curious=book	WH		
+PQ_A10_2	A10	A11	P	那条龙在哪儿？	Where was this dragon?	curious=dragon	WH		
+PQ_A11_1	A11	A12	P	敲钟有用？	Does that work?	joke=bell	WH		
+PQ_A11_2	A11	A12	P	你该不会认识那条龙吧？	Did you know this dragon, by any chance?	joke=wing	WH		
+PQ_A12_1	A12	A13	I	对照摹下的两种笔迹	Compare the two hands.	seen=copy	WH		
+PQ_A13_1	A13	A14	P	“遇龙者可仿行。”这是你写的？	“Try this if you meet a dragon.” Did you write that?	ink=last	WH		
+PQ_A13_2	A13	A14	P	你写的是“白影退至岭后”。	You wrote “the white shape withdrew behind the ridge.”	ink=first	WH		
+PQ_A14_1	A14	A15	P	钟是谁敲的？	Who rang the bell?		WH		
+PQ_A15_1	A15	A20	I	在母马横幅找到北行商队的传阅本	Find the northbound caravan's copy at the Bannered Mare.	action=ledger	WPOST		
+PQ_A20_1	A20	A21	I	划掉危险批注，夹入更正页	Strike out the dangerous note and insert a correction.	fixed=yes	WPOST		
+PQ_A21_1	A21	A22	P	先跟她道个歉。	I’d start with an apology.	letter=plain	WPOST		
+PQ_A21_2	A21	A22	P	先说龙临堡那页纸，别绕弯子。	Tell her what you found in Dragonsreach. Give it to her straight.	letter=open	WPOST		
+PQ_A21_3	A21	A23	P	信先放下。那晚还有什么没说的？	Put the letters down a minute. What else happened that night?	aside=yes	WPOST		
+PQ_A23_1	A23	A22	P	先道歉，再问她愿不愿意署名。	Apologise first. Then ask if she wants her name in it.	letter=plain	WPOST		
+PQ_A23_2	A23	A22	P	就从这页纸说起，实话实说。	Start with the page. Tell her what really happened.	letter=open	WPOST		
+PQ_A22_1	A22	A24	I	寄出选好的信和改稿	Send the chosen letter and the correction.	sent=first	WPOST		post1
+PQ_A24_1	A24	A25	P	那盏灯有什么来头？	What's the story behind that lamp?	lights=listen	TRIP		
+PQ_A24_2	A24	B10	P	咱们先赶路吧。	Let's get going for now.	lights=pass	TRIP		
+PQ_A25_1	A25	A26	P	没人去修一下？	Didn't anyone go and fix it?	window=fix	TRIP		
+PQ_A25_2	A25	A26	P	是你家那一盏？	Was that the one at your house?	window=home	TRIP		
+PQ_A26_1	A26	B10	F	接着赶路	Carry on.	signal=wing	TRIP		
+PQ_B10_1	B10	B11	I	两日后，到风峰客栈和她查看留条	After two days, check the note at the inn with her.	post=checked	DPOST	post1+48	note1
+PQ_B11_1	B11	B12	I	到城外的石滩，和妮薇娅一起查看痕迹	Inspect the trails with Nivea on the shore outside town.	traces=yes	BEACH		
+PQ_B12_1	B12	B13	I	逆着一深一浅的爪印往回找	Follow the uneven paw prints back.	find=paws	BEACH		
+PQ_B12_2	B12	B14	I	沿着拖痕绕到石头背面	Follow the scrape round the rock.	find=bag	BEACH		
+PQ_B13_1	B13	B15	I	捏住长的一头，拉出整只邮袋	Take the longer end and ease the mailbag free.	recovered=bag	BEACH		recover
+PQ_B14_1	B14	B15	I	托起袋底，把皮带从石缝里抽出来	Lift the bag and slip the strap out of the gap.	recovered=bag	BEACH		recover
+PQ_B15_1	B15	B16	I	回到风峰客栈，交回整袋，领取自己的包裹	At the inn, return the whole bag and collect your parcel.	returned=bag	DPOST		return
+PQ_B16_1	B16	B17	I	按授权补入塔娅的名字和伤者的证词	Add Taya's name and the injured man's account with permission.	credit=taya	DPOST		sign
+PQ_B17_1	B17	B18	P	她还欠你一个什么答案？	What question does she still owe you an answer to?		DPOST		
+PQ_B18_1	B18	C10	P	带上那张拓印，我们去看看。	Bring the rubbing. Let’s go and see.	north=yes	DPOST		
+PQ_C10_1	C10	C11	I	在旧拓印和石面上对齐缺角	Line up the chipped corners on the rubbing and the stone.	aligned=yes	RUIN		
+PQ_C11_1	C11	C12	I	从侧面照亮冰层，替她转动提灯	Turn her lantern to cast light across the ice.	method=lamp	RUIN		
+PQ_C11_2	C11	C13	I	替她压住湿纸，让她沿刻痕结霜	Hold the damp paper flat while she traces the lines in frost.	method=frost	RUIN		
+PQ_C12_1	C12	C14	I	把灯放低，让光从冰层侧面穿过	Lower the lamp so the light passes through the side.	traced=yes	RUIN		
+PQ_C12_2	C12	C12F	I	从正面举高提灯	Raise the light in front of the stone.		RUIN		
+PQ_C12F_1	C12F	C14	I	让光贴着下沿照过去	Angle the light along the lower edge.	traced=yes	RUIN		
+PQ_C13_1	C13	C14	I	从上往下，给气泡留出下沿的缺口	Work down from the top, leaving the gap open.	traced=yes	RUIN		
+PQ_C13_2	C13	C13F	I	先把下沿封住	Press the bottom edge shut first.		RUIN		
+PQ_C13F_1	C13F	C14	I	从上往下重新铺纸	Lay the paper again from the top down.	traced=yes	RUIN		
+PQ_C14_1	C14	C15	I	翻到钟舌内侧，让两个缺口合成一个圆	Turn the clapper over and join the two halves of the circle.	fit=yes	RUIN		
+PQ_C14_2	C14	C14F	I	保持正面朝上，重叠两排刻痕	Keep the face up and overlap the two rows.		RUIN		
+PQ_C14F_1	C14F	C15	I	翻过钟舌，拼成整圆	Turn it over to complete the circle.	fit=yes	RUIN		
+PQ_C15_1	C15	C16	P	也许是岸上的谁给屋里回了一声。	Maybe someone on the shore was answering the house.	guess=answer	RUIN		
+PQ_C15_2	C15	C16	P	像爪子刮的。先去看看再说吧。	Looks like a claw mark. Let’s have a look before we decide.	guess=claw	RUIN		
+PQ_C16_1	C16	D10	I	在拓片上标出双岩的位置	Mark the twin rocks on the rubbing.	coast=known	RUIN		
+PQ_D10_1	D10	D11	I	站到她身旁，辨认岩石后传来的呼吸声	Stand beside her and listen to the breathing beyond the rocks.	presence=breath	ROCK		
+PQ_D11_1	D11	D12	P	我就在这儿。你自己问它吧。	I’m here. Go ahead and ask.	support=stay	ROCK		
+PQ_D11_2	D11	D12	P	我帮你摊着拓片。先跟它说说脚印？	I'll hold the rubbing. Shall we tell it about the tracks?	support=show	ROCK		
+PQ_D12_1	D12	D13	I	稳住纸角，等她接着问	Steady the paper and let her go on.	met=yes	ROCK		
+PQ_D13_1	D13	D14	P	问问它，钟响以后谁还在外面。	Ask who was still outside when the bell rang.	topic=keeper	ROCK		
+PQ_D13_2	D13	D14	P	那道最深的刻痕，真是它留下的吗？	Did it leave that deep mark itself?	topic=mark	ROCK		
+PQ_D14_1	D14	D15	P	跟它讲讲松果吧。	Tell it about Pinecone.	tale=dog	ROCK		
+PQ_D14_2	D14	D15	P	你告诉它，塔娅当年在等谁。	Tell it who Taya was waiting for.	tale=taya	ROCK		
+PQ_D15_1	D15	D16	I	托住石片，让她用旧钟舌轻敲一下	Steady the stone while she taps it once with the clapper.	answer=one	ROCK		tap
+PQ_D16_1	D16	E10	I	回风峰客栈，陪她整理书稿	Go back to the Windpeak Inn and go through her notes together.	back=inn	DPOST		
+PQ_E10_1	E10	E11	P	第一册你打算送给谁？	Who gets the first copy?		DPOST		
+PQ_E10_2	E10	E10L	P	写给你娘的那封，能让我读一小段吗？	Could I read a little of your letter to your mum?	family=ask	DPOST		
+PQ_E10L_1	E10L	E11	P	好，不偷看。那第一册路书呢？	All right, I won't peek. What about the first copy?	familyRead=yes	DPOST		
+PQ_E11_1	E11	E12	P	留在风峰客栈。后来的人知道去哪儿找它。	Leave it here at the Windpeak. People will know where to find it.	edition=desk	DPOST		
+PQ_E11_2	E11	E13	P	让它跟着送信人走吧。	Send it on the road with the carrier.	edition=road	DPOST		
+PQ_E12_1	E12	E14	I	把书留在客栈，给它系上一支笔	Leave the book at the inn with a pen tied to it.	issued=yes	DPOST		issue
+PQ_E13_1	E13	E14	I	包好第一册，托客栈转交送信人	Wrap the book and leave it for the carrier.	issued=yes	DPOST		issue
+PQ_E14_1	E14	E15	I	寄出三份信件与钟舌，约好在白漫城取回信	Send all three packets and the clapper. Arrange to collect replies in Whiterun.	sent2=yes	DPOST		post2
+PQ_E15_1	E15	E16	I	回到母马横幅，和她签收来信和批注	Collect the letter and note with her at the Bannered Mare.	received=yes	WPOST	post2+48	note2
+PQ_E16_1	E16	E16A	I	划掉松树，把有豁口的石头标在过桥左侧	Cross out the pine and mark the chipped rock on the left after the bridge.	corrected=yes	WPOST		
+PQ_E16A_1	E16A	E16B	I	确认地址，把勘误寄往第一册的去处	Check the address and send the correction after the first copy.	errata=sent	WPOST		errata
+PQ_E16B_1	E16B	E17	P	你会把马尾巴那段也写进去吗？	Are you putting in that bit about the horse’s tail?		WPOST		
+PQ_E17_1	E17	E18	P	那明天往哪儿走？	Which way tomorrow?	future=walk	WPOST		
+PQ_E17_2	E17	E18	P	给我也留一栏吧。我有话要写。	Save me a column. I’ve got something to write.	future=write	WPOST		
+PQ_E18_1	E18	DONE	I	收好校样，完成个人任务	Keep the proof copy and finish the quest.	complete=yes	WPOST		reward

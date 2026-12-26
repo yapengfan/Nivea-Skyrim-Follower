@@ -1,0 +1,199 @@
+qa/regression.py
+core 22
+world 43
+cities 60
+people 68
+systems 17
+runtime 17
+test_daily 19
+
+qa/check_d2.py
+test_actual_turns (__main__.D2Checks.test_actual_turns) ... ok
+test_combat_proof (__main__.D2Checks.test_combat_proof) ... ok
+test_cross_volume (__main__.D2Checks.test_cross_volume) ... ok
+test_every_slot (__main__.D2Checks.test_every_slot) ... ok
+test_interrupt_and_late_answer (__main__.D2Checks.test_interrupt_and_late_answer) ... ok
+test_lab_isolated (__main__.D2Checks.test_lab_isolated) ... ok
+test_migration (__main__.D2Checks.test_migration) ... ok
+test_priority_and_cooldown (__main__.D2Checks.test_priority_and_cooldown) ... ok
+test_reload (__main__.D2Checks.test_reload) ... ok
+test_repeat (__main__.D2Checks.test_repeat) ... ok
+test_ward (__main__.D2Checks.test_ward) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.263s
+
+OK
+
+tests/event_bus.py
+test_absorption_and_loot (__main__.Events.test_absorption_and_loot) ... ok
+test_choice_after_sleep (__main__.Events.test_choice_after_sleep) ... ok
+test_combat_observer (__main__.Events.test_combat_observer) ... ok
+test_cross_quiet (__main__.Events.test_cross_quiet) ... ok
+test_cross_snow (__main__.Events.test_cross_snow) ... ok
+test_dragonstone (__main__.Events.test_dragonstone) ... ok
+test_leave_after_wait (__main__.Events.test_leave_after_wait) ... ok
+test_meal_transfer (__main__.Events.test_meal_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.347s
+
+OK
+
+qa/scenes.py
+Production INFO completed 220 missing [] errors {}
+
+tests/story.py
+test_all_side_recovery (__main__.Story.test_all_side_recovery) ... ok
+test_booking_disappeared (__main__.Story.test_booking_disappeared) ... ok
+test_choice_and_restore (__main__.Story.test_choice_and_restore) ... ok
+test_complete_story (__main__.Story.test_complete_story) ... ok
+test_d2_readonly (__main__.Story.test_d2_readonly) ... ok
+test_event_arbitration (__main__.Story.test_event_arbitration) ... ok
+test_friends (__main__.Story.test_friends) ... ok
+test_interrupt (__main__.Story.test_interrupt) ... ok
+test_late_d2_end (__main__.Story.test_late_d2_end) ... ok
+test_other_spouse (__main__.Story.test_other_spouse) ... ok
+test_parent_gate (__main__.Story.test_parent_gate) ... ok
+test_pause_and_retry (__main__.Story.test_pause_and_retry) ... ok
+test_sides (__main__.Story.test_sides) ... ok
+test_swap (__main__.Story.test_swap) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.220s
+
+OK
+PEX all 109 dialogue edges and 4 authority transitions / 18 endings
+
+tests/s8scenes.py
+..........................
+----------------------------------------------------------------------
+Ran 26 tests in 0.098s
+
+OK
+
+tests/n8native.py
+test_absence_needs_witness_same_wedding_and_timeout (__main__.Native.test_absence_needs_witness_same_wedding_and_timeout) ... ok
+test_bindings_and_voice_files (__main__.Native.test_bindings_and_voice_files) ... ok
+test_housing_ownership_safety (__main__.Native.test_housing_ownership_safety) ... ok
+test_neutral_failure_retry_and_second_booking (__main__.Native.test_neutral_failure_retry_and_second_booking) ... ok
+test_old_couple_and_missing_evidence (__main__.Native.test_old_couple_and_missing_evidence) ... ok
+test_other_spouse_and_booking_freeze (__main__.Native.test_other_spouse_and_booking_freeze) ... ok
+test_registration_booking_ceremony (__main__.Native.test_registration_booking_ceremony) ... ok
+test_relationship_and_authority_must_agree (__main__.Native.test_relationship_and_authority_must_agree) ... ok
+test_retract_only_added_candidate (__main__.Native.test_retract_only_added_candidate) ... ok
+test_unknown_not_missed (__main__.Native.test_unknown_not_missed) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.210s
+
+OK
+NivD1Controller.pex fd620f153ec1988f4c53a3363de73ae98134ad6f803fd53ea30bbd33a93c46ef
+
+tests/journey.py
+test_friend_exit (__main__.Travel.test_friend_exit) ... ok
+test_native_conflict (__main__.Travel.test_native_conflict) ... ok
+test_native_handoff (__main__.Travel.test_native_handoff) ... ok
+test_restore_or_cancel (__main__.Travel.test_restore_or_cancel) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.426s
+
+OK
+
+tests/sites9.py
+test_all_gateways_remain_valid_inside_own_menu_and_on_reopen (__main__.Sites9.test_all_gateways_remain_valid_inside_own_menu_and_on_reopen) ... ok
+test_both_stalls_require_goods_in_linked_selling_container (__main__.Sites9.test_both_stalls_require_goods_in_linked_selling_container) ... ok
+test_conditions_rechecked_between_publications (__main__.Sites9.test_conditions_rechecked_between_publications) ... ok
+test_interruption_and_controls (__main__.Sites9.test_interruption_and_controls) ... ok
+test_map_requires_later_quiet_lit_fire_no_house (__main__.Sites9.test_map_requires_later_quiet_lit_fire_no_house) ... ok
+test_markarth_initial_scene_and_live_shop_rules (__main__.Sites9.test_markarth_initial_scene_and_live_shop_rules) ... ok
+test_no_credit_for_solo_return_or_waiting_or_first_contact (__main__.Sites9.test_no_credit_for_solo_return_or_waiting_or_first_contact) ... ok
+test_privacy_teammate_listener_and_cache (__main__.Sites9.test_privacy_teammate_listener_and_cache) ... ok
+test_rest_inn_road_and_night (__main__.Sites9.test_rest_inn_road_and_night) ... ok
+test_same_space_current_teammate_range (__main__.Sites9.test_same_space_current_teammate_range) ... ok
+test_shared_stroll_lease_expires_outside_current_conversation (__main__.Sites9.test_shared_stroll_lease_expires_outside_current_conversation) ... ok
+test_similar_subjects_are_cooldowns_never_unlocks (__main__.Sites9.test_similar_subjects_are_cooldowns_never_unlocks) ... ok
+test_trade_and_market_date_exclusion (__main__.Sites9.test_trade_and_market_date_exclusion) ... ok
+test_whiterun_joint_return_and_reload (__main__.Sites9.test_whiterun_joint_return_and_reload) ... ok
+test_winning_profile_record_paths (__main__.Sites9.test_winning_profile_record_paths) ... ok
+test_wood_cloak_ownership_and_real_placements (__main__.Sites9.test_wood_cloak_ownership_and_real_placements) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.295s
+
+OK
+
+tests/private9.py
+test_action_requires_click (__main__.Private.test_action_requires_click) ... ok
+test_closing_and_bad_targets (__main__.Private.test_closing_and_bad_targets) ... ok
+test_cross_day_unfinished_and_pre_marriage (__main__.Private.test_cross_day_unfinished_and_pre_marriage) ... ok
+test_every_path_and_interruption (__main__.Private.test_every_path_and_interruption) ... ok
+test_friendship_only_and_deferred (__main__.Private.test_friendship_only_and_deferred) ... ok
+test_greeting_and_expired_answer (__main__.Private.test_greeting_and_expired_answer) ... ok
+test_no_hijack_at_old_prompt (__main__.Private.test_no_hijack_at_old_prompt) ... ok
+test_other_spouse_after_map (__main__.Private.test_other_spouse_after_map) ... ok
+test_real_menu_and_automatic_handoff (__main__.Private.test_real_menu_and_automatic_handoff) ... ok
+test_separate_topics_and_dismissal (__main__.Private.test_separate_topics_and_dismissal) ... ok
+test_upgrade_and_lab_isolation (__main__.Private.test_upgrade_and_lab_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.323s
+
+OK
+
+tests/places30.py
+test_actual_pedestal_and_harbour_are_not_destinations (__main__.Places30.test_actual_pedestal_and_harbour_are_not_destinations) ... ok
+test_all_sites_primary_and_alternates (__main__.Places30.test_all_sites_primary_and_alternates) ... ok
+test_anchors_and_navmesh_samples (__main__.Places30.test_anchors_and_navmesh_samples) ... ok
+test_post_points_are_not_generic_inns (__main__.Places30.test_post_points_are_not_generic_inns) ... ok
+test_pure_query_and_unknown_sites (__main__.Places30.test_pure_query_and_unknown_sites) ... ok
+test_region_and_water (__main__.Places30.test_region_and_water) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.021s
+
+OK
+
+tests/story30.py
+test_close_mid_read (__main__.Journey30.test_close_mid_read) ... ok
+test_complete_routes (__main__.Journey30.test_complete_routes) ... ok
+test_cross_location_cannot_skip (__main__.Journey30.test_cross_location_cannot_skip) ... ok
+test_deadline_and_one_receipt (__main__.Journey30.test_deadline_and_one_receipt) ... ok
+test_debug_overlay_separate (__main__.Journey30.test_debug_overlay_separate) ... ok
+test_entry_and_conflicts (__main__.Journey30.test_entry_and_conflicts) ... ok
+test_forked_saves (__main__.Journey30.test_forked_saves) ... ok
+test_guarded_snapshot (__main__.Journey30.test_guarded_snapshot) ... ok
+test_migrate_029 (__main__.Journey30.test_migrate_029) ... ok
+test_native_link_dispatch (__main__.Journey30.test_native_link_dispatch) ... ok
+test_no_replay_after_book_or_caption (__main__.Journey30.test_no_replay_after_book_or_caption) ... ok
+test_no_stale_answer_or_scene_commit (__main__.Journey30.test_no_stale_answer_or_scene_commit) ... ok
+test_old_content_restore_and_speech (__main__.Journey30.test_old_content_restore_and_speech) ... ok
+test_pause_dismiss_return (__main__.Journey30.test_pause_dismiss_return) ... ok
+test_receipt_archive_and_proof (__main__.Journey30.test_receipt_archive_and_proof) ... ok
+test_sequential_captions_and_cancel (__main__.Journey30.test_sequential_captions_and_cancel) ... ok
+test_updates_and_latent_handoff (__main__.Journey30.test_updates_and_latent_handoff) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 11.915s
+
+OK
+
+tests/navigation30.py
+test_dynamic_restore_without_duplication (__main__.Navigation.test_dynamic_restore_without_duplication) ... ok
+test_external_reference_never_mutated (__main__.Navigation.test_external_reference_never_mutated) ... ok
+test_failed_binding_and_recovery (__main__.Navigation.test_failed_binding_and_recovery) ... ok
+test_failed_creation_and_recovery (__main__.Navigation.test_failed_creation_and_recovery) ... ok
+test_failed_position_suppresses_bad_arrow (__main__.Navigation.test_failed_position_suppresses_bad_arrow) ... ok
+test_four_complete_routes_and_restore (__main__.Navigation.test_four_complete_routes_and_restore) ... ok
+test_inn_suppression_and_early_post (__main__.Navigation.test_inn_suppression_and_early_post) ... ok
+test_legacy_missing_alias_recovery (__main__.Navigation.test_legacy_missing_alias_recovery) ... ok
+test_missing_alias_keeps_story_playable (__main__.Navigation.test_missing_alias_keeps_story_playable) ... ok
+test_original_delta (__main__.Navigation.test_original_delta) ... ok
+test_positions_match_actual_site_predicates (__main__.Navigation.test_positions_match_actual_site_predicates) ... ok
+test_target_binary (__main__.Navigation.test_target_binary) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.729s
+
+OK

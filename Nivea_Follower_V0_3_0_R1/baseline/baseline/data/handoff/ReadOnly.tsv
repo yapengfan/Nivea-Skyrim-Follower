@@ -1,0 +1,6 @@
+﻿ExternalLineID	Policy	Truth	UseZH	MissingZH
+NV_D2_BOND_FUTURE_O	READ_ONLY	COMPLETED	原话题在进行中时让位，单独听过不解锁 A/B	等话题关闭再给中性入口
+NV_D2_BOND_FUTURE_A	READ_ONLY	COMPLETED	先讲给你听	无确切分支时走中性入口
+NV_D2_BOND_FUTURE_B	READ_ONLY	COMPLETED	一直写我们	无确切分支时走中性入口
+NV_D2_BOND_HOT_01	READ_ONLY	COMPLETED	暖手后牵手	不选这句
+NV_D2_BOND_MATCH_A2	READ_ONLY	COMPLETED	赌脚步后约饭	不选这句

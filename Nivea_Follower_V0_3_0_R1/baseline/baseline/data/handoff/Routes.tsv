@@ -1,0 +1,118 @@
+﻿EdgeID	From	To	Kind	PlayerZH	PlayerEN	EventZH	LineID	Guard	WhenZH	OnComplete
+R001	START	OLD_A	PLAYER	你说过，碰上好玩的事就想讲给我听。	You said you always want to tell me when something funny happens.		NV_R01_RETELL	OLD_A	已听 A，另一次安静的夜谈	ORIGIN_A
+R002	START	OLD_B	PLAYER	你那本游记，最近还写“我们”吗？	Still writing “we” in that journal of yours?		NV_R01_REREAD	OLD_B	已听 B，隔夜再私聊	ORIGIN_B
+R003	START	ASK	PLAYER	那你就一直讲给我听吧。	Then let me be the one you tell. Always.		NV_R01_WAIT	NOW_A	本次第二辑回答 A 已完整播完，仍在安全夜谈	ORIGIN_A
+R004	OLD_A	ASK	PLAYER	那你就一直讲给我听吧。	Then let me be the one you tell. Always.		NV_R01_WAIT		当次交谈，或玩家稍后主动续谈	
+R005	START	ASK	PLAYER	那以后就一直写“我们”吧。	Then let’s keep writing “we.” Always.		NV_R01_WAIT	NOW_B	本次第二辑回答 B 已完整播完，仍在安全夜谈	ORIGIN_B
+R006	OLD_B	ASK	PLAYER	那以后就一直写“我们”吧。	Then let’s keep writing “we.” Always.		NV_R01_WAIT		当次交谈，或玩家稍后主动续谈	
+R007	ASK	ANSWER	PLAYER	你问吧。	Go on. Ask me.		NV_R01_SAY		当次交谈，或玩家稍后主动续谈	
+R008	START	FIRE	PLAYER	今晚好安静。你刚才想说什么？	It’s quiet tonight. What were you going to say?		NV_R01_FIRE	NEUTRAL	安全私聊。无房、没听过、旧记录不明或两侧冲突均可走此路	ORIGIN_N
+R009	FIRE	ANSWER	PLAYER	慢慢来，我听着呢。	Take your time. I’m listening.		NV_R01_PLAIN		当次交谈，或玩家稍后主动续谈	
+R010	ANSWER	PAIR	PLAYER	嗯，我也喜欢你。	Yes. I like you too.		NV_R01_CLOSE	SEATED	两人相隔一点并坐	PAIR_START
+R011	ANSWER	PAIR	PLAYER	嗯，我也喜欢你。	Yes. I like you too.		NV_R01_GLAD	NOT_SEATED	距离过近、站立或坐姿不明	PAIR_START
+R012	ANSWER	THINK	PLAYER	给我点时间想想，好吗？	Can I have a little time to think?		NV_R01_THINK		当次交谈，或玩家稍后主动续谈	
+R013	ANSWER	FRIEND	PLAYER	我想和你继续做朋友。	I’d like us to stay friends.		NV_R01_FRIEND	NIGHT_CAMP	夜里结伴留宿，次日尚无确定行程	PLATONIC
+R014	ANSWER	FRIEND	PLAYER	我想和你继续做朋友。	I’d like us to stay friends.		NV_R01_FRIENDDAY	OTHER_TIME	其他安全私聊时段	PLATONIC
+R015	AGAIN	PAIR	PLAYER	我想好了。我喜欢你，想和你在一起。	I’ve thought it over. I like you. I want us to be together.		NV_R01_YESLATE		当次交谈，或玩家稍后主动续谈	PAIR_START
+R016	AGAIN	FRIEND	PLAYER	我想和你继续做朋友。	I’d like us to stay friends.		NV_R01_FRIEND	NIGHT_CAMP	夜里结伴留宿，次日尚无确定行程	PLATONIC
+R017	AGAIN	FRIEND	PLAYER	我想和你继续做朋友。	I’d like us to stay friends.		NV_R01_FRIENDDAY	OTHER_TIME	其他安全私聊时段	PLATONIC
+R018	THINK	AGAIN	PLAYER	那天你问我的事，我想好了。	I’ve thought about what you asked me.		NV_R01_LATER		另一次由玩家主动提起	
+R019	PAIR	AM	EVENT				NV_R01_AM	MORNING	次日一起过夜后醒来，在安静的近处，玩家选择早安话题	
+R020	AM	TOGETHER	PLAYER	那你说说看。	Go on, then.		NV_R01_AMASK		当次交谈，或玩家稍后主动续谈	
+R021	AM	TOGETHER	PLAYER	早啊，亲爱的。	Morning, love.		NV_R01_AMFIRST	ALLOW_NAME	当次交谈，或玩家稍后主动续谈	
+R022	PAIR	TOGETHER	EVENT				NV_R01_MISS	REUNION	错过次日早安。隔日及以后休息或重逢时，玩家主动开启第一次恋人闲聊	
+R023	TOGETHER	PICK	PLAYER	要是能空出半天，你想做什么？	What would you do if we had half a day free?		NV_R01_PLAN		当次交谈，或玩家稍后主动续谈	
+R024	PICK	RIVER	PLAYER	去河边打水漂吧。	Let’s go and skip stones by the river.		NV_R01_RIVER		当次交谈，或玩家稍后主动续谈	PLAN_RIVER
+R025	PICK	MARKET	PLAYER	去集市？咱们只逛不买。	The market? Just to look.		NV_R01_MARKET		当次交谈，或玩家稍后主动续谈	PLAN_MARKET
+R026	PICK	INN	PLAYER	找家旅店，点壶喝的。	Find an inn and share a drink.		NV_R01_INN		当次交谈，或玩家稍后主动续谈	PLAN_INN
+R027	RIVER	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R028	MARKET	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R029	INN	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R030	AT_RIVER	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R031	AT_MARKET	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R032	AT_INN	PICK	PLAYER	咱们换个地方吧。	Shall we go somewhere else?		NV_R01_SWAP		尚未提交约会回答，离开现场也可重新商量	CLEAR_PLAN
+R033	RIVER	AT_RIVER	EVENT				NV_R01_AT_RIVER	SITE_RIVER	两人走到安全水边，玩家提起打水漂	
+R034	AT_RIVER	ONDATE	PLAYER	算啊。那条鱼跟你一队。	Of course. The fish is on your side.		NV_R01_RIVER_A		约会地点仍安全，若中断可在同类地点接着谈	DATE_RIVER_A
+R035	AT_RIVER	ONDATE	PLAYER	鱼不算。	The fish doesn’t count.		NV_R01_RIVER_B		约会地点仍安全，若中断可在同类地点接着谈	DATE_RIVER_B
+R036	MARKET	AT_MARKET	EVENT				NV_R01_AT_MARKET	SITE_MARKET	两人走到有水果的摊前，玩家开始约会闲聊	
+R037	AT_MARKET	ONDATE	PLAYER	只逛不买。	Just looking.		NV_R01_MARKET_A		约会地点仍安全，若中断可在同类地点接着谈	DATE_MARKET_A
+R038	AT_MARKET	ONDATE	PLAYER	没说好。挑两个吧。	Nothing at all. Pick out a couple.		NV_R01_MARKET_B		约会地点仍安全，若中断可在同类地点接着谈	DATE_MARKET_B
+R039	INN	AT_INN	EVENT				NV_R01_AT_INN	SITE_INN	安静的旅店里，两人坐在一桌，玩家提起这次约会	
+R040	AT_INN	ONDATE	PLAYER	咱俩天天见，你紧张什么？	We see each other every day. Why are you nervous?		NV_R01_INN_A		约会地点仍安全，若中断可在同类地点接着谈	DATE_INN_A
+R041	AT_INN	ONDATE	PLAYER	分我一个杯子。我也有点紧张。	Pass me a cup. I’m nervous too.		NV_R01_INN_B		约会地点仍安全，若中断可在同类地点接着谈	DATE_INN_B
+R042	ONDATE	WALK	EVENT				NV_R01_WALK	AFTER_DATE	离开约会地点后，另一次安全私聊	
+R043	WALK	LOVE	PLAYER	妮薇娅，我爱你。	Nivea, I love you.		NV_R01_LOVEYOU		当次交谈，或玩家稍后主动续谈	
+R044	WALK	LOVE	PLAYER	咱们绕点远路吧。	Let’s take the long way back.		NV_R01_LOVEFIRST		当次交谈，或玩家稍后主动续谈	
+R045	LOVE	PROPOSE	PLAYER	你是不是有事想跟我商量？	Was there something you wanted to ask me?		NV_R01_PROPOSE	FREE_LATER	另一天共同出行或休息后，玩家主动开口	
+R046	LOVE	BOTH	PLAYER	妮薇娅，你愿意跟我结婚吗？	Nivea, will you marry me?		NV_R01_MYASK	FREE_LATER	另一天共同出行或休息后，玩家主动求婚	
+R047	PROPOSE	ENGAGED	PLAYER	我愿意。	I will.		NV_R01_PROYES	FREE	当次交谈，或玩家稍后主动续谈	ENGAGE
+R048	PROPOSE	LOVERS	PLAYER	我想再等等。	I’d like to wait a little longer.		NV_R01_NOTYET		当次交谈，或玩家稍后主动续谈	NO_PROMPT
+R049	PROPOSE	LOVERS	PLAYER	我喜欢现在这样，咱们不结婚也很好。	I’m happy with us as we are, without getting married.		NV_R01_ASIS		当次交谈，或玩家稍后主动续谈	NO_PROMPT
+R050	BOTH	ENGAGED	PLAYER	我愿意。	I will.		NV_R01_SAME	FREE	当次交谈，或玩家稍后主动续谈	ENGAGE
+R051	BOTH	LOVERS	PLAYER	我想再等等。	I’d like to wait a little longer.		NV_R01_NOTYET		当次交谈，或玩家稍后主动续谈	NO_PROMPT
+R052	LOVERS	ENGAGED	PLAYER	我想好了，妮薇娅。你愿意跟我结婚吗？	I’m ready, Nivea. Will you marry me?		NV_R01_REASK	FREE_LATER	仅玩家主动重提，另一天私聊	ENGAGE
+R053	ENGAGED	PLAN	PLAYER	咱们去问问婚礼怎么办吧。	Let’s find out how to arrange the wedding.		NV_R01_PLANW	FREE	尚未正式预约，准备进入原版流程	
+R054	ENGAGED	POSTPONE	PLAYER	我想再商量一下婚期。	Can we talk about the date again?		NV_R01_CHECK	FREE	尚未开始原版安排	
+R055	POSTPONE	LOVERS	PLAYER	先解除婚约，咱们继续在一起。	Let’s call off the engagement and stay together.		NV_R01_BREAK	FREE	当次交谈，或玩家稍后主动续谈	NO_PROMPT
+R056	POSTPONE	ENGAGED	PLAYER	不改了，还是按说好的办。	Let’s stick to the plan.		NV_R01_KEEP	FREE	当次交谈，或玩家稍后主动续谈	
+R057	PLAN	ENGAGED	PLAYER	咱们过些时候再来安排吧。	Let’s sort this out another day.		NV_R01_KEEP	FREE	尚未提交原版预约	
+R058	PLAN	BOOKED	ENGINE			原版已为你和妮薇娅安排婚礼		BOOKED_NV	核实婚礼对象与有效预约后	NATIVE_BOOKED
+R059	BOOKED	MARRIED	ENGINE			原版婚礼成功，核实配偶为妮薇娅		SPOUSE_NV	原版已确认婚姻关系与身份，不要求此前听过任何婚前台词	NATIVE_CONFIRMED
+R060	BOOKED	RETRY	ENGINE			原版确认错过了婚礼		MISSED	核实原版结果，等候私聊	MISSED
+R061	BOOKED	RETRY	ENGINE			原版确认婚礼已取消		CANCELLED	核实原版结果，等候私聊	CANCEL
+R062	RETRY	REPLAN	PLAYER	婚礼那天没能赶来，对不起。	I’m sorry I didn’t make it to the wedding.		NV_R01_LATE	MISS_KNOWN	确认妮薇娅到场，玩家确实缺席。避开原版演出	
+R063	RETRY	REPLAN	PLAYER	咱们聊聊婚礼那天的事吧。	Can we talk about the wedding?		NV_R01_CANCEL	CANCEL_OR_UNKNOWN	已知取消，或错过且无法确认谁到过场	
+R064	REPLAN	PLAN	PLAYER	咱们再去神殿问问吧。	Shall we ask at the temple again?		NV_R01_TRY	CAN_RETRY	原版允许与同一人重约，走其正常恢复入口	
+R065	REPLAN	LOVERS	PLAYER	暂时不办婚礼了，我们还是在一起。	Let’s put the wedding aside and stay together.		NV_R01_BREAK	FREE	原有预约已妥善解除	NO_PROMPT
+R066	MARRIED	WHISPER	PLAYER	婚礼上你想跟我说什么？	What did you want to tell me at the wedding?		NV_R01_VOW	SPOUSE_NV	礼成后安静下来，玩家主动私聊	
+R067	WHISPER	WORDS	PLAYER	嗯，就咱俩了。	It’s just us now.		NV_R01_WIFE	SPOUSE_NV	当次交谈，或玩家稍后主动续谈	
+R068	WHISPER	WORDS	PLAYER	能再跟我说一遍“我愿意”吗？	Can I hear you say “I do” again?		NV_R01_MARRY	SPOUSE_NV	当次交谈，或玩家稍后主动续谈	
+R069	WORDS	PROMISE	PLAYER	我也有话想跟你说。以后咱们什么都能商量。	I want you to know we can always talk things through.		NV_R01_PROMISE	SPOUSE_NV	当次交谈，或玩家稍后主动续谈	
+R070	PROMISE	HOME	PLAYER	好。我先开口也行。	Yes. I don’t mind going first.		NV_R01_SORRY	SPOUSE_NV	当次交谈，或玩家稍后主动续谈	PROMISE_HUG
+R071	PROMISE	HOME	PLAYER	要不咱俩想个暗号？	Should we have a signal?		NV_R01_SOUP	SPOUSE_NV	当次交谈，或玩家稍后主动续谈	PROMISE_SOUP
+R072	HOME	END	PLAYER	今天的游记写了什么？	What’s in the journal today?		NV_R01_ENDA	ORIGIN_A	另一天闲下来，由玩家问起。无需自宅或实体书	
+R073	HOME	END	PLAYER	今天的游记写了什么？	What’s in the journal today?		NV_R01_ENDB	ORIGIN_B	另一天闲下来，由玩家问起。无需自宅或实体书	
+R074	HOME	END	PLAYER	今天的游记写了什么？	What’s in the journal today?		NV_R01_ENDN	ORIGIN_N	另一天闲下来，由玩家问起。无需自宅或实体书	
+R075	@BOOKEDLINE	S_BOOKEDLINE	EVENT				NV_R01_BOOKEDLINE	BOOKED	正式婚礼前，两人有片刻独处	
+R076	@NAME	S_NAME	EVENT				NV_R01_NAME	PARTNERS	确认关系后，私下询问怎么称呼彼此	
+R077	S_NAME	RETURN	PLAYER	试试叫我亲爱的。	Try calling me “love”.		NV_R01_NAME_A		同次接话，或未过期的私人话题	NAME_LOVE
+R078	S_NAME	RETURN	PLAYER	我还是喜欢你原来叫我的样子。	I like the way you usually get my attention.		NV_R01_NAME_B		同次接话，或未过期的私人话题	NAME_PLAIN
+R079	@NAMEON	S_NAMEON	PLAYER	以后叫我亲爱的，好吗？	Will you call me “love” from now on?		NV_R01_NAMEON	PARTNERS+PLAIN	已选普通称呼，后来主动更改	NAME_LOVE
+R080	@NAMEOFF	S_NAMEOFF	PLAYER	以后咱们照以前那么叫吧。	Can we go back to how you used to call me?		NV_R01_NAMEOFF	PARTNERS+PET	已选昵称，后来主动更改	NAME_PLAIN
+R081	@ILOVE	S_ILOVE	PLAYER	我爱你。	I love you.		NV_R01_ILOVE	PARTNERS	玩家私下主动说爱她，重复使用留足间隔	
+R082	@KISS	S_KISS	EVENT				NV_R01_KISS	PARTNERS	傍晚从旅店或家中准备出门，两人独处	
+R083	S_KISS	RETURN	PLAYER	可以呀。	Of course.		NV_R01_KISS_A		同次接话，或未过期的私人话题	
+R084	S_KISS	RETURN	PLAYER	这回先牵手吧。	Just hold my hand this time?		NV_R01_KISS_B		同次接话，或未过期的私人话题	
+R085	@RIDE	S_RIDE	EVENT				NV_R01_RIDE	PARTNERS	安静的岔路口停留，两人都在步行	
+R086	S_RIDE	RETURN	PLAYER	行，你知道怎么走吗？	All right. Do you know the way?		NV_R01_RIDE_A		同次接话，或未过期的私人话题	
+R087	S_RIDE	RETURN	PLAYER	你想去哪儿？	Where would you take me?		NV_R01_RIDE_B		同次接话，或未过期的私人话题	
+R088	@READ	S_READ	EVENT				NV_R01_READ	PARTNERS	两人在安静住处读完普通书，主动闲聊	
+R089	S_READ	RETURN	PLAYER	看我干嘛？	Why are you looking at me?		NV_R01_READ_A		同次接话，或未过期的私人话题	
+R090	S_READ	RETURN	PLAYER	哪一页？我念给你听。	Which page? I’ll read it to you.		NV_R01_READ_B		同次接话，或未过期的私人话题	
+R091	@RIVERBACK	S_RIVERBACK	EVENT				NV_R01_RIVERBACK	AFTERDATE+DATE_RIVER_A	另一天两人又经过安全的水边	
+R092	@APPLE	S_APPLE	EVENT				NV_R01_APPLE	AFTERDATE+DATE_MARKET_A	另一次经过有苹果的摊位，尚未交易	
+R093	@CUP	S_CUP	EVENT				NV_R01_CUP	AFTERDATE+DATE_INN_B	另一天在旅店见到同桌两只杯子	
+R094	@RAIN	S_RAIN	EVENT				NV_R01_RAIN	PARTNERS+NV_D2_BOND_HOT_01	雪天回到室内，两人刚在火边坐好	
+R095	@STEP	S_STEP	EVENT				NV_R01_STEP	PARTNERS+NV_D2_BOND_MATCH_A2	听过脚步赌约后又一次两人并肩步行，刚停下	
+R096	@MEET	S_MEET	EVENT				NV_R01_MEET	MARRIED	两人在外地旅店歇脚，旁边有空座	
+R097	S_MEET	RETURN	PLAYER	这位小姐，这儿有人坐吗？	Excuse me, miss. Is this seat taken?		NV_R01_MEET_A		同次接话，或未过期的私人话题	
+R098	S_MEET	RETURN	PLAYER	好啊，你先来。	All right. You go first.		NV_R01_MEET_B		同次接话，或未过期的私人话题	
+R099	@BORROW	S_BORROW	EVENT				NV_R01_BORROW	MARRIED	两人在家，玩家刚结束锻造或附魔，临近晚饭	
+R100	S_BORROW	RETURN	PLAYER	有什么要我修的？	What needs fixing?		NV_R01_BORROW_A		同次接话，或未过期的私人话题	
+R101	S_BORROW	RETURN	PLAYER	只能借一会儿啊？	Just a minute?		NV_R01_BORROW_B		同次接话，或未过期的私人话题	
+R102	@LETTER	S_LETTER	EVENT				NV_R01_LETTER	MARRIED	在旅店或家中有空写信，玩家私下问起家里	
+R103	S_LETTER	RETURN	PLAYER	第一行吧。	First line.		NV_R01_LETTER_A		同次接话，或未过期的私人话题	
+R104	S_LETTER	RETURN	PLAYER	留到最后，就说我也问好。	At the end. Give them my love too.		NV_R01_LETTER_B		同次接话，或未过期的私人话题	
+R105	@SHELF	S_SHELF	EVENT				NV_R01_SHELF	MARRIED	双方已经选定可用的共同住处，第一次在书架旁整理东西	
+R106	S_SHELF	RETURN	PLAYER	一层够吗？	Will one shelf be enough?		NV_R01_SHELF_A		同次接话，或未过期的私人话题	
+R107	S_SHELF	RETURN	PLAYER	那我看完了往哪儿放？	Where should I put them when I’ve finished reading?		NV_R01_SHELF_B		同次接话，或未过期的私人话题	
+R108	@BLANKET	S_BLANKET	EVENT				NV_R01_BLANKET	MARRIED	两人在共同住处同床过夜后清晨独处	
+R109	@POT	S_POT	EVENT				NV_R01_POT	MARRIED+PROMISE_SOUP	另一次在家用餐前，附近有热汤，二人独处	
+R110	@HUG	S_HUG	EVENT				NV_R01_HUG	MARRIED+PROMISE_HUG	告别公事后，两人私下闲聊	
+R111	@INK	S_INK	EVENT				NV_R01_INK	MARRIED+PET	在旅店或家中合上普通书后，两人独处	
+R112	@RING	S_RING	EVENT				NV_R01_RING	MARRIED	已核验她收到了婚戒，安全处闲聊	
+R113	@LOVEWALK	S_LOVEWALK	EVENT				NV_R01_LOVEWALK	MARRIED+PET	婚后另一天，普通白天，两人单独在安静的路上走	
+R114	@IDO	S_IDO	NATIVE_VOICE				NV_R01_IDO	NATIVE+VOW_TURN	属于妮薇娅的正式誓词轮次，只绑定这一声部	
+R115	@WHERE	S_WHERE	NATIVE_VOICE				NV_R01_WHERE	NATIVE+HOME_ASK	住处选择系统请求妮薇娅询问第一次居所	
+R116	@MOVE	S_MOVE	NATIVE_VOICE				NV_R01_MOVE	NATIVE+HOME_SET	玩家已选定可用住处，系统确认接收此次选择	
+R117	@STILL	S_STILL	NATIVE_VOICE				NV_R01_STILL	NATIVE+HOME_WAIT	系统确有稍后决定分支且玩家明确选择暂缓	

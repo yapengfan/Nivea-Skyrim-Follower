@@ -1,0 +1,40 @@
+{
+  "total": 471,
+  "tests": {
+    "qa/regression.py": 246,
+    "qa/check_d2.py": 11,
+    "tests/event_bus.py": 8,
+    "qa/scenes.py": 90,
+    "tests/story.py": 14,
+    "tests/s8scenes.py": 26,
+    "tests/n8native.py": 10,
+    "tests/journey.py": 4,
+    "tests/sites9.py": 16,
+    "tests/private9.py": 11,
+    "tests/places30.py": 6,
+    "tests/story30.py": 17,
+    "tests/navigation30.py": 12
+  },
+  "controller": "fd620f153ec1988f4c53a3363de73ae98134ad6f803fd53ea30bbd33a93c46ef",
+  "package": "8d63675551601c3babf9b8f318048ca4c305a548bdb5d48d9e4751c7e22fcfdd",
+  "lab": "f0b26381854cb82d8dbac8bf1653bc9de310927ba4741a005893a2916beec00c",
+  "esp": "c97ae2d0d8a071da1114a64c34e62d094f3c813a690b603ad653b421c9a55aee",
+  "preview": "b8d7cdbb2c13305ff72ebb6af423ee1ee4a5696048f61cf318e3f0b15b3c5317",
+  "normal_paths": 4,
+  "interrupted_paths": 4,
+  "restore_simulations": 602,
+  "unique_lines": 125,
+  "negative_mutations": 19,
+  "navigation": {
+    "objectives": 8,
+    "aliases": 4,
+    "doors": 5,
+    "unmarked": 47,
+    "route_runs": 4,
+    "changed_files_from_030": 2,
+    "changed_records_from_030": 1
+  },
+  "game": false,
+  "save": false,
+  "scope": "Release PEX subset interpreter and controlled native inputs. Offline evidence, not in-game testing. D1 editorial tests and older debug overlays only used for regression."
+}

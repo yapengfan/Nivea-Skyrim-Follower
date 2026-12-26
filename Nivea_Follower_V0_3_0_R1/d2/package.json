@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "sha256": "81afa4ccb254da13ad384b02ae629b25957189929aeace772cee8848eee6d4e8",
+  "esp_sha256": "37f40b2fa290d4a097eaa808d291da25fbba3156b759415694f125aaa60b99a9",
+  "controller": "70e71b06d746f638f3627a0f4e0ade75dbae336e01e788d72833d9d700af6ed2",
+  "files": 859,
+  "types": {
+    ".esp": 1,
+    ".seq": 1,
+    ".pex": 407,
+    ".fuz": 433,
+    ".nif": 1,
+    ".dds": 16
+  },
+  "base_files_unchanged": 414,
+  "base_ids_retained": 374,
+  "base_records_identical": 372,
+  "records": 773,
+  "voice_paths": 433,
+  "D2": 220,
+  "branches": 44,
+  "choices": 88,
+  "followups": 32,
+  "cross_volume": 3,
+  "topic_counts": {
+    "idle": 124,
+    "manual": 8,
+    "reply": 88
+  },
+  "stage_counts": {
+    "1": 127,
+    "2": 68,
+    "3": 25
+  },
+  "scope": "Binary readback and paths only. No game or saves."
+}

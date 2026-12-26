@@ -1,0 +1,66 @@
+<main>
+  <nav class="bar" aria-label="试听方式">
+    <div class="row" id="tabs">
+      <button id="talk" aria-pressed="true">互动试听</button>
+      <button id="browse" aria-pressed="false">全部试音</button>
+      <button id="pages" aria-pressed="false">已读文稿 <span id="count">0</span></button>
+    </div>
+    <div class="row">
+      <select aria-label="显示语言" id="lang">
+        <option value="both">中英对照</option><option value="z">中文字幕</option><option value="e">英文台词</option>
+      </select>
+      <label class="quiet"><input type="checkbox" id="note"> 演出提示</label>
+    </div>
+  </nav>
+  <div id="layout">
+    <aside id="nav" aria-label="跳转至章节"></aside>
+    <section id="panel">
+      <article class="sheet">
+        <div class="topline">
+          <span id="location"></span>
+          <select id="jump" aria-label="跳转至段落"></select>
+        </div>
+        <h2 id="title" tabindex="-1"></h2>
+        <div id="goal" class="sub"></div>
+        <div class="listen">
+          <button id="replay">连播本段</button>
+          <label><input type="checkbox" id="auto" checked> 选择后播放回应</label>
+        </div>
+        <div id="journey"></div>
+        <div class="choices" id="decide"></div>
+        <div class="bottom">
+          <button id="undo">上一步</button>
+          <button id="reset">从头开始</button>
+        </div>
+      </article>
+      <details class="minor" id="pref">
+        <summary>旧私聊回忆 <span id="memory" class="quiet"></span></summary>
+        <div class="row">
+          <label><input type="checkbox" value="step"> 补踩一脚</label>
+          <label><input type="checkbox" value="bubble"> 茶里的冻气泡</label>
+          <label><input type="checkbox" value="cheese"> 半块奶酪</label>
+        </div>
+        <p>在试听中模拟已经听过的往事。尝试切换选项，比较「人齐了」「冰里的细纹」和结尾时询问明天去向的不同回答。</p>
+      </details>
+      <details class="minor" id="path">
+        <summary>回看这次旅程 <span id="steps" class="quiet"></span></summary>
+        <div id="trail"></div>
+      </details>
+    </section>
+  </div>
+  <section id="book" class="sheet" hidden>
+    <div class="row">
+      <input type="search" id="find" class="search" placeholder="搜索台词、专名、演出提示或 #001" aria-label="搜索试音">
+      <span id="matches" role="status"></span>
+      <button id="all">连播结果</button>
+    </div>
+    <div id="results"></div>
+  </section>
+  <section id="shelf" class="sheet" hidden>
+    <h2>一路收来的纸页</h2>
+    <div id="manuscripts"></div>
+    <button id="return">回到旅程</button>
+  </section>
+  <footer>离线试听会模拟抵达地点及两次邮程。跳转时按已有选择和默认路线补齐前文，刷新后清空本页进度。英语为 Microsoft Zira 合成试音，守风者为署名文字。页面不读取或写入游戏存档。</footer>
+  <div id="error" role="alert" hidden></div><audio id="audition" preload="none"></audio>
+</main>

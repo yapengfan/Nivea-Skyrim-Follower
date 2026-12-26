@@ -1,0 +1,100 @@
+test_axe_needs_both_transfers (q7signals.QuestSignals.test_axe_needs_both_transfers) ... ok
+test_d2_001 (q7signals.QuestSignals.test_d2_001) ... ok
+test_d2_002 (q7signals.QuestSignals.test_d2_002) ... ok
+test_d2_003 (q7signals.QuestSignals.test_d2_003) ... ok
+test_d2_006 (q7signals.QuestSignals.test_d2_006) ... ok
+test_d2_007 (q7signals.QuestSignals.test_d2_007) ... ok
+test_d2_008 (q7signals.QuestSignals.test_d2_008) ... ok
+test_d2_011 (q7signals.QuestSignals.test_d2_011) ... ok
+test_d2_012 (q7signals.QuestSignals.test_d2_012) ... ok
+test_d2_015 (q7signals.QuestSignals.test_d2_015) ... ok
+test_d2_018 (q7signals.QuestSignals.test_d2_018) ... ok
+test_d2_019 (q7signals.QuestSignals.test_d2_019) ... ok
+test_d2_020 (q7signals.QuestSignals.test_d2_020) ... ok
+test_d2_021 (q7signals.QuestSignals.test_d2_021) ... ok
+test_d2_024 (q7signals.QuestSignals.test_d2_024) ... ok
+test_d2_025 (q7signals.QuestSignals.test_d2_025) ... ok
+test_d2_026 (q7signals.QuestSignals.test_d2_026) ... ok
+test_d2_027 (q7signals.QuestSignals.test_d2_027) ... ok
+test_d2_030 (q7signals.QuestSignals.test_d2_030) ... ok
+test_d2_031 (q7signals.QuestSignals.test_d2_031) ... ok
+test_d2_032 (q7signals.QuestSignals.test_d2_032) ... ok
+test_d2_035 (q7signals.QuestSignals.test_d2_035) ... ok
+test_d2_036 (q7signals.QuestSignals.test_d2_036) ... ok
+test_d2_039 (q7signals.QuestSignals.test_d2_039) ... ok
+test_d2_040 (q7signals.QuestSignals.test_d2_040) ... ok
+test_d2_041 (q7signals.QuestSignals.test_d2_041) ... ok
+test_d2_044 (q7signals.QuestSignals.test_d2_044) ... ok
+test_d2_045 (q7signals.QuestSignals.test_d2_045) ... ok
+test_d2_046 (q7signals.QuestSignals.test_d2_046) ... ok
+test_d2_049 (q7signals.QuestSignals.test_d2_049) ... ok
+test_d2_050 (q7signals.QuestSignals.test_d2_050) ... ok
+test_d2_051 (q7signals.QuestSignals.test_d2_051) ... ok
+test_d2_054 (q7signals.QuestSignals.test_d2_054) ... ok
+test_d2_057 (q7signals.QuestSignals.test_d2_057) ... ok
+test_d2_060 (q7signals.QuestSignals.test_d2_060) ... ok
+test_d2_063 (q7signals.QuestSignals.test_d2_063) ... ok
+test_d2_064 (q7signals.QuestSignals.test_d2_064) ... ok
+test_d2_065 (q7signals.QuestSignals.test_d2_065) ... ok
+test_d2_066 (q7signals.QuestSignals.test_d2_066) ... ok
+test_d2_067 (q7signals.QuestSignals.test_d2_067) ... ok
+test_d2_068 (q7signals.QuestSignals.test_d2_068) ... ok
+test_d2_069 (q7signals.QuestSignals.test_d2_069) ... ok
+test_d2_070 (q7signals.QuestSignals.test_d2_070) ... ok
+test_d2_071 (q7signals.QuestSignals.test_d2_071) ... ok
+test_d2_074 (q7signals.QuestSignals.test_d2_074) ... ok
+test_d2_075 (q7signals.QuestSignals.test_d2_075) ... ok
+test_d2_076 (q7signals.QuestSignals.test_d2_076) ... ok
+test_d2_079 (q7signals.QuestSignals.test_d2_079) ... ok
+test_d2_080 (q7signals.QuestSignals.test_d2_080) ... ok
+test_d2_081 (q7signals.QuestSignals.test_d2_081) ... ok
+test_d2_084 (q7signals.QuestSignals.test_d2_084) ... ok
+test_d2_087 (q7signals.QuestSignals.test_d2_087) ... ok
+test_d2_090 (q7signals.QuestSignals.test_d2_090) ... ok
+test_d2_093 (q7signals.QuestSignals.test_d2_093) ... ok
+test_d2_096 (q7signals.QuestSignals.test_d2_096) ... ok
+test_d2_099 (q7signals.QuestSignals.test_d2_099) ... ok
+test_d2_100 (q7signals.QuestSignals.test_d2_100) ... ok
+test_d2_101 (q7signals.QuestSignals.test_d2_101) ... ok
+test_d2_102 (q7signals.QuestSignals.test_d2_102) ... ok
+test_d2_103 (q7signals.QuestSignals.test_d2_103) ... ok
+test_d2_104 (q7signals.QuestSignals.test_d2_104) ... ok
+test_d2_105 (q7signals.QuestSignals.test_d2_105) ... ok
+test_d2_106 (q7signals.QuestSignals.test_d2_106) ... ok
+test_d2_107 (q7signals.QuestSignals.test_d2_107) ... ok
+test_d2_108 (q7signals.QuestSignals.test_d2_108) ... ok
+test_d2_109 (q7signals.QuestSignals.test_d2_109) ... ok
+test_d2_110 (q7signals.QuestSignals.test_d2_110) ... ok
+test_no_backfill (q7signals.QuestSignals.test_no_backfill) ... ok
+test_other_inn_after_empty_dining_room (q7signals.QuestSignals.test_other_inn_after_empty_dining_room) ... ok
+test_tower_preemption (q7signals.QuestSignals.test_tower_preemption) ... ok
+
+----------------------------------------------------------------------
+Ran 70 tests in 0.365s
+
+OK
+test_books_and_letter (s7social.Social.test_books_and_letter) ... ok
+test_combat_and_recovery (s7social.Social.test_combat_and_recovery) ... ok
+test_d1_and_hall (s7social.Social.test_d1_and_hall) ... ok
+test_expired_or_lost_goods_allow_a_new_witness (s7social.Social.test_expired_or_lost_goods_allow_a_new_witness) ... ok
+test_home_journey (s7social.Social.test_home_journey) ... ok
+test_lydia_stays_home (s7social.Social.test_lydia_stays_home) ... ok
+test_meal_stall_and_fire (s7social.Social.test_meal_stall_and_fire) ... ok
+test_party_conversations (s7social.Social.test_party_conversations) ... ok
+test_rejoin_and_goat (s7social.Social.test_rejoin_and_goat) ... ok
+test_roads_and_stops (s7social.Social.test_roads_and_stops) ... ok
+test_serana_visits (s7social.Social.test_serana_visits) ... ok
+test_sneak_and_dog (s7social.Social.test_sneak_and_dog) ... ok
+test_specific_quest_branches (s7social.Social.test_specific_quest_branches) ... ok
+test_theft_chain (s7social.Social.test_theft_chain) ... ok
+test_transfers (s7social.Social.test_transfers) ... ok
+test_tree_requires_presence (s7social.Social.test_tree_requires_presence) ... ok
+test_unrelated_transfers_are_cheap (s7social.Social.test_unrelated_transfers_are_cheap) ... ok
+test_voice_before_panic (s7social.Social.test_voice_before_panic) ... ok
+test_whole_song_only (s7social.Social.test_whole_song_only) ... ok
+test_witnessed_outcomes (s7social.Social.test_witnessed_outcomes) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.036s
+
+OK

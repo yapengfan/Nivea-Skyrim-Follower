@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "version": "0.3.0",
+  "html_sha256": "b8d7cdbb2c13305ff72ebb6af423ee1ee4a5696048f61cf318e3f0b15b3c5317",
+  "offline": true,
+  "mode": "headless Chrome, muted audio. Preview routes only. No game run.",
+  "slots_per_viewport": {
+    "320": {
+      "coverage": {
+        "keys": 51,
+        "lines": 125,
+        "actions": 71,
+        "words": 11,
+        "pages": 18,
+        "cues": 3
+      },
+      "full_runs": 4,
+      "clicks": 354,
+      "undos": 27,
+      "scenes": 316,
+      "captions": 44,
+      "direct_jumps": 51
+    },
+    "390": {
+      "coverage": {
+        "keys": 51,
+        "lines": 125,
+        "actions": 71,
+        "words": 11,
+        "pages": 18,
+        "cues": 3
+      },
+      "full_runs": 4,
+      "clicks": 354,
+      "undos": 27,
+      "scenes": 316,
+      "captions": 44,
+      "direct_jumps": 51
+    },
+    "780": {
+      "coverage": {
+        "keys": 51,
+        "lines": 125,
+        "actions": 71,
+        "words": 11,
+        "pages": 18,
+        "cues": 3
+      },
+      "full_runs": 4,
+      "clicks": 354,
+      "undos": 27,
+      "scenes": 316,
+      "captions": 44,
+      "direct_jumps": 51
+    },
+    "1280": {
+      "coverage": {
+        "keys": 51,
+        "lines": 125,
+        "actions": 71,
+        "words": 11,
+        "pages": 18,
+        "cues": 3
+      },
+      "full_runs": 4,
+      "clicks": 354,
+      "undos": 27,
+      "scenes": 316,
+      "captions": 44,
+      "direct_jumps": 51
+    }
+  },
+  "mp3_hashes": 125,
+  "decoded": 125,
+  "bilingual_text": 125,
+  "waveforms": 125,
+  "min_s": 1.7191836734693877,
+  "max_s": 9.040498866213152,
+  "controls": [
+    "play",
+    "pause",
+    "seek",
+    "autoplay",
+    "replay",
+    "reset",
+    "undo",
+    "catalog filter",
+    "filtered playlist",
+    "stop",
+    "language",
+    "performance notes",
+    "shelf",
+    "memories",
+    "chapter navigation",
+    "direct jump"
+  ],
+  "reachable_lines": 125,
+  "nodes": 51,
+  "routes": 71,
+  "pages": 18,
+  "captions": 11,
+  "errors": []
+}
